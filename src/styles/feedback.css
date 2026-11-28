@@ -1,0 +1,10 @@
+/*
+ * The stand-alone Give feedback window (src/pages/feedback.astro): Tailwind and daisyUI only, with none of the Starlight styles.
+ *
+ * Don't import global.css there instead. Starlight loads global.css through customCss and bundles it with its own CSS, and global.css's first line
+ * sets the cascade layer order for both. Importing it from a second page makes Vite split it into a shared stylesheet that loads after Starlight's,
+ * so Starlight's layers come first, Tailwind's base (preflight) wins over them, and every page of the site loses its layout.
+ */
+@import "tailwindcss";
+
+@plugin "daisyui";
