@@ -6,11 +6,11 @@ import type { StarlightPageFrontmatter } from "@astrojs/starlight/types";
 import FontAwesomeIcon from "components/FontAwesomeIcon";
 import HappeningNow from "components/apps/liveAndUpcoming/HappeningNow";
 import { getLiveAndUpcomingData } from "utils/LiveEvents";
-import { TASKS } from "utils/Tasks";
+import { TASKS, getTask } from "utils/Tasks";
 
 /**
- * The Task Chooser (D3): asks what the visitor is trying to do. Everything must fit one phone
- * screen without scrolling (D5).
+ * The Task Chooser (D3): a short welcome, then asks what the visitor is trying to do. Everything
+ * must fit one phone screen without scrolling (D5).
  */
 
 const frontmatter: StarlightPageFrontmatter = {
@@ -26,6 +26,7 @@ const { recentSeasonEvents, futureEvents } = await getLiveAndUpcomingData(import
 
 const publicTasks = TASKS.filter((t) => !t.isAdmin);
 const adminTask = TASKS.find((t) => t.isAdmin)!;
+const learnTask = getTask("learn");
 ---
 
 <StarlightPage frontmatter={frontmatter}>
@@ -37,10 +38,16 @@ const adminTask = TASKS.find((t) => t.isAdmin)!;
     </script>
 
     <div class="not-content bq-wide bq-home">
-        <div>
-            <h1>What are you trying to do?</h1>
-            <p class="bq-home-sub">Choose one to get started.</p>
-        </div>
+        <section class="bq-welcome" aria-label="Welcome">
+            <p>
+                Bible Quiz helps kids and teens hide God's Word in their hearts. JBQ (grades 1–6) and
+                TBQ (middle and high school) quizzers memorize Scripture and compete in local, regional
+                and national tournaments.
+            </p>
+            <a href={learnTask.href}>New here? Learn how Bible Quiz works <FontAwesomeIcon icon="fas faArrowRight" /></a>
+        </section>
+
+        <h1>What are you trying to do?</h1>
 
         <HappeningNow
             client:only="react"
