@@ -20,20 +20,31 @@ export interface OtherCriteria {
 }
 
 /**
- * Point values used by the regular, substitute or overtime questions. Each one gets a "No quotations" checkbox,
- * and only these are sent, since the generator draws all three kinds of N-point questions from the same pool.
+ * Number of regular questions of each point value, whether the order is random or set by hand.
  */
-export const getUsedPointValues = (
-    regularQuestions: PointValueCriteria,
-    substituteQuestions: PointValueCriteria,
-    overtimeQuestions: PointValueCriteria): number[] => {
+const getRegularCounts = (regularQuestions: PointValueCriteria): Record<number, number> => {
+    const counts: Record<number, number> = { 10: 0, 20: 0, 30: 0 };
 
-    return [10, 20, 30].filter(p =>
-        (regularQuestions.type === PointValueOrdering.Manual
-            ? (regularQuestions.manualOrder ?? []).includes(p)
-            : (regularQuestions.counts[p] ?? 0) > 0) ||
-        (substituteQuestions.counts[p] ?? 0) > 0 ||
-        (overtimeQuestions.counts[p] ?? 0) > 0);
+    switch (regularQuestions.type) {
+        case PointValueOrdering.Manual:
+            for (const pointValue of regularQuestions.manualOrder ?? []) {
+                if (counts[pointValue] === undefined) {
+                    throw new Error(`Unexpected point value: ${pointValue}`);
+                }
+
+                counts[pointValue]++;
+            }
+            break;
+        case PointValueOrdering.Random:
+            counts[10] = regularQuestions.counts[10] || 0;
+            counts[20] = regularQuestions.counts[20] || 0;
+            counts[30] = regularQuestions.counts[30] || 0;
+            break;
+        default:
+            throw new Error(`Unexpected point value ordering: ${regularQuestions.type}`);
+    }
+
+    return counts;
 };
 
 export default function OtherSettingsSelector({
@@ -48,43 +59,14 @@ export default function OtherSettingsSelector({
     const [maxPerHalfMin20, setMaxPerHalfMin20] = useState<number>(5);
     const [maxPerHalfMin30, setMaxPerHalfMin30] = useState<number>(5);
 
+    const regularCounts = getRegularCounts(regularQuestions);
+
     useEffect(() => {
-        let count10 = 0;
-        let count20 = 0;
-        let count30 = 0;
-
-        switch (regularQuestions.type) {
-            case PointValueOrdering.Manual:
-                for (const pointValue of regularQuestions.manualOrder ?? []) {
-                    switch (pointValue) {
-                        case 10:
-                            count10++;
-                            break;
-                        case 20:
-                            count20++;
-                            break;
-                        case 30:
-                            count30++;
-                            break;
-                        default:
-                            throw new Error(`Unexpected point value: ${pointValue}`);
-                    }
-                }
-                break;
-            case PointValueOrdering.Random:
-                count10 = regularQuestions.counts[10] || 0;
-                count20 = regularQuestions.counts[20] || 0;
-                count30 = regularQuestions.counts[30] || 0;
-                break;
-            default:
-                throw new Error(`Unexpected point value ordering: ${regularQuestions.type}`);
-        }
-
         // The minimum per half cannot exceed half of the total count (rounded down) as it
         // is impossible to have two halves with more than half the questions in each.
-        setMaxPerHalfMin10(Math.floor(count10 / 2));
-        setMaxPerHalfMin20(Math.floor(count20 / 2));
-        setMaxPerHalfMin30(Math.floor(count30 / 2));
+        setMaxPerHalfMin10(Math.floor(regularCounts[10] / 2));
+        setMaxPerHalfMin20(Math.floor(regularCounts[20] / 2));
+        setMaxPerHalfMin30(Math.floor(regularCounts[30] / 2));
     }, [regularQuestions]);
 
     const handleDuplicateModeChange = (event: React.ChangeEvent<HTMLInputElement>) => {
@@ -125,11 +107,26 @@ export default function OtherSettingsSelector({
         });
     }
 
-    // Point values without a rules row below still need their checkbox.
+    // Each point value used by the regular, substitute or overtime questions gets a "No quotations" checkbox:
+    // in its rules row when it has one, otherwise in the "Quotations" box. The generator draws all three kinds
+    // of N-point questions from the same pool.
     const hasRulesRow = (pointValue: number) =>
-        regularQuestions.type !== PointValueOrdering.Manual && regularQuestions.counts[pointValue] > 0;
-    const otherPointValues = getUsedPointValues(regularQuestions, substituteQuestions, overtimeQuestions)
-        .filter(p => !hasRulesRow(p));
+        regularQuestions.type !== PointValueOrdering.Manual && regularCounts[pointValue] > 0;
+    const usedPointValues = [10, 20, 30].filter(p =>
+        regularCounts[p] > 0 ||
+        (substituteQuestions.counts[p] ?? 0) > 0 ||
+        (overtimeQuestions.counts[p] ?? 0) > 0);
+    const otherPointValues = usedPointValues.filter(p => !hasRulesRow(p));
+
+    // Drop ticks whose checkbox is hidden, so a hidden choice never applies or comes back ticked.
+    const visibleNonQuotation = showNonQuotation
+        ? criteria.nonQuotationPointValues.filter(p => usedPointValues.includes(p))
+        : [];
+    useEffect(() => {
+        if (visibleNonQuotation.length !== criteria.nonQuotationPointValues.length) {
+            setCriteria({ ...criteria, nonQuotationPointValues: visibleNonQuotation });
+        }
+    }, [visibleNonQuotation.join(","), criteria.nonQuotationPointValues.join(",")]);
 
     const setOtherRequirements = (
         rules: QuestionPointValueRules,
@@ -183,7 +180,7 @@ export default function OtherSettingsSelector({
             </div>
             {regularQuestions.type !== PointValueOrdering.Manual && (
                 <>
-                    {regularQuestions.counts[10] > 0 && (
+                    {hasRulesRow(10) && (
                         <PointValueRulesSelector
                             pointValue={10}
                             nonQuotation={getNonQuotation(10)}
@@ -199,7 +196,7 @@ export default function OtherSettingsSelector({
                             disableFirstRequirement={isFirstRequired(20) || isFirstRequired(30)}
                             disableLastRequirement={isLastRequired(20) || isLastRequired(30)}
                         />)}
-                    {regularQuestions.counts[20] > 0 && (
+                    {hasRulesRow(20) && (
                         <PointValueRulesSelector
                             pointValue={20}
                             nonQuotation={getNonQuotation(20)}
@@ -215,7 +212,7 @@ export default function OtherSettingsSelector({
                             disableFirstRequirement={isFirstRequired(10) || isFirstRequired(30)}
                             disableLastRequirement={isLastRequired(10) || isLastRequired(30)}
                         />)}
-                    {regularQuestions.counts[30] > 0 && (
+                    {hasRulesRow(30) && (
                         <PointValueRulesSelector
                             pointValue={30}
                             nonQuotation={getNonQuotation(30)}

@@ -135,7 +135,7 @@ export default function CriteriaSummaryDialog({ criteria, onClose }: Props) {
                             {criteria.QuestionTypes === QuestionTypeFilter.All && criteria.NonQuotationPointValues && criteria.NonQuotationPointValues.length > 0 && (
                                 <div className="mt-0">
                                     <strong>Filter: </strong>
-                                    No Quotations in {criteria.NonQuotationPointValues.map(p => `${p}-point`).join(", ")} questions
+                                    No Quotations in {[...criteria.NonQuotationPointValues].sort((a, b) => a - b).map(p => `${p}-point`).join(", ")} questions
                                 </div>)}
                             <div className="mt-0">
                                 <strong>Duplicates: </strong>

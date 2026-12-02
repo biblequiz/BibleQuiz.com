@@ -10,7 +10,6 @@ import type { CustomRules } from './CustomRulesSelector';
 import CustomRulesSelector from './CustomRulesSelector';
 import { QuestionSelectionType } from './QuestionSelector';
 import { PointValueOrdering } from './PointValueCountSelector';
-import { getUsedPointValues } from './OtherSettingsSelector';
 import { AuthManager } from 'types/AuthManager';
 import FontAwesomeIcon from "components/FontAwesomeIcon";
 import CriteriaSummaryDialog from "./CriteriaSummaryDialog";
@@ -148,11 +147,8 @@ const getGeneratorCriteria = (
             criteria.QuestionTypes = custom.questionFilter;
             criteria.Duplicates = custom.other.duplicates;
 
-            // Only send the point values whose "No quotations" checkbox is on screen.
-            const usedPointValues = getUsedPointValues(custom.regularQuestions, custom.substituteQuestions, custom.overtimeQuestions);
-            const nonQuotationPointValues = custom.other.nonQuotationPointValues.filter(p => usedPointValues.includes(p));
-            criteria.NonQuotationPointValues = custom.questionFilter === QuestionTypeFilter.All && nonQuotationPointValues.length > 0
-                ? nonQuotationPointValues
+            criteria.NonQuotationPointValues = custom.questionFilter === QuestionTypeFilter.All && custom.other.nonQuotationPointValues.length > 0
+                ? custom.other.nonQuotationPointValues
                 : null;
 
             criteria.PointValueRules = custom.other.pointValueRules;
@@ -320,7 +316,7 @@ export default function SelectCriteriaSection({
             other: {
                 duplicates: criteria.Duplicates,
                 pointValueRules: pointValueRules,
-                nonQuotationPointValues: criteria.NonQuotationPointValues ?? []
+                nonQuotationPointValues: [...(criteria.NonQuotationPointValues ?? [])].sort((a, b) => a - b)
             }
         });
     };
@@ -423,6 +419,9 @@ export default function SelectCriteriaSection({
                     mode={mode}
                     setMode={m => {
                         setMode(m);
+
+                        // Ticks loaded from a saved template don't carry over into another mode's Custom rules.
+                        setCustomRules(r => ({ ...r, other: { ...r.other, nonQuotationPointValues: [] } }));
 
                         switch (m) {
                             case QuestionMode.Competition:
