@@ -39,7 +39,47 @@
     color: var(--sl-color-white);
 }
 
-.bq-home-sub,
+/* On the Task Chooser the welcome leads, so the question is a smaller heading above the tiles. */
+.bq-home h1 {
+    font-size: clamp(1.125rem, 2.5vw, 1.5rem);
+    font-weight: 700;
+    letter-spacing: normal;
+}
+
+/* The welcome above the Task Chooser: what Bible Quiz is, with a link to Learn for new visitors. */
+.bq-welcome {
+    padding: 0.875rem 1rem;
+    border-radius: 0.75rem;
+    background: var(--sl-color-accent-low);
+    color: var(--sl-color-white);
+}
+
+.bq-welcome p {
+    margin: 0;
+    line-height: 1.45;
+}
+
+.bq-welcome a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: var(--sl-color-text-accent);
+    text-decoration: none;
+}
+
+.bq-welcome a:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 50rem) {
+    .bq-welcome {
+        padding: 1.25rem 1.5rem;
+        font-size: var(--sl-text-lg);
+    }
+}
+
 :root:has(.bq-hub) h1.page-title .event-title-text > p {
     margin: 0.25rem 0 0;
     color: var(--sl-color-gray-3);
@@ -224,7 +264,7 @@
     color: var(--sl-color-gray-3);
 }
 
-/* The rest of the hub subtitle's reset from the page title's description (shared rules are with .bq-home-sub). */
+/* The rest of the hub subtitle's reset from the page title's description (shared rules are above). */
 :root:has(.bq-hub) h1.page-title .event-title-text > p {
     font-size: var(--sl-text-base);
     font-style: normal;
