@@ -173,7 +173,7 @@ function buildSidebar(
         [
             {
                 type: 'group' as const,
-                label: "Registration setup",
+                label: "Event Setup",
                 icon: "fas faUserPen",
                 entries: [
                     {
@@ -376,7 +376,7 @@ function buildSidebar(
             icon: "fas faTrash"
         };
 
-        // Workspace groups (D28). Dashboard, Registration setup and Scoring must stay the first three entries:
+        // Workspace groups (D28). Dashboard, Event Setup and Scoring must stay the first three entries:
         // the current page of a registration or scoring route is found by its route index.
         sidebarEntries.push(
             {
