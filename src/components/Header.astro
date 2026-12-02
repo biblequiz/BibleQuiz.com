@@ -108,8 +108,12 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
             gap: 0.5rem;
             align-items: center;
             margin-inline-start: auto;
-            /* Shrinks ahead of the Task links when space is short, as far as search (from 50rem the only part that shrinks) allows. */
+            /*
+             * Shrinks ahead of the Task links when space is short. From 50rem search is the only part of it that shrinks,
+             * so it can give way down to nothing; AuthButton caps a signed-in name narrower at 76-85rem so it doesn't.
+             */
             flex-shrink: 100;
+            min-width: 0;
         }
 
         /*
@@ -120,6 +124,7 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
         @media (min-width: 50rem) {
             .bq-header-actions :global(button[data-open-modal]) {
                 width: 13.5rem;
+                min-width: 0;
             }
         }
 
@@ -158,7 +163,7 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
         }
 
         /* The Task links fit from this width; narrower screens use the Menu instead (D11). */
-        /* AuthButton's Create account shows from 80rem, measured against this layout: re-check it if widths here change. */
+        /* AuthButton's Create account (from 80rem) and narrower name (76-85rem) were measured against this layout: re-check them if widths here change. */
         @media (min-width: 76rem) {
             .bq-task-links,
             .bq-header-feedback {
