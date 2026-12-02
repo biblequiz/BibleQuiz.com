@@ -11,10 +11,11 @@
         "CombinedName": null,
         "HasLinkedMeets": false,
         "HasQuestionStats": false,
-        "Name": "2nd Under",
+        "Name": "Mid-Season 2nd & Under",
         "LastUpdated": "3/9/26 3:48 AM",
         "DatabaseLastUpdated": "2026-03-09T00:56:55.9161678+00:00",
         "CompetitionType": "JBQ",
+        "IsIndividualCompetition": false,
         "Teams": [
           {
             "CoachName": "Kayden Moore",
@@ -24,73 +25,7 @@
               13,
               21
             ],
-            "Matches": [
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": -10,
-                "OtherTeam": 7
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": -15,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 0,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": -10,
-                "OtherTeam": 6
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 0,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 0,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": -15,
-                "OtherTeam": 5
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_d189bd6d-d85d-4b9f-af8a-9d0bb2c2f0fe",
+            "Id": "t_d189bd6dd85d4b9faf8a9d0bb2c2f0fe",
             "Name": "Bethel Assembly - Kayden's Kids",
             "ChurchId": "a1419390-e46e-4a8e-9cee-1b99e83594c8",
             "ChurchName": "Bethel Assembly of God",
@@ -103,6 +38,7 @@
               "Rank": 8,
               "IsTie": false,
               "TotalPoints": -50,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": -7.1,
               "AverageCorrect": 0.0,
@@ -112,7 +48,73 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": -10,
+                "OtherTeam": 7,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": -15,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 4,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": -10,
+                "OtherTeam": 6,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 1,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": -15,
+                "OtherTeam": 5,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Addyson Herbert",
@@ -121,73 +123,7 @@
               16,
               24
             ],
-            "Matches": [
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 30,
-                "OtherTeam": 6
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 45,
-                "OtherTeam": 7
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 5,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 80,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 90,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 130,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 60,
-                "OtherTeam": 4
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_6fbfb9ca-6e67-4f90-a164-fc4165f3f597",
+            "Id": "t_6fbfb9ca6e674f90a164fc4165f3f597",
             "Name": "Bethel Assembly 'A' team",
             "ChurchId": "a1419390-e46e-4a8e-9cee-1b99e83594c8",
             "ChurchName": "Bethel Assembly of God",
@@ -200,6 +136,7 @@
               "Rank": 6,
               "IsTie": false,
               "TotalPoints": 440,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 62.9,
               "AverageCorrect": 6.1,
@@ -209,7 +146,73 @@
               "Correct20s": 6,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 30,
+                "OtherTeam": 6,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 45,
+                "OtherTeam": 7,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 5,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 80,
+                "OtherTeam": 5,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 90,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 130,
+                "OtherTeam": 2,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 60,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Jordyn Smith",
@@ -218,73 +221,7 @@
               11,
               23
             ],
-            "Matches": [
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 0,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": -5,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 0,
-                "OtherTeam": 7
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": -5,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 10,
-                "OtherTeam": 6
-              },
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 0,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": -5,
-                "OtherTeam": 3
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_4d941633-37ae-4e00-8141-74d7874665ac",
+            "Id": "t_4d94163337ae4e00814174d7874665ac",
             "Name": "Bethel Assembly Princess Team",
             "ChurchId": "a1419390-e46e-4a8e-9cee-1b99e83594c8",
             "ChurchName": "Bethel Assembly of God",
@@ -297,6 +234,7 @@
               "Rank": 7,
               "IsTie": false,
               "TotalPoints": -5,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": -0.7,
               "AverageCorrect": 0.4,
@@ -306,7 +244,73 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 5,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": -5,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 7,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": -5,
+                "OtherTeam": 4,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 10,
+                "OtherTeam": 6,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 1,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": -5,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": null,
@@ -316,73 +320,7 @@
               28,
               29
             ],
-            "Matches": [
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 50,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 70,
-                "OtherTeam": 6
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 60,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 40,
-                "OtherTeam": 7
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 90,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 150,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 50,
-                "OtherTeam": 2
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_f70c8f62-f2cd-4ad2-abde-4277d976cd72_22",
+            "Id": "t_f70c8f62f2cd4ad2abde4277d976cd72_22",
             "Name": "Cabot Assembly",
             "ChurchId": null,
             "ChurchName": "The Assembly Cabot",
@@ -395,6 +333,7 @@
               "Rank": 4,
               "IsTie": false,
               "TotalPoints": 510,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 72.9,
               "AverageCorrect": 6.7,
@@ -404,7 +343,73 @@
               "Correct20s": 10,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 4,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 70,
+                "OtherTeam": 6,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 60,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 40,
+                "OtherTeam": 7,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 90,
+                "OtherTeam": 5,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 150,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 50,
+                "OtherTeam": 2,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Missy Wright",
@@ -412,73 +417,7 @@
               9,
               26
             ],
-            "Matches": [
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 80,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 160,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 90,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 35,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 110,
-                "OtherTeam": 7
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 100,
-                "OtherTeam": 6
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 110,
-                "OtherTeam": 1
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_628ccd54-ab73-4ef9-993c-3e47991ca81e",
+            "Id": "t_628ccd54ab734ef9993c3e47991ca81e",
             "Name": "Calvary Full Gospel (Cardwell) #3",
             "ChurchId": "73c64732-3f0d-4676-6f90-08de2c30a0ac",
             "ChurchName": "Calvary Full Gospel",
@@ -491,6 +430,7 @@
               "Rank": 1,
               "IsTie": false,
               "TotalPoints": 685,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 97.9,
               "AverageCorrect": 8.4,
@@ -500,7 +440,73 @@
               "Correct20s": 9,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 80,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 160,
+                "OtherTeam": 5,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 90,
+                "OtherTeam": 0,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 35,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 110,
+                "OtherTeam": 7,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 100,
+                "OtherTeam": 6,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 110,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Tina Stewart",
@@ -514,73 +520,7 @@
               18,
               25
             ],
-            "Matches": [
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 120,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 60,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 130,
-                "OtherTeam": 6
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 125,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 20,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 95,
-                "OtherTeam": 7
-              },
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 75,
-                "OtherTeam": 0
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_27681b65-4b92-48b8-80f0-f31f52c3148c",
+            "Id": "t_27681b654b9248b880f0f31f52c3148c",
             "Name": "City Hope Church (Jacksonville) #1 2nd-Under",
             "ChurchId": "f820ce13-8b57-42d5-8371-4fef44a8e98a",
             "ChurchName": "City Hope Church",
@@ -593,6 +533,7 @@
               "Rank": 2,
               "IsTie": false,
               "TotalPoints": 625,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 89.3,
               "AverageCorrect": 7.3,
@@ -602,7 +543,73 @@
               "Correct20s": 17,
               "Correct30s": 3,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 120,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 60,
+                "OtherTeam": 4,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 130,
+                "OtherTeam": 6,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 125,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 95,
+                "OtherTeam": 7,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 75,
+                "OtherTeam": 0,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Melanie Miller",
@@ -611,73 +618,7 @@
               5,
               27
             ],
-            "Matches": [
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 50,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 40,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 35,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 55,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 70,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 25,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 70,
-                "OtherTeam": 7
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_6a51a903-78a0-4560-b26b-10db9699afaa",
+            "Id": "t_6a51a90378a04560b26b10db9699afaa",
             "Name": "Life Connections",
             "ChurchId": "52ad0f77-fef9-4ffc-039f-08dcfcdc9f43",
             "ChurchName": "El Paso Life Connections",
@@ -690,6 +631,7 @@
               "Rank": 5,
               "IsTie": false,
               "TotalPoints": 345,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 49.3,
               "AverageCorrect": 4.9,
@@ -699,7 +641,73 @@
               "Correct20s": 1,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 50,
+                "OtherTeam": 1,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 40,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 35,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 55,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 70,
+                "OtherTeam": 2,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 25,
+                "OtherTeam": 4,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 70,
+                "OtherTeam": 7,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Cooper Meckfessel",
@@ -708,73 +716,7 @@
               17,
               20
             ],
-            "Matches": [
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 90,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 95,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 95,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 100,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 25,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 50,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 120,
-                "OtherTeam": 6
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_fc3400a2-7c35-42d9-9a1c-d1876387e02a",
+            "Id": "t_fc3400a27c3542d99a1cd1876387e02a",
             "Name": "The Ridge Assembly",
             "ChurchId": "63004eea-2e2f-4455-bba1-c97736f299a6",
             "ChurchName": "The Ridge Assembly of Sherwood",
@@ -787,6 +729,7 @@
               "Rank": 3,
               "IsTie": false,
               "TotalPoints": 575,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 82.1,
               "AverageCorrect": 7.3,
@@ -796,7 +739,73 @@
               "Correct20s": 2,
               "Correct30s": 1,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 90,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 95,
+                "OtherTeam": 1,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 95,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 100,
+                "OtherTeam": 3,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 25,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 120,
+                "OtherTeam": 6,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           }
         ],
         "RankedTeams": [
@@ -826,9 +835,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 17,
               "IsTie": false,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -838,7 +849,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly Princess Team",
@@ -850,9 +863,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 17,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -862,7 +877,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Life Connections",
@@ -874,9 +891,11 @@
             "City": "Mt. Vernon",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 17,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -886,7 +905,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly 'A' team",
@@ -898,9 +919,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 12,
               "IsTie": false,
               "TotalPoints": 105,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 15.0,
               "AverageCorrect": 2.0,
@@ -910,7 +933,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly - Kayden's Kids",
@@ -922,9 +947,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 17,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -934,7 +961,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Life Connections",
@@ -946,9 +975,11 @@
             "City": "Mt. Vernon",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 17,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -958,7 +989,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 2nd-Under",
@@ -970,9 +1003,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 29,
               "IsTie": false,
               "TotalPoints": -25,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": -3.6,
               "AverageCorrect": 0.6,
@@ -982,7 +1017,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 2nd-Under",
@@ -994,9 +1031,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 14,
               "IsTie": false,
               "TotalPoints": 55,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 7.9,
               "AverageCorrect": 0.7,
@@ -1006,7 +1045,9 @@
               "Correct20s": 1,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 2nd-Under",
@@ -1018,9 +1059,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 11,
               "IsTie": false,
               "TotalPoints": 115,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 16.4,
               "AverageCorrect": 1.6,
@@ -1030,7 +1073,9 @@
               "Correct20s": 2,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Calvary Full Gospel (Cardwell) #3",
@@ -1042,9 +1087,11 @@
             "City": "Cardwell",
             "State": "MO",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 7,
               "IsTie": false,
               "TotalPoints": 245,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 35.0,
               "AverageCorrect": 2.9,
@@ -1054,7 +1101,9 @@
               "Correct20s": 6,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 2nd-Under",
@@ -1066,9 +1115,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 17,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -1078,7 +1129,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly Princess Team",
@@ -1090,9 +1143,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 17,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -1102,7 +1157,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "The Ridge Assembly",
@@ -1114,9 +1171,11 @@
             "City": "Sherwood",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 5,
               "IsTie": false,
               "TotalPoints": 280,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 40.0,
               "AverageCorrect": 3.4,
@@ -1126,7 +1185,9 @@
               "Correct20s": 1,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly - Kayden's Kids",
@@ -1138,9 +1199,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 17,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -1150,7 +1213,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 2nd-Under",
@@ -1162,9 +1227,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 1,
               "IsTie": false,
               "TotalPoints": 480,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 68.6,
               "AverageCorrect": 4.4,
@@ -1174,7 +1241,9 @@
               "Correct20s": 14,
               "Correct30s": 2,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 2nd-Under",
@@ -1186,9 +1255,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 17,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -1198,7 +1269,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly 'A' team",
@@ -1210,9 +1283,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 13,
               "IsTie": false,
               "TotalPoints": 80,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 11.4,
               "AverageCorrect": 1.3,
@@ -1222,7 +1297,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "The Ridge Assembly",
@@ -1234,9 +1311,11 @@
             "City": "Sherwood",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 4,
               "IsTie": false,
               "TotalPoints": 290,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 41.4,
               "AverageCorrect": 3.7,
@@ -1246,7 +1325,9 @@
               "Correct20s": 1,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 2nd-Under",
@@ -1258,9 +1339,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 17,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -1270,21 +1353,25 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Cabot Assembly",
             "YearsQuizzing": null,
-            "Id": "q_f70c8f62-f2cd-4ad2-abde-4277d976cd72_191",
+            "Id": "q_f70c8f62f2cd4ad2abde4277d976cd72_191",
             "Name": "Norah Sanders",
             "ChurchId": null,
             "ChurchName": "The Assembly Cabot",
             "City": "Cabot/AR",
             "State": null,
             "Scores": {
+              "MaxPoints": null,
               "Rank": 9,
               "IsTie": false,
               "TotalPoints": 165,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 23.6,
               "AverageCorrect": 2.4,
@@ -1294,7 +1381,9 @@
               "Correct20s": 1,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "The Ridge Assembly",
@@ -1306,9 +1395,11 @@
             "City": "Sherwood",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 16,
               "IsTie": false,
               "TotalPoints": 5,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.7,
               "AverageCorrect": 0.1,
@@ -1318,7 +1409,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly - Kayden's Kids",
@@ -1330,9 +1423,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 30,
               "IsTie": false,
               "TotalPoints": -45,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": -6.4,
               "AverageCorrect": 0.0,
@@ -1342,21 +1437,25 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Cabot Assembly",
             "YearsQuizzing": null,
-            "Id": "q_f70c8f62-f2cd-4ad2-abde-4277d976cd72_194",
+            "Id": "q_f70c8f62f2cd4ad2abde4277d976cd72_194",
             "Name": "Owen Pruett",
             "ChurchId": null,
             "ChurchName": "The Assembly Cabot",
             "City": "Cabot/AR",
             "State": null,
             "Scores": {
+              "MaxPoints": null,
               "Rank": 15,
               "IsTie": false,
               "TotalPoints": 30,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 4.3,
               "AverageCorrect": 0.4,
@@ -1366,7 +1465,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly Princess Team",
@@ -1378,9 +1479,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 28,
               "IsTie": false,
               "TotalPoints": -5,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": -0.7,
               "AverageCorrect": 0.4,
@@ -1390,7 +1493,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly 'A' team",
@@ -1402,9 +1507,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 6,
               "IsTie": false,
               "TotalPoints": 255,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 36.4,
               "AverageCorrect": 2.9,
@@ -1414,7 +1521,9 @@
               "Correct20s": 6,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 2nd-Under",
@@ -1426,9 +1535,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 17,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -1438,7 +1549,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Calvary Full Gospel (Cardwell) #3",
@@ -1450,9 +1563,11 @@
             "City": "Cardwell",
             "State": "MO",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 2,
               "IsTie": false,
               "TotalPoints": 440,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 62.9,
               "AverageCorrect": 5.6,
@@ -1462,7 +1577,9 @@
               "Correct20s": 3,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Life Connections",
@@ -1474,9 +1591,11 @@
             "City": "Mt. Vernon",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 3,
               "IsTie": false,
               "TotalPoints": 345,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 49.3,
               "AverageCorrect": 4.9,
@@ -1486,21 +1605,25 @@
               "Correct20s": 1,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Cabot Assembly",
             "YearsQuizzing": null,
-            "Id": "q_f70c8f62-f2cd-4ad2-abde-4277d976cd72_192",
+            "Id": "q_f70c8f62f2cd4ad2abde4277d976cd72_192",
             "Name": "Zeke Sullivan",
             "ChurchId": null,
             "ChurchName": "The Assembly Cabot",
             "City": "Cabot/AR",
             "State": null,
             "Scores": {
+              "MaxPoints": null,
               "Rank": 8,
               "IsTie": false,
               "TotalPoints": 190,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 27.1,
               "AverageCorrect": 1.9,
@@ -1510,21 +1633,25 @@
               "Correct20s": 6,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Cabot Assembly",
             "YearsQuizzing": null,
-            "Id": "q_f70c8f62-f2cd-4ad2-abde-4277d976cd72_193",
+            "Id": "q_f70c8f62f2cd4ad2abde4277d976cd72_193",
             "Name": "Zellie Sullivan",
             "ChurchId": null,
             "ChurchName": "The Assembly Cabot",
             "City": "Cabot/AR",
             "State": null,
             "Scores": {
+              "MaxPoints": null,
               "Rank": 10,
               "IsTie": false,
               "TotalPoints": 125,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 17.9,
               "AverageCorrect": 2.0,
@@ -1534,7 +1661,9 @@
               "Correct20s": 3,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           }
         ],
         "RankedQuizzers": [
@@ -1578,6 +1707,7 @@
         "MeetNames": null,
         "Rooms": [
           {
+            "RoomId": 1,
             "Name": "A",
             "Matches": [
               {
@@ -1585,6 +1715,8 @@
                 "LinkedMeet": null,
                 "Team1": 7,
                 "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1593,6 +1725,8 @@
                 "LinkedMeet": null,
                 "Team1": 2,
                 "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1601,6 +1735,8 @@
                 "LinkedMeet": null,
                 "Team1": 3,
                 "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1609,6 +1745,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1617,6 +1755,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1625,6 +1765,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1633,12 +1775,15 @@
                 "LinkedMeet": null,
                 "Team1": 7,
                 "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               }
             ]
           },
           {
+            "RoomId": 2,
             "Name": "B",
             "Matches": [
               {
@@ -1646,6 +1791,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1654,6 +1801,8 @@
                 "LinkedMeet": null,
                 "Team1": 3,
                 "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1662,6 +1811,8 @@
                 "LinkedMeet": null,
                 "Team1": 7,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1670,6 +1821,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1678,6 +1831,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 7,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1686,6 +1841,8 @@
                 "LinkedMeet": null,
                 "Team1": 3,
                 "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1694,12 +1851,15 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               }
             ]
           },
           {
+            "RoomId": 3,
             "Name": "C",
             "Matches": [
               {
@@ -1707,6 +1867,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1715,6 +1877,8 @@
                 "LinkedMeet": null,
                 "Team1": 7,
                 "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1723,6 +1887,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1731,6 +1897,8 @@
                 "LinkedMeet": null,
                 "Team1": 6,
                 "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1739,6 +1907,8 @@
                 "LinkedMeet": null,
                 "Team1": 1,
                 "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1747,6 +1917,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 7,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1755,12 +1927,15 @@
                 "LinkedMeet": null,
                 "Team1": 3,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               }
             ]
           },
           {
+            "RoomId": 4,
             "Name": "D",
             "Matches": [
               {
@@ -1768,6 +1943,8 @@
                 "LinkedMeet": null,
                 "Team1": 6,
                 "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1776,6 +1953,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1784,6 +1963,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1792,6 +1973,8 @@
                 "LinkedMeet": null,
                 "Team1": 7,
                 "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1800,6 +1983,8 @@
                 "LinkedMeet": null,
                 "Team1": 6,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1808,6 +1993,8 @@
                 "LinkedMeet": null,
                 "Team1": 1,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -1816,6 +2003,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               }
@@ -1889,6 +2078,7 @@
         "LastUpdated": "3/9/26 3:48 AM",
         "DatabaseLastUpdated": "2026-03-09T00:56:55.9161678+00:00",
         "CompetitionType": "JBQ",
+        "IsIndividualCompetition": false,
         "Teams": [
           {
             "CoachName": "Brenda Sullivan",
@@ -1897,55 +2087,7 @@
               11,
               12
             ],
-            "Matches": [
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 80,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 160,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 95,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 165,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 190,
-                "OtherTeam": 4
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_87a30bd4-d45d-4809-bf42-83cf1228f254",
+            "Id": "t_87a30bd4d45d4809bf4283cf1228f254",
             "Name": "Bethel Assembly of God #1",
             "ChurchId": "a1419390-e46e-4a8e-9cee-1b99e83594c8",
             "ChurchName": "Bethel Assembly of God",
@@ -1958,6 +2100,7 @@
               "Rank": 1,
               "IsTie": false,
               "TotalPoints": 690,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 138.0,
               "AverageCorrect": 8.4,
@@ -1967,7 +2110,55 @@
               "Correct20s": 14,
               "Correct30s": 9,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 80,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 160,
+                "OtherTeam": 5,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 95,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 165,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 190,
+                "OtherTeam": 4,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Ashley Johnson",
@@ -1976,55 +2167,7 @@
               14,
               17
             ],
-            "Matches": [
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 20,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 40,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 85,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 90,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 80,
-                "OtherTeam": 3
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_86a23b8e-465e-4b4c-9ddf-546621323604",
+            "Id": "t_86a23b8e465e4b4c9ddf546621323604",
             "Name": "Bethel Assembly of God #2",
             "ChurchId": "a1419390-e46e-4a8e-9cee-1b99e83594c8",
             "ChurchName": "Bethel Assembly of God",
@@ -2037,6 +2180,7 @@
               "Rank": 6,
               "IsTie": false,
               "TotalPoints": 315,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 63.0,
               "AverageCorrect": 5.0,
@@ -2046,7 +2190,55 @@
               "Correct20s": 10,
               "Correct30s": 1,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 5,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 40,
+                "OtherTeam": 2,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 85,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 80,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": null,
@@ -2056,55 +2248,7 @@
               6,
               22
             ],
-            "Matches": [
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 75,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 50,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 50,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 50,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 20,
-                "OtherTeam": 5
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_f70c8f62-f2cd-4ad2-abde-4277d976cd72_23",
+            "Id": "t_f70c8f62f2cd4ad2abde4277d976cd72_23",
             "Name": "Cabot Assembly",
             "ChurchId": null,
             "ChurchName": "The Asembly Cabot",
@@ -2117,6 +2261,7 @@
               "Rank": 5,
               "IsTie": false,
               "TotalPoints": 245,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 49.0,
               "AverageCorrect": 4.6,
@@ -2126,7 +2271,55 @@
               "Correct20s": 3,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 75,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 50,
+                "OtherTeam": 1,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 5,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Jonathan Wright",
@@ -2134,55 +2327,7 @@
               4,
               5
             ],
-            "Matches": [
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 110,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 90,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 90,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 145,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 110,
-                "OtherTeam": 1
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_13096380-833b-4bae-8a13-e98ae71c8789",
+            "Id": "t_13096380833b4bae8a13e98ae71c8789",
             "Name": "Calvary Full Gospel (Cardwell) #2",
             "ChurchId": "73c64732-3f0d-4676-6f90-08de2c30a0ac",
             "ChurchName": "Calvary Full Gospel",
@@ -2195,6 +2340,7 @@
               "Rank": 3,
               "IsTie": false,
               "TotalPoints": 545,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 109.0,
               "AverageCorrect": 7.6,
@@ -2204,7 +2350,55 @@
               "Correct20s": 16,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 110,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 4,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 145,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 110,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Angie Witcher",
@@ -2218,55 +2412,7 @@
               20,
               21
             ],
-            "Matches": [
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 125,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 160,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 75,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 20,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 140,
-                "OtherTeam": 0
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_4ad6c180-5d82-4a64-986c-cbe50ab6f756",
+            "Id": "t_4ad6c1805d824a64986ccbe50ab6f756",
             "Name": "City Hope Church (Jacksonville) #1 3rd-4th",
             "ChurchId": "f820ce13-8b57-42d5-8371-4fef44a8e98a",
             "ChurchName": "City Hope Church",
@@ -2279,6 +2425,7 @@
               "Rank": 4,
               "IsTie": false,
               "TotalPoints": 520,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 104.0,
               "AverageCorrect": 7.2,
@@ -2288,7 +2435,55 @@
               "Correct20s": 9,
               "Correct30s": 3,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 125,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 160,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 75,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 140,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Colton Curtis",
@@ -2297,55 +2492,7 @@
               10,
               15
             ],
-            "Matches": [
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 255,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 35,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 115,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 180,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 215,
-                "OtherTeam": 2
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_e30e508b-0b68-4d35-ae03-947ad277ce99",
+            "Id": "t_e30e508b0b684d35ae03947ad277ce99",
             "Name": "Searcy Sharks 3/4",
             "ChurchId": "a42d5f29-9e55-466c-9d82-1e717fe76ec8",
             "ChurchName": "Searcy First Assembly",
@@ -2358,6 +2505,7 @@
               "Rank": 2,
               "IsTie": false,
               "TotalPoints": 800,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 160.0,
               "AverageCorrect": 11.0,
@@ -2367,7 +2515,55 @@
               "Correct20s": 15,
               "Correct30s": 7,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 255,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 35,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 115,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 180,
+                "OtherTeam": 4,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 215,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           }
         ],
         "RankedTeams": [
@@ -2395,9 +2591,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 14,
               "IsTie": false,
               "TotalPoints": 0,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -2407,21 +2605,25 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Cabot Assembly",
             "YearsQuizzing": null,
-            "Id": "q_f70c8f62-f2cd-4ad2-abde-4277d976cd72_201",
+            "Id": "q_f70c8f62f2cd4ad2abde4277d976cd72_201",
             "Name": "Beau Pruett",
             "ChurchId": null,
             "ChurchName": "The Asembly Cabot",
             "City": "Cabot/AR",
             "State": null,
             "Scores": {
+              "MaxPoints": null,
               "Rank": 10,
               "IsTie": false,
               "TotalPoints": 80,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 16.0,
               "AverageCorrect": 1.8,
@@ -2431,21 +2633,25 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Cabot Assembly",
             "YearsQuizzing": null,
-            "Id": "q_f70c8f62-f2cd-4ad2-abde-4277d976cd72_200",
+            "Id": "q_f70c8f62f2cd4ad2abde4277d976cd72_200",
             "Name": "Blade Turner",
             "ChurchId": null,
             "ChurchName": "The Asembly Cabot",
             "City": "Cabot/AR",
             "State": null,
             "Scores": {
+              "MaxPoints": null,
               "Rank": 8,
               "IsTie": false,
               "TotalPoints": 165,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 33.0,
               "AverageCorrect": 2.8,
@@ -2455,7 +2661,9 @@
               "Correct20s": 3,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Searcy Sharks 3/4",
@@ -2467,9 +2675,11 @@
             "City": "Searcy",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 3,
               "IsTie": false,
               "TotalPoints": 450,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 90.0,
               "AverageCorrect": 5.0,
@@ -2479,7 +2689,9 @@
               "Correct20s": 7,
               "Correct30s": 6,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Calvary Full Gospel (Cardwell) #2",
@@ -2491,9 +2703,11 @@
             "City": "Cardwell",
             "State": "MO",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 2,
               "IsTie": false,
               "TotalPoints": 480,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 96.0,
               "AverageCorrect": 6.0,
@@ -2503,7 +2717,9 @@
               "Correct20s": 16,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Calvary Full Gospel (Cardwell) #2",
@@ -2515,9 +2731,11 @@
             "City": "Cardwell",
             "State": "MO",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 11,
               "IsTie": false,
               "TotalPoints": 65,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 13.0,
               "AverageCorrect": 1.6,
@@ -2527,21 +2745,25 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Cabot Assembly",
             "YearsQuizzing": null,
-            "Id": "q_f70c8f62-f2cd-4ad2-abde-4277d976cd72_202",
+            "Id": "q_f70c8f62f2cd4ad2abde4277d976cd72_202",
             "Name": "Easton Huckey",
             "ChurchId": null,
             "ChurchName": "The Asembly Cabot",
             "City": "Cabot/AR",
             "State": null,
             "Scores": {
+              "MaxPoints": null,
               "Rank": 14,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -2551,7 +2773,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #2",
@@ -2563,9 +2787,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 23,
               "IsTie": false,
               "TotalPoints": -5,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": -1.0,
               "AverageCorrect": 0.0,
@@ -2575,7 +2801,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 3rd-4th",
@@ -2587,9 +2815,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 14,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -2599,7 +2829,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #1",
@@ -2611,9 +2843,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 14,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -2623,7 +2857,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Searcy Sharks 3/4",
@@ -2635,9 +2871,11 @@
             "City": "Searcy",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 5,
               "IsTie": false,
               "TotalPoints": 320,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 64.0,
               "AverageCorrect": 5.2,
@@ -2647,7 +2885,9 @@
               "Correct20s": 7,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #1",
@@ -2659,9 +2899,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 7,
               "IsTie": false,
               "TotalPoints": 190,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 38.0,
               "AverageCorrect": 3.8,
@@ -2671,7 +2913,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #1",
@@ -2683,9 +2927,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 1,
               "IsTie": false,
               "TotalPoints": 500,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 100.0,
               "AverageCorrect": 4.6,
@@ -2695,7 +2941,9 @@
               "Correct20s": 14,
               "Correct30s": 9,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 3rd-4th",
@@ -2707,9 +2955,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 14,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -2719,7 +2969,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #2",
@@ -2731,9 +2983,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 6,
               "IsTie": false,
               "TotalPoints": 305,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 61.0,
               "AverageCorrect": 4.6,
@@ -2743,21 +2997,25 @@
               "Correct20s": 10,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Searcy Sharks 3/4",
             "YearsQuizzing": null,
-            "Id": "q_f70c8f62-f2cd-4ad2-abde-4277d976cd72_157",
+            "Id": "q_f70c8f62f2cd4ad2abde4277d976cd72_157",
             "Name": "Lewis Alexander",
             "ChurchId": "a42d5f29-9e55-466c-9d82-1e717fe76ec8",
             "ChurchName": "Searcy First Assembly",
             "City": "Searcy",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 12,
               "IsTie": false,
               "TotalPoints": 30,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 6.0,
               "AverageCorrect": 0.8,
@@ -2767,7 +3025,9 @@
               "Correct20s": 1,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 3rd-4th",
@@ -2779,9 +3039,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 14,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -2791,7 +3053,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #2",
@@ -2803,9 +3067,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 13,
               "IsTie": false,
               "TotalPoints": 15,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 3.0,
               "AverageCorrect": 0.4,
@@ -2815,7 +3081,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 3rd-4th",
@@ -2827,9 +3095,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 9,
               "IsTie": false,
               "TotalPoints": 155,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 31.0,
               "AverageCorrect": 3.0,
@@ -2839,7 +3109,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 3rd-4th",
@@ -2851,9 +3123,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 4,
               "IsTie": false,
               "TotalPoints": 365,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 73.0,
               "AverageCorrect": 4.2,
@@ -2863,7 +3137,9 @@
               "Correct20s": 9,
               "Correct30s": 3,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 3rd-4th",
@@ -2875,9 +3151,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 14,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -2887,7 +3165,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 3rd-4th",
@@ -2899,9 +3179,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 14,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -2911,21 +3193,25 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Cabot Assembly",
             "YearsQuizzing": null,
-            "Id": "q_f70c8f62-f2cd-4ad2-abde-4277d976cd72_203",
+            "Id": "q_f70c8f62f2cd4ad2abde4277d976cd72_203",
             "Name": "Waylon Huckey",
             "ChurchId": null,
             "ChurchName": "The Asembly Cabot",
             "City": "Cabot/AR",
             "State": null,
             "Scores": {
+              "MaxPoints": null,
               "Rank": 14,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 5,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -2935,7 +3221,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           }
         ],
         "RankedQuizzers": [
@@ -2972,6 +3260,7 @@
         "MeetNames": null,
         "Rooms": [
           {
+            "RoomId": 1,
             "Name": "A",
             "Matches": [
               {
@@ -2979,6 +3268,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -2987,6 +3278,8 @@
                 "LinkedMeet": null,
                 "Team1": 3,
                 "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -2995,6 +3288,8 @@
                 "LinkedMeet": null,
                 "Team1": 0,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -3003,6 +3298,8 @@
                 "LinkedMeet": null,
                 "Team1": 0,
                 "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -3011,12 +3308,15 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               }
             ]
           },
           {
+            "RoomId": 2,
             "Name": "B",
             "Matches": [
               {
@@ -3024,6 +3324,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -3032,6 +3334,8 @@
                 "LinkedMeet": null,
                 "Team1": 0,
                 "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -3040,6 +3344,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -3048,6 +3354,8 @@
                 "LinkedMeet": null,
                 "Team1": 3,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -3056,12 +3364,15 @@
                 "LinkedMeet": null,
                 "Team1": 3,
                 "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               }
             ]
           },
           {
+            "RoomId": 3,
             "Name": "C",
             "Matches": [
               {
@@ -3069,6 +3380,8 @@
                 "LinkedMeet": null,
                 "Team1": 0,
                 "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -3077,6 +3390,8 @@
                 "LinkedMeet": null,
                 "Team1": 2,
                 "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -3085,6 +3400,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -3093,6 +3410,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -3101,6 +3420,8 @@
                 "LinkedMeet": null,
                 "Team1": 0,
                 "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               }
@@ -3162,6 +3483,7 @@
         "LastUpdated": "3/9/26 3:48 AM",
         "DatabaseLastUpdated": "2026-03-09T00:56:55.9161678+00:00",
         "CompetitionType": "JBQ",
+        "IsIndividualCompetition": false,
         "Teams": [
           {
             "CoachName": "Melonie Burton",
@@ -3172,73 +3494,7 @@
               24,
               28
             ],
-            "Matches": [
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 25,
-                "OtherTeam": 7
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 90,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 90,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 80,
-                "OtherTeam": 6
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 40,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 45,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 60,
-                "OtherTeam": 5
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_39719b35-60e3-4852-973d-81468c2506d2",
+            "Id": "t_39719b3560e34852973d81468c2506d2",
             "Name": "Bethel Assembly of God #1",
             "ChurchId": "a1419390-e46e-4a8e-9cee-1b99e83594c8",
             "ChurchName": "Bethel Assembly of God",
@@ -3251,6 +3507,7 @@
               "Rank": 6,
               "IsTie": false,
               "TotalPoints": 430,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 61.4,
               "AverageCorrect": 5.3,
@@ -3260,7 +3517,73 @@
               "Correct20s": 6,
               "Correct30s": 1,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 25,
+                "OtherTeam": 7,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 90,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 4,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 80,
+                "OtherTeam": 6,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 40,
+                "OtherTeam": 1,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 45,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 60,
+                "OtherTeam": 5,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Beth Smith",
@@ -3270,73 +3593,7 @@
               26,
               29
             ],
-            "Matches": [
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 210,
-                "OtherTeam": 6
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 130,
-                "OtherTeam": 7
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 290,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 130,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 260,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 215,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 95,
-                "OtherTeam": 4
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_6e9d9856-b73a-4c58-a738-d32eda2e613c",
+            "Id": "t_6e9d9856b73a4c58a738d32eda2e613c",
             "Name": "Bethel Assembly of God #2",
             "ChurchId": "a1419390-e46e-4a8e-9cee-1b99e83594c8",
             "ChurchName": "Bethel Assembly of God",
@@ -3349,6 +3606,7 @@
               "Rank": 2,
               "IsTie": false,
               "TotalPoints": 1330,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 190.0,
               "AverageCorrect": 12.1,
@@ -3358,7 +3616,73 @@
               "Correct20s": 31,
               "Correct30s": 6,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 210,
+                "OtherTeam": 6,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 130,
+                "OtherTeam": 7,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 290,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 130,
+                "OtherTeam": 5,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 260,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 215,
+                "OtherTeam": 2,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 95,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Matthew Davidson",
@@ -3368,73 +3692,7 @@
               13,
               22
             ],
-            "Matches": [
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 25,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 0,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": -10,
-                "OtherTeam": 7
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 10,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 0,
-                "OtherTeam": 6
-              },
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 0,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 20,
-                "OtherTeam": 3
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_f42044a6-30d1-40d7-8046-3f25743ab09f",
+            "Id": "t_f42044a630d140d780463f25743ab09f",
             "Name": "Calvary Full Gospel (Cardwell #1",
             "ChurchId": "73c64732-3f0d-4676-6f90-08de2c30a0ac",
             "ChurchName": "Calvary Full Gospel",
@@ -3447,6 +3705,7 @@
               "Rank": 8,
               "IsTie": false,
               "TotalPoints": 45,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 6.4,
               "AverageCorrect": 1.0,
@@ -3456,7 +3715,73 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 25,
+                "OtherTeam": 5,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": -10,
+                "OtherTeam": 7,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 10,
+                "OtherTeam": 4,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 6,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 1,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Gloria Taylor",
@@ -3465,73 +3790,7 @@
               14,
               21
             ],
-            "Matches": [
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 30,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 40,
-                "OtherTeam": 6
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 10,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 100,
-                "OtherTeam": 7
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 60,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 70,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 130,
-                "OtherTeam": 2
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_bd175003-9d69-41e5-b38a-724e6502afa5",
+            "Id": "t_bd1750039d6941e5b38a724e6502afa5",
             "Name": "City Hope Church (Jacksonville) #1 5th-6th",
             "ChurchId": "f820ce13-8b57-42d5-8371-4fef44a8e98a",
             "ChurchName": "City Hope Church",
@@ -3544,6 +3803,7 @@
               "Rank": 4,
               "IsTie": false,
               "TotalPoints": 440,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 62.9,
               "AverageCorrect": 4.6,
@@ -3553,7 +3813,73 @@
               "Correct20s": 10,
               "Correct30s": 0,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 30,
+                "OtherTeam": 4,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 40,
+                "OtherTeam": 6,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 10,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 100,
+                "OtherTeam": 7,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 60,
+                "OtherTeam": 5,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 70,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 130,
+                "OtherTeam": 2,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Jan Maxey",
@@ -3563,73 +3889,7 @@
               4,
               8
             ],
-            "Matches": [
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 170,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 110,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 200,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 210,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 205,
-                "OtherTeam": 7
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 215,
-                "OtherTeam": 6
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 145,
-                "OtherTeam": 1
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_9ef82667-381e-4fd2-ae9b-0df0cdcc23f4",
+            "Id": "t_9ef82667381e4fd2ae9b0df0cdcc23f4",
             "Name": "City Hope Church (Jacksonville) #2 5th-6th",
             "ChurchId": "f820ce13-8b57-42d5-8371-4fef44a8e98a",
             "ChurchName": "City Hope Church",
@@ -3642,6 +3902,7 @@
               "Rank": 1,
               "IsTie": false,
               "TotalPoints": 1255,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 179.3,
               "AverageCorrect": 11.4,
@@ -3651,7 +3912,73 @@
               "Correct20s": 39,
               "Correct30s": 3,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 170,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 110,
+                "OtherTeam": 5,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 200,
+                "OtherTeam": 0,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 210,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 205,
+                "OtherTeam": 7,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 215,
+                "OtherTeam": 6,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 145,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Anna Stout",
@@ -3660,73 +3987,7 @@
               11,
               23
             ],
-            "Matches": [
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 215,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 100,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 225,
-                "OtherTeam": 6
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 110,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 230,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "W",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 255,
-                "OtherTeam": 7
-              },
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 170,
-                "OtherTeam": 0
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_d7f713c7-5ca5-4af7-a6ef-4f3f92f94823",
+            "Id": "t_d7f713c75ca54af7a6ef4f3f92f94823",
             "Name": "City Hope Church (Jacksonville) #3 5th-6th",
             "ChurchId": "f820ce13-8b57-42d5-8371-4fef44a8e98a",
             "ChurchName": "City Hope Church",
@@ -3739,6 +4000,7 @@
               "Rank": 3,
               "IsTie": false,
               "TotalPoints": 1305,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 186.4,
               "AverageCorrect": 11.1,
@@ -3748,7 +4010,73 @@
               "Correct20s": 24,
               "Correct30s": 17,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 215,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 100,
+                "OtherTeam": 4,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 225,
+                "OtherTeam": 6,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 110,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 230,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 255,
+                "OtherTeam": 7,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 170,
+                "OtherTeam": 0,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Hannah West",
@@ -3760,73 +4088,7 @@
               31,
               32
             ],
-            "Matches": [
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 35,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 135,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 25,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 45,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "W",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 105,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 0,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "L",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 90,
-                "OtherTeam": 7
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_d167653c-5614-43c5-a19e-2e9db1ab9b7e",
+            "Id": "t_d167653c561443c5a19e2e9db1ab9b7e",
             "Name": "Life Connections",
             "ChurchId": "52ad0f77-fef9-4ffc-039f-08dcfcdc9f43",
             "ChurchName": "El Paso Life Connections",
@@ -3839,6 +4101,7 @@
               "Rank": 7,
               "IsTie": false,
               "TotalPoints": 435,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 62.1,
               "AverageCorrect": 5.6,
@@ -3848,7 +4111,73 @@
               "Correct20s": 14,
               "Correct30s": 2,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 35,
+                "OtherTeam": 1,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 135,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 25,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 45,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 105,
+                "OtherTeam": 2,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 4,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 7,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           },
           {
             "CoachName": "Alexis Garcia",
@@ -3859,73 +4188,7 @@
               30,
               33
             ],
-            "Matches": [
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 115,
-                "OtherTeam": 0
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 20,
-                "OtherTeam": 1
-              },
-              {
-                "Result": "W",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 85,
-                "OtherTeam": 2
-              },
-              {
-                "Result": "L",
-                "RoomId": 4,
-                "Room": "D",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 60,
-                "OtherTeam": 3
-              },
-              {
-                "Result": "L",
-                "RoomId": 2,
-                "Room": "B",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 70,
-                "OtherTeam": 4
-              },
-              {
-                "Result": "L",
-                "RoomId": 3,
-                "Room": "C",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 35,
-                "OtherTeam": 5
-              },
-              {
-                "Result": "W",
-                "RoomId": 1,
-                "Room": "A",
-                "State": "Completed",
-                "CurrentQuestion": null,
-                "Score": 130,
-                "OtherTeam": 6
-              }
-            ],
-            "CurrentMatchId": null,
-            "Id": "t_970c9cda-6215-41f6-ab35-7329ab8ce7e7",
+            "Id": "t_970c9cda621541f6ab357329ab8ce7e7",
             "Name": "Searcy Sharks 5/6",
             "ChurchId": "a42d5f29-9e55-466c-9d82-1e717fe76ec8",
             "ChurchName": "Searcy First Assembly",
@@ -3938,6 +4201,7 @@
               "Rank": 5,
               "IsTie": false,
               "TotalPoints": 515,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 73.6,
               "AverageCorrect": 6.1,
@@ -3947,7 +4211,73 @@
               "Correct20s": 7,
               "Correct30s": 2,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 115,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 1,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 85,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 60,
+                "OtherTeam": 3,
+                "RoomId": 4,
+                "Room": "D",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 70,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "B",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 35,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "C",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 130,
+                "OtherTeam": 6,
+                "RoomId": 1,
+                "Room": "A",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
           }
         ],
         "RankedTeams": [
@@ -3970,16 +4300,18 @@
           {
             "TeamName": "City Hope Church (Jacksonville) #2 5th-6th",
             "YearsQuizzing": null,
-            "Id": "q_f70c8f62-f2cd-4ad2-abde-4277d976cd72_121",
+            "Id": "q_f70c8f62f2cd4ad2abde4277d976cd72_121",
             "Name": "Addilyn Durham",
             "ChurchId": "f820ce13-8b57-42d5-8371-4fef44a8e98a",
             "ChurchName": "City Hope Church",
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 2,
               "IsTie": false,
               "TotalPoints": 870,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 124.3,
               "AverageCorrect": 6.0,
@@ -3989,21 +4321,25 @@
               "Correct20s": 36,
               "Correct30s": 2,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #2 5th-6th",
             "YearsQuizzing": null,
-            "Id": "q_f70c8f62-f2cd-4ad2-abde-4277d976cd72_122",
+            "Id": "q_f70c8f62f2cd4ad2abde4277d976cd72_122",
             "Name": "Addy Ingram",
             "ChurchId": "f820ce13-8b57-42d5-8371-4fef44a8e98a",
             "ChurchName": "City Hope Church",
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 26,
               "IsTie": false,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -4013,7 +4349,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 1
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Calvary Full Gospel (Cardwell #1",
@@ -4025,9 +4363,11 @@
             "City": "Cardwell",
             "State": "MO",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 24,
               "IsTie": false,
               "TotalPoints": 10,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 1.4,
               "AverageCorrect": 0.1,
@@ -4037,7 +4377,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Life Connections",
@@ -4049,9 +4391,11 @@
             "City": "Mt. Vernon",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 10,
               "IsTie": false,
               "TotalPoints": 175,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 25.0,
               "AverageCorrect": 1.3,
@@ -4061,7 +4405,9 @@
               "Correct20s": 8,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #2 5th-6th",
@@ -4073,9 +4419,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 15,
               "IsTie": false,
               "TotalPoints": 110,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 15.7,
               "AverageCorrect": 1.7,
@@ -4085,7 +4433,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Life Connections",
@@ -4097,9 +4447,11 @@
             "City": "Mt. Vernon",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 26,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -4109,7 +4461,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 1
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #2",
@@ -4121,9 +4475,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 11,
               "IsTie": false,
               "TotalPoints": 155,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 22.1,
               "AverageCorrect": 2.3,
@@ -4133,7 +4489,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Searcy Sharks 5/6",
@@ -4145,9 +4503,11 @@
             "City": "Searcy",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 25,
               "IsTie": false,
               "TotalPoints": 5,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.7,
               "AverageCorrect": 0.1,
@@ -4157,7 +4517,9 @@
               "Correct20s": 1,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #2 5th-6th",
@@ -4169,9 +4531,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 8,
               "IsTie": false,
               "TotalPoints": 275,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 39.3,
               "AverageCorrect": 3.7,
@@ -4181,7 +4545,9 @@
               "Correct20s": 3,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #3 5th-6th",
@@ -4193,9 +4559,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 7,
               "IsTie": false,
               "TotalPoints": 340,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 48.6,
               "AverageCorrect": 4.9,
@@ -4205,7 +4573,9 @@
               "Correct20s": 1,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Calvary Full Gospel (Cardwell #1",
@@ -4217,9 +4587,11 @@
             "City": "Cardwell",
             "State": "MO",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 26,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -4229,7 +4601,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 1
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #3 5th-6th",
@@ -4241,9 +4615,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 1,
               "IsTie": false,
               "TotalPoints": 905,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 129.3,
               "AverageCorrect": 5.6,
@@ -4253,7 +4629,9 @@
               "Correct20s": 22,
               "Correct30s": 17,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 5th-6th",
@@ -4265,9 +4643,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 23,
               "IsTie": false,
               "TotalPoints": 20,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 2.9,
               "AverageCorrect": 0.3,
@@ -4277,7 +4657,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Calvary Full Gospel (Cardwell #1",
@@ -4289,9 +4671,11 @@
             "City": "Cardwell",
             "State": "MO",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 26,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -4301,21 +4685,25 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 1
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 5th-6th",
             "YearsQuizzing": null,
-            "Id": "q_f70c8f62-f2cd-4ad2-abde-4277d976cd72_112",
+            "Id": "q_f70c8f62f2cd4ad2abde4277d976cd72_112",
             "Name": "Jimmy Ingram",
             "ChurchId": "f820ce13-8b57-42d5-8371-4fef44a8e98a",
             "ChurchName": "City Hope Church",
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 20,
               "IsTie": false,
               "TotalPoints": 30,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 4.3,
               "AverageCorrect": 0.4,
@@ -4325,7 +4713,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 1
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #1",
@@ -4337,9 +4727,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 26,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -4349,7 +4741,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 1
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #2",
@@ -4361,9 +4755,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 20,
               "IsTie": true,
               "TotalPoints": 30,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 4.3,
               "AverageCorrect": 0.4,
@@ -4373,7 +4769,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 1
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Searcy Sharks 5/6",
@@ -4385,9 +4783,11 @@
             "City": "Searcy",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 26,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -4397,7 +4797,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 1
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #1",
@@ -4409,9 +4811,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 17,
               "IsTie": false,
               "TotalPoints": 70,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 10.0,
               "AverageCorrect": 0.9,
@@ -4421,7 +4825,9 @@
               "Correct20s": 1,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #1",
@@ -4433,9 +4839,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 26,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -4445,7 +4853,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 1
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Life Connections",
@@ -4457,9 +4867,11 @@
             "City": "Mt. Vernon",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 12,
               "IsTie": false,
               "TotalPoints": 155,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 22.1,
               "AverageCorrect": 1.7,
@@ -4469,7 +4881,9 @@
               "Correct20s": 6,
               "Correct30s": 1,
               "FootnoteIndex": 0
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #1 5th-6th",
@@ -4481,9 +4895,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 5,
               "IsTie": false,
               "TotalPoints": 390,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 55.7,
               "AverageCorrect": 3.9,
@@ -4493,7 +4909,9 @@
               "Correct20s": 10,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Calvary Full Gospel (Cardwell #1",
@@ -4505,9 +4923,11 @@
             "City": "Cardwell",
             "State": "MO",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 19,
               "IsTie": false,
               "TotalPoints": 35,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 5.0,
               "AverageCorrect": 0.9,
@@ -4517,7 +4937,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "City Hope Church (Jacksonville) #3 5th-6th",
@@ -4529,9 +4951,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 18,
               "IsTie": false,
               "TotalPoints": 60,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 8.6,
               "AverageCorrect": 0.7,
@@ -4541,7 +4965,9 @@
               "Correct20s": 1,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #1",
@@ -4553,9 +4979,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 6,
               "IsTie": false,
               "TotalPoints": 360,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 51.4,
               "AverageCorrect": 4.4,
@@ -4565,7 +4993,9 @@
               "Correct20s": 5,
               "Correct30s": 1,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Searcy Sharks 5/6",
@@ -4577,9 +5007,11 @@
             "City": "Searcy",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 9,
               "IsTie": false,
               "TotalPoints": 235,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 33.6,
               "AverageCorrect": 2.1,
@@ -4589,7 +5021,9 @@
               "Correct20s": 5,
               "Correct30s": 2,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #2",
@@ -4601,9 +5035,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 3,
               "IsTie": false,
               "TotalPoints": 630,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 90.0,
               "AverageCorrect": 5.6,
@@ -4613,7 +5049,9 @@
               "Correct20s": 14,
               "Correct30s": 2,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Life Connections",
@@ -4625,9 +5063,11 @@
             "City": "Mt. Vernon",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 16,
               "IsTie": false,
               "TotalPoints": 75,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 10.7,
               "AverageCorrect": 1.4,
@@ -4637,7 +5077,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #1",
@@ -4649,9 +5091,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 26,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -4661,7 +5105,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 1
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Bethel Assembly of God #2",
@@ -4673,9 +5119,11 @@
             "City": "Jacksonville",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 4,
               "IsTie": false,
               "TotalPoints": 515,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 73.6,
               "AverageCorrect": 3.9,
@@ -4685,7 +5133,9 @@
               "Correct20s": 17,
               "Correct30s": 4,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Searcy Sharks 5/6",
@@ -4697,9 +5147,11 @@
             "City": "Searcy",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 13,
               "IsTie": false,
               "TotalPoints": 140,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 20.0,
               "AverageCorrect": 1.9,
@@ -4709,7 +5161,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Life Connections",
@@ -4721,9 +5175,11 @@
             "City": "Mt. Vernon",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 20,
               "IsTie": true,
               "TotalPoints": 30,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 4.3,
               "AverageCorrect": 1.1,
@@ -4733,7 +5189,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 1
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Life Connections",
@@ -4745,9 +5203,11 @@
             "City": "Mt. Vernon",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 26,
               "IsTie": true,
               "TotalPoints": 0,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 0.0,
               "AverageCorrect": 0.0,
@@ -4757,7 +5217,9 @@
               "Correct20s": 0,
               "Correct30s": 0,
               "FootnoteIndex": 1
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           },
           {
             "TeamName": "Searcy Sharks 5/6",
@@ -4769,9 +5231,11 @@
             "City": "Searcy",
             "State": "AR",
             "Scores": {
+              "MaxPoints": null,
               "Rank": 14,
               "IsTie": false,
               "TotalPoints": 135,
+              "Rounds": 7,
               "PerMeetTotalPoints": null,
               "AveragePoints": 19.3,
               "AverageCorrect": 2.0,
@@ -4781,7 +5245,9 @@
               "Correct20s": 1,
               "Correct30s": 0,
               "FootnoteIndex": null
-            }
+            },
+            "Matches": null,
+            "CurrentMatchId": null
           }
         ],
         "RankedQuizzers": [
@@ -4833,6 +5299,7 @@
         "MeetNames": null,
         "Rooms": [
           {
+            "RoomId": 1,
             "Name": "A",
             "Matches": [
               {
@@ -4840,6 +5307,8 @@
                 "LinkedMeet": null,
                 "Team1": 7,
                 "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4848,6 +5317,8 @@
                 "LinkedMeet": null,
                 "Team1": 0,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4856,6 +5327,8 @@
                 "LinkedMeet": null,
                 "Team1": 1,
                 "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4864,6 +5337,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4872,6 +5347,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4880,6 +5357,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4888,12 +5367,15 @@
                 "LinkedMeet": null,
                 "Team1": 7,
                 "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               }
             ]
           },
           {
+            "RoomId": 2,
             "Name": "B",
             "Matches": [
               {
@@ -4901,6 +5383,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4909,6 +5393,8 @@
                 "LinkedMeet": null,
                 "Team1": 3,
                 "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4917,6 +5403,8 @@
                 "LinkedMeet": null,
                 "Team1": 7,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4925,6 +5413,8 @@
                 "LinkedMeet": null,
                 "Team1": 1,
                 "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4933,6 +5423,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 7,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4941,6 +5433,8 @@
                 "LinkedMeet": null,
                 "Team1": 3,
                 "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4949,12 +5443,15 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               }
             ]
           },
           {
+            "RoomId": 3,
             "Name": "C",
             "Matches": [
               {
@@ -4962,6 +5459,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4970,6 +5469,8 @@
                 "LinkedMeet": null,
                 "Team1": 1,
                 "Team2": 7,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4978,6 +5479,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4986,6 +5489,8 @@
                 "LinkedMeet": null,
                 "Team1": 0,
                 "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -4994,6 +5499,8 @@
                 "LinkedMeet": null,
                 "Team1": 1,
                 "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -5002,6 +5509,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 7,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -5010,12 +5519,15 @@
                 "LinkedMeet": null,
                 "Team1": 3,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               }
             ]
           },
           {
+            "RoomId": 4,
             "Name": "D",
             "Matches": [
               {
@@ -5023,6 +5535,8 @@
                 "LinkedMeet": null,
                 "Team1": 1,
                 "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -5031,6 +5545,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -5039,6 +5555,8 @@
                 "LinkedMeet": null,
                 "Team1": 4,
                 "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -5047,6 +5565,8 @@
                 "LinkedMeet": null,
                 "Team1": 3,
                 "Team2": 7,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -5055,6 +5575,8 @@
                 "LinkedMeet": null,
                 "Team1": 6,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -5063,6 +5585,8 @@
                 "LinkedMeet": null,
                 "Team1": 1,
                 "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               },
@@ -5071,6 +5595,8 @@
                 "LinkedMeet": null,
                 "Team1": 5,
                 "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
                 "State": "Completed",
                 "Blockers": null
               }
@@ -5180,5 +5706,5 @@
       }
     }
   ],
-  "Freshness": "2026-03-09T00:56:56.6126788+00:00"
+  "Freshness": "2026-12-02T00:06:17.8072456+00:00"
 }
