@@ -181,6 +181,7 @@ export default function RegistrationProvider({ }: Props) {
     const [impactingChanges, setImpactingChanges] = useState<string[] | undefined>(undefined);
     const [isSavingRegistration, setIsSavingRegistration] = useState(false);
     const [savingError, setSavingError] = useState<string | undefined>(undefined);
+    const [savedAt, setSavedAt] = useState<number | null>(null);
 
     const saveRegistration =
         async () => {
@@ -342,6 +343,7 @@ export default function RegistrationProvider({ }: Props) {
             setIsSavingRegistration(true);
             setSavingError(undefined);
 
+            const isNewEvent = !updatedInfo.Id;
             const promise = updatedInfo.Id
                 ? EventsService.update(auth, updatedInfo)
                 : EventsService.create(auth, updatedInfo, clonePermissionsFromEventId);
@@ -352,7 +354,19 @@ export default function RegistrationProvider({ }: Props) {
                     setIsSavingRegistration(false);
                     setLatestEvent(updated);
 
-                    navigate(`/${updated.Id}/dashboard`);
+                    // A new event only has an address once it is saved, so it opens on its dashboard. An existing
+                    // event stays on the page, so the settings can be saved along the way.
+                    if (isNewEvent) {
+                        navigate(`/${updated.Id}/dashboard`);
+                        return;
+                    }
+
+                    // What was changed is saved now, so the next save doesn't warn about it again.
+                    setHasChangedFields(false);
+                    setHasChangedForms(false);
+                    setHasChangedCosts(false);
+                    setOtherInfo(o => ({ ...o, hasChangedScoring: false }));
+                    setSavedAt(Date.now());
                 })
                 .catch(err => {
                     if (err.message) {
@@ -389,6 +403,7 @@ export default function RegistrationProvider({ }: Props) {
                     registrationLink: info?.Id ? getRegistrationUrl(info.Id) : null,
                     isNewEvent: !info,
                     hasRegistrations: info?.HasAnyRegistrations || false,
+                    savedAt: savedAt,
                     saveRegistration: async () => {
                         // This is required to allow asynchronous saving of the state.
                         setInitializeSavingRegistration(true);

@@ -388,11 +388,12 @@ function buildSidebar(
             } as ReactSidebarGroup,
             reportsEntry,
             {
-                // Rare or risky actions sit under More.
+                // Rare or risky actions sit under More. It starts open, so Clone & Copy (copy this event's settings to a
+                // new event, or registrations from a previous one) can be found without knowing to look inside it.
                 type: 'group' as const,
                 label: "More",
                 icon: "fas faEllipsis",
-                collapsed: true,
+                collapsed: false,
                 entries: [permissionsEntry, emailEntry, cloneEntry, deleteEntry]
             } as ReactSidebarGroup);
 

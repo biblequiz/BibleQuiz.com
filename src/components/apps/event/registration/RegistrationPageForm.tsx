@@ -50,6 +50,8 @@ export interface RegistrationFormContext {
     registrationLink: string | null;
     isNewEvent: boolean;
     hasRegistrations: boolean;
+    /** When the event was last saved (Date.now()), or null if it hasn't been saved on this visit. */
+    savedAt: number | null;
     saveRegistration: () => Promise<void>;
 }
 
@@ -76,6 +78,18 @@ export default function RegistrationPageForm({
     const registrationFormRef = useRef<HTMLFormElement>(null);
 
     const [hasCopiedLink, setHasCopiedLink] = useState(false);
+
+    // Saving stays on the page, so the Save button shows "Saved" for a moment instead.
+    const [hasSaved, setHasSaved] = useState(false);
+    useEffect(() => {
+        if (!context.savedAt) {
+            return;
+        }
+
+        setHasSaved(true);
+        const timeout = setTimeout(() => setHasSaved(false), 5000);
+        return () => clearTimeout(timeout);
+    }, [context.savedAt]);
 
     // Set after a failed attempt to move on or save. Until then, untouched fields aren't flagged.
     const [problems, setProblems] = useState<ValidationProblem[] | null>(null);
@@ -201,13 +215,15 @@ export default function RegistrationPageForm({
                 className={`btn btn-${nextPageLink ? "primary" : "success"} m-0`}
                 onClick={handleSave}
                 disabled={!allowSave || isSaving}>
-                <FontAwesomeIcon icon="fas faFloppyDisk" />
-                Save Changes
+                <FontAwesomeIcon icon={`fas ${hasSaved ? "faCheck" : "faFloppyDisk"}`} />
+                {hasSaved ? "Saved" : "Save Changes"}
             </button>
 
             <button
                 type="button"
                 className={`btn btn-accent m-0`}
+                title="Copy registration link"
+                aria-label="Copy registration link"
                 onClick={async () => {
                     if (!context.registrationLink) {
                         return;
