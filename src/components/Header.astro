@@ -106,6 +106,23 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
             gap: 0.5rem;
             align-items: center;
             margin-inline-start: auto;
+            /* Shrinks ahead of the Task links when space is short. Search is the only part of it that shrinks. */
+            flex-shrink: 100;
+        }
+
+        /*
+         * Starlight sizes the search button with a percentage width, which this group (sized by its content) can't
+         * resolve: the group came out narrower than its buttons, so Give feedback ran into Sign in and Create account
+         * ran off the edge (#2986). A fixed width gives the group its real size.
+         */
+        .bq-header-actions :global(button[data-open-modal]) {
+            width: 13.5rem;
+            min-width: 8.5rem;
+        }
+
+        .bq-header-feedback,
+        .bq-header-actions :global(astro-island > *) {
+            flex: none;
         }
 
         .bq-menu-button {
