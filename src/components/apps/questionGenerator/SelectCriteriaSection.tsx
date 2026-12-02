@@ -147,6 +147,15 @@ const getGeneratorCriteria = (
             criteria.QuestionTypes = custom.questionFilter;
             criteria.Duplicates = custom.other.duplicates;
 
+            // Only send the point values whose "No quotations" checkbox is on screen.
+            const regularPointValues = custom.regularQuestions.type === PointValueOrdering.Manual
+                ? custom.regularQuestions.manualOrder ?? []
+                : [10, 20, 30].filter(p => (custom.regularQuestions.counts[p] ?? 0) > 0);
+            const nonQuotationPointValues = custom.other.nonQuotationPointValues.filter(p => regularPointValues.includes(p));
+            criteria.NonQuotationPointValues = custom.questionFilter === QuestionTypeFilter.All && nonQuotationPointValues.length > 0
+                ? nonQuotationPointValues
+                : null;
+
             criteria.PointValueRules = custom.other.pointValueRules;
 
             switch (custom.questionCriteria.type) {
@@ -206,6 +215,7 @@ const DEFAULT_CUSTOM_RULES: CustomRules = {
     },
     other: {
         duplicates: DuplicateQuestionMode.NoDuplicates,
+        nonQuotationPointValues: [],
         pointValueRules: {
             10: {
                 First: QuestionPositionRequirement.Allowed,
@@ -310,7 +320,8 @@ export default function SelectCriteriaSection({
             },
             other: {
                 duplicates: criteria.Duplicates,
-                pointValueRules: pointValueRules
+                pointValueRules: pointValueRules,
+                nonQuotationPointValues: criteria.NonQuotationPointValues ?? []
             }
         });
     };

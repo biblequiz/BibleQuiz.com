@@ -1,20 +1,23 @@
 import { useEffect, useState } from "react";
-import { DuplicateQuestionMode, QuestionPointValueRules, QuestionPositionRequirement } from 'types/services/QuestionGeneratorService';
+import { DuplicateQuestionMode, QuestionPointValueRules, QuestionPositionRequirement, QuestionTypeFilter } from 'types/services/QuestionGeneratorService';
+import NonQuotationCheckbox from './NonQuotationCheckbox';
 import { PointValueOrdering, type PointValueCriteria } from './PointValueCountSelector';
 import PointValueRulesSelector from './PointValueRulesSelector';
 
 interface Props {
     criteria: OtherCriteria;
     regularQuestions: PointValueCriteria;
+    questionFilter: QuestionTypeFilter;
     setCriteria: (criteria: OtherCriteria) => void;
 }
 
 export interface OtherCriteria {
     duplicates: DuplicateQuestionMode;
     pointValueRules: Record<number, QuestionPointValueRules>;
+    nonQuotationPointValues: number[];
 }
 
-export default function OtherSettingsSelector({ criteria, regularQuestions, setCriteria }: Props) {
+export default function OtherSettingsSelector({ criteria, regularQuestions, questionFilter, setCriteria }: Props) {
 
     const [maxPerHalfMin10, setMaxPerHalfMin10] = useState<number>(5);
     const [maxPerHalfMin20, setMaxPerHalfMin20] = useState<number>(5);
@@ -78,6 +81,27 @@ export default function OtherSettingsSelector({ criteria, regularQuestions, setC
             criteria.pointValueRules[pointValue]?.Last === QuestionPositionRequirement.Required;
     }
 
+    // The per-point-value choice only applies when the filter allows both kinds of questions.
+    const showNonQuotation = questionFilter === QuestionTypeFilter.All;
+
+    const getNonQuotation = (pointValue: number) => {
+        return showNonQuotation
+            ? criteria.nonQuotationPointValues.includes(pointValue)
+            : undefined;
+    }
+
+    const setNonQuotation = (pointValue: number, nonQuotation: boolean) => {
+        const others = criteria.nonQuotationPointValues.filter(p => p !== pointValue);
+        setCriteria({
+            ...criteria,
+            nonQuotationPointValues: nonQuotation
+                ? [...others, pointValue].sort((a, b) => a - b)
+                : others
+        });
+    }
+
+    const manualPointValues = [10, 20, 30].filter(p => regularQuestions.manualOrder?.includes(p));
+
     const setOtherRequirements = (
         rules: QuestionPointValueRules,
         allRules: Record<number, QuestionPointValueRules>,
@@ -133,6 +157,8 @@ export default function OtherSettingsSelector({ criteria, regularQuestions, setC
                     {regularQuestions.counts[10] > 0 && (
                         <PointValueRulesSelector
                             pointValue={10}
+                            nonQuotation={getNonQuotation(10)}
+                            setNonQuotation={c => setNonQuotation(10, c)}
                             maxPerHalfMin={maxPerHalfMin10}
                             rules={criteria.pointValueRules[10] || {}}
                             setRules={rules => {
@@ -147,6 +173,8 @@ export default function OtherSettingsSelector({ criteria, regularQuestions, setC
                     {regularQuestions.counts[20] > 0 && (
                         <PointValueRulesSelector
                             pointValue={20}
+                            nonQuotation={getNonQuotation(20)}
+                            setNonQuotation={c => setNonQuotation(20, c)}
                             maxPerHalfMin={maxPerHalfMin20}
                             rules={criteria.pointValueRules[20] || {}}
                             setRules={rules => {
@@ -161,6 +189,8 @@ export default function OtherSettingsSelector({ criteria, regularQuestions, setC
                     {regularQuestions.counts[30] > 0 && (
                         <PointValueRulesSelector
                             pointValue={30}
+                            nonQuotation={getNonQuotation(30)}
+                            setNonQuotation={c => setNonQuotation(30, c)}
                             maxPerHalfMin={maxPerHalfMin30}
                             rules={criteria.pointValueRules[30] || {}}
                             setRules={rules => {
@@ -173,5 +203,15 @@ export default function OtherSettingsSelector({ criteria, regularQuestions, setC
                             disableLastRequirement={isLastRequired(10) || isLastRequired(20)}
                         />)}
                 </>)}
+            {regularQuestions.type === PointValueOrdering.Manual && showNonQuotation && manualPointValues.length > 0 && (
+                <div className="bg-base-100 border-base-300 rounded-box border p-4 grid grid-cols-1 md:grid-cols-3 gap-4">
+                    {manualPointValues.map(pointValue => (
+                        <NonQuotationCheckbox
+                            key={`no-quotations-${pointValue}`}
+                            pointValue={pointValue}
+                            checked={criteria.nonQuotationPointValues.includes(pointValue)}
+                            setChecked={c => setNonQuotation(pointValue, c)}
+                        />))}
+                </div>)}
         </fieldset>);
 }

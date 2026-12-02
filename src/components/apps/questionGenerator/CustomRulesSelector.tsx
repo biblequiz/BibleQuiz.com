@@ -57,8 +57,8 @@ export default function CustomRulesSelector({ criteria, setCriteria }: Props) {
                         required
                     >
                         <option value={QuestionTypeFilter.All}>Quotations and Non-Quotations</option>
-                        <option value={QuestionTypeFilter.QuotationOnly}>Quotations Only</option>
-                        <option value={QuestionTypeFilter.NonQuotation}>No Quotation Questions</option>
+                        <option value={QuestionTypeFilter.QuotationOnly}>Quotations Only for All Point Values</option>
+                        <option value={QuestionTypeFilter.NonQuotation}>No Quotation Questions for All Point Values</option>
                     </select>
                 </div>
                 <QuestionSelector
@@ -69,6 +69,7 @@ export default function CustomRulesSelector({ criteria, setCriteria }: Props) {
             <OtherSettingsSelector
                 criteria={criteria.other}
                 regularQuestions={criteria.regularQuestions}
+                questionFilter={criteria.questionFilter}
                 setCriteria={c => setCriteria({ ...criteria, other: c })} />
         </div>);
 }
