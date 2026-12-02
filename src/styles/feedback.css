@@ -8,3 +8,18 @@
 @import "tailwindcss";
 
 @plugin "daisyui";
+
+/* The site's teal primary color, as in global.css. */
+@plugin "daisyui/theme" {
+    name: "light";
+    default: true;
+    --color-primary: #005958;
+    --color-primary-content: #ffffff;
+}
+
+@plugin "daisyui/theme" {
+    name: "dark";
+    prefersdark: true;
+    --color-primary: #65b2b0;
+    --color-primary-content: #001d1d;
+}

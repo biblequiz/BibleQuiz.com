@@ -119,7 +119,8 @@ export default function EventListFilters({
   const [typeFilterOverride, setTypeFilterOverride] = useState<string | undefined>(currentEventFilters?.typeFilterOverride);
   const [urlPrefix, setUrlPrefix] = useState<string | undefined>(currentEventFilters?.urlPrefix);
   const [season, setSeason] = useState<number | undefined>(seasons ? (currentEventFilters?.season ?? seasons[1]) : undefined);
-  const [showDefaultDialog, setShowDefaultDialog] = useState<boolean>(() => !getDefaultRegionAndDistrict());
+  // Opened only from Set Default Location: on a first visit a dialog would cover the events people came for (D9, D30).
+  const [showDefaultDialog, setShowDefaultDialog] = useState<boolean>(false);
 
   useEffect(() => {
     if (!currentEventFilters.isLoaded) {

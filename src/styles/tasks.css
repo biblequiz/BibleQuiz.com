@@ -221,6 +221,23 @@
     color: var(--sl-color-gray-3);
 }
 
+/* A Task Hub's title matches the Task Chooser's heading, not the older page title's small italic description. */
+:root:has(.bq-hub) h1.page-title {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+:root:has(.bq-hub) h1.page-title .event-title-text > p {
+    margin: 0.25rem 0 0;
+    font-size: var(--sl-text-base);
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: normal;
+    color: var(--sl-color-gray-3);
+}
+
 .bq-hub h2 {
     margin: 0 0 0.75rem;
     font-size: 1.25rem;

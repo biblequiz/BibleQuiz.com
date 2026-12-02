@@ -7,6 +7,21 @@
 
 @plugin "daisyui";
 
+/* One accent color, the logo's teal (D17 in docs/task-navigation-plan.md), in place of daisyUI's default purple. Keep in step with feedback.css. */
+@plugin "daisyui/theme" {
+    name: "light";
+    default: true;
+    --color-primary: #005958;
+    --color-primary-content: #ffffff;
+}
+
+@plugin "daisyui/theme" {
+    name: "dark";
+    prefersdark: true;
+    --color-primary: #65b2b0;
+    --color-primary-content: #001d1d;
+}
+
 /* Fix for mobile TOC - reset DaisyUI styles that interfere with Starlight */
 mobile-starlight-toc,
 #starlight__mobile-toc,

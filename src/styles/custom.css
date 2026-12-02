@@ -248,7 +248,7 @@ td.current-question-bottom {
     margin-left: 4.5em;
 }
 
-/* Force header to always use dark mode colors */
+/* Force header to always use dark mode colors, so its text and controls stay light. Its background is the brand color (tasks.css). */
 .header {
     --sl-color-accent-low: #142827;
     --sl-color-accent: #267876;
@@ -262,8 +262,6 @@ td.current-question-bottom {
     --sl-color-gray-6: #002e2d;
     --sl-color-black: #001d1d;
 
-    /* Ensure text and background colors work well in dark mode */
-    background-color: var(--sl-color-gray-6);
     color: var(--sl-color-white);
 }
 
