@@ -1,14 +1,12 @@
 import { ArchiveVersionsContext, type ArchiveVersionManifest } from "components/apps/ArchivePendingBanner";
-import { createHashRouter, RouterProvider, Outlet, useLocation, useBlocker } from 'react-router-dom';
+import { createHashRouter, RouterProvider, Outlet, useBlocker } from 'react-router-dom';
 import { useStore } from '@nanostores/react';
 import { useEffect, useState } from 'react';
 import { BlockerCallbackResult, sharedDirtyWindowState, sharedRequireBlockerCallback } from 'utils/SharedState';
 import ConfirmationDialog from '../../ConfirmationDialog';
 import ProtectedRoute from '../../auth/ProtectedRoute';
-import { reactSidebarEntries } from 'components/sidebar/ReactSidebar';
 import ErrorPage from '../ErrorPage';
 import NotFoundError from 'components/NotFoundError';
-import { AuthManager } from 'types/AuthManager';
 import EventReportSettingsPage from './report/EventReportSettingsPage';
 import SeasonReportDevicesPage from './report/SeasonReportDevicesPage';
 import SeasonReportProvider from './SeasonReportProvider';
@@ -18,8 +16,6 @@ interface Props {
 }
 
 function RootLayout({ loadingElementId }: Props) {
-
-    const auth = AuthManager.useNanoStore();
 
     useEffect(() => {
         const fallback = document.getElementById(loadingElementId);
@@ -56,18 +52,6 @@ function RootLayout({ loadingElementId }: Props) {
             return false;
         }
     );
-
-    const location = useLocation();
-
-    // A season report has no event, so it has no event links in the sidebar. Its pages are reached from the tabs
-    // under its title.
-    useEffect(() => {
-        reactSidebarEntries.set({
-            showParent: auth.userProfile?.canManageEvents ?? false,
-            refreshShowParent: (s, p) => s.showParent = p?.canManageEvents ?? false,
-            entries: []
-        });
-    }, [location.pathname, auth, blocker]);
 
     return (
         <>
