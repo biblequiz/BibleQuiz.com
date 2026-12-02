@@ -208,6 +208,12 @@ export class QuestionSelectionCriteria {
     public QuestionTypes!: QuestionTypeFilter;
 
     /**
+     * Point values whose questions exclude quotations. Only used when QuestionTypes is All.
+     * If null, no point value excludes quotations.
+     */
+    public NonQuotationPointValues: number[] | null = null;
+
+    /**
      * Categories of questions to include. If null, all categories will be included.
      */
     public Categories!: string[] | null;
