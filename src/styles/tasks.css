@@ -28,7 +28,9 @@
     }
 }
 
-.bq-home h1 {
+/* A Task Hub's title (a page containing .bq-hub) shares this heading, not the older page title's small italic description. */
+.bq-home h1,
+:root:has(.bq-hub) h1.page-title {
     margin: 0;
     font-size: clamp(1.5rem, 4vw, 2.5rem);
     font-weight: 800;
@@ -37,7 +39,8 @@
     color: var(--sl-color-white);
 }
 
-.bq-home-sub {
+.bq-home-sub,
+:root:has(.bq-hub) h1.page-title .event-title-text > p {
     margin: 0.25rem 0 0;
     color: var(--sl-color-gray-3);
 }
@@ -219,6 +222,14 @@
 .bq-hub-intro {
     margin: 0;
     color: var(--sl-color-gray-3);
+}
+
+/* The rest of the hub subtitle's reset from the page title's description (shared rules are with .bq-home-sub). */
+:root:has(.bq-hub) h1.page-title .event-title-text > p {
+    font-size: var(--sl-text-base);
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: normal;
 }
 
 .bq-hub h2 {
