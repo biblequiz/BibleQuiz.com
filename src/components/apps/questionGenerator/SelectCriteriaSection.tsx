@@ -147,6 +147,10 @@ const getGeneratorCriteria = (
             criteria.QuestionTypes = custom.questionFilter;
             criteria.Duplicates = custom.other.duplicates;
 
+            criteria.NonQuotationPointValues = custom.questionFilter === QuestionTypeFilter.All && custom.other.nonQuotationPointValues.length > 0
+                ? custom.other.nonQuotationPointValues
+                : null;
+
             criteria.PointValueRules = custom.other.pointValueRules;
 
             switch (custom.questionCriteria.type) {
@@ -206,6 +210,7 @@ const DEFAULT_CUSTOM_RULES: CustomRules = {
     },
     other: {
         duplicates: DuplicateQuestionMode.NoDuplicates,
+        nonQuotationPointValues: [],
         pointValueRules: {
             10: {
                 First: QuestionPositionRequirement.Allowed,
@@ -310,7 +315,8 @@ export default function SelectCriteriaSection({
             },
             other: {
                 duplicates: criteria.Duplicates,
-                pointValueRules: pointValueRules
+                pointValueRules: pointValueRules,
+                nonQuotationPointValues: [...(criteria.NonQuotationPointValues ?? [])].sort((a, b) => a - b)
             }
         });
     };
@@ -413,6 +419,9 @@ export default function SelectCriteriaSection({
                     mode={mode}
                     setMode={m => {
                         setMode(m);
+
+                        // Ticks loaded from a saved template don't carry over into another mode's Custom rules.
+                        setCustomRules(r => ({ ...r, other: { ...r.other, nonQuotationPointValues: [] } }));
 
                         switch (m) {
                             case QuestionMode.Competition:

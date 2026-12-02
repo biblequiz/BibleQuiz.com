@@ -1,4 +1,5 @@
 import { QuestionPositionRequirement, type QuestionPointValueRules } from 'types/services/QuestionGeneratorService';
+import NonQuotationCheckbox from './NonQuotationCheckbox';
 
 interface Props {
     pointValue: number;
@@ -7,6 +8,10 @@ interface Props {
     disableFirstRequirement: boolean;
     disableLastRequirement: boolean;
     setRules: (criteria: QuestionPointValueRules) => void;
+
+    // When undefined, the "No quotations" checkbox is hidden.
+    nonQuotation?: boolean;
+    setNonQuotation: (nonQuotation: boolean) => void;
 }
 
 export default function PointValueRulesSelector({
@@ -15,7 +20,9 @@ export default function PointValueRulesSelector({
     maxPerHalfMin,
     disableFirstRequirement,
     disableLastRequirement,
-    setRules }: Props) {
+    setRules,
+    nonQuotation,
+    setNonQuotation }: Props) {
 
     const minPerHalfKey = `min-per-half-${pointValue}`;
 
@@ -70,6 +77,12 @@ export default function PointValueRulesSelector({
                         Allow consecutive {pointValue}-point questions
                     </span>
                 </label>
+                {nonQuotation !== undefined && (
+                    <NonQuotationCheckbox
+                        pointValue={pointValue}
+                        checked={nonQuotation}
+                        setChecked={setNonQuotation}
+                    />)}
             </div>
             <div className="w-full mt-0">
                 <label className="label">
