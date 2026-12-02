@@ -43,7 +43,7 @@ export default function EventDashboardPage({ }: Props) {
                                     <FontAwesomeIcon icon="fas faUserPen" /> Event Setup
                                 </h2>
                                 <p className="text-base mt-1">
-                                    Manage the registration settings.
+                                    Manage the event setup.
                                 </p>
                             </div>
                             <FontAwesomeIcon
