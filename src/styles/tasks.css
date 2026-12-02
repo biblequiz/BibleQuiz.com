@@ -371,7 +371,14 @@ a.bq-card:hover {
     font: inherit;
     font-size: 0.9375rem;
     font-weight: 600;
+    white-space: nowrap;
     cursor: pointer;
+}
+
+/* The acronyms until the script finds room for the full names (ProgramSwitch.astro). */
+.bq-switch:not([data-full]) .bq-switch-full,
+.bq-switch[data-full] .bq-switch-short {
+    display: none;
 }
 
 .bq-switch button[aria-pressed="true"] {
@@ -379,6 +386,23 @@ a.bq-card:hover {
     color: var(--sl-color-white);
     font-weight: 700;
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+/* A line standing in for content one Program doesn't have, with a button that switches to the other. */
+.bq-program-pointer {
+    margin: 0;
+    color: var(--sl-color-gray-3);
+}
+
+.bq-program-pointer button {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--sl-color-text-accent);
+    font: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
 }
 
 /* Content for the Program that isn't chosen. */
