@@ -10,6 +10,7 @@ import type { CustomRules } from './CustomRulesSelector';
 import CustomRulesSelector from './CustomRulesSelector';
 import { QuestionSelectionType } from './QuestionSelector';
 import { PointValueOrdering } from './PointValueCountSelector';
+import { getUsedPointValues } from './OtherSettingsSelector';
 import { AuthManager } from 'types/AuthManager';
 import FontAwesomeIcon from "components/FontAwesomeIcon";
 import CriteriaSummaryDialog from "./CriteriaSummaryDialog";
@@ -148,10 +149,8 @@ const getGeneratorCriteria = (
             criteria.Duplicates = custom.other.duplicates;
 
             // Only send the point values whose "No quotations" checkbox is on screen.
-            const regularPointValues = custom.regularQuestions.type === PointValueOrdering.Manual
-                ? custom.regularQuestions.manualOrder ?? []
-                : [10, 20, 30].filter(p => (custom.regularQuestions.counts[p] ?? 0) > 0);
-            const nonQuotationPointValues = custom.other.nonQuotationPointValues.filter(p => regularPointValues.includes(p));
+            const usedPointValues = getUsedPointValues(custom.regularQuestions, custom.substituteQuestions, custom.overtimeQuestions);
+            const nonQuotationPointValues = custom.other.nonQuotationPointValues.filter(p => usedPointValues.includes(p));
             criteria.NonQuotationPointValues = custom.questionFilter === QuestionTypeFilter.All && nonQuotationPointValues.length > 0
                 ? nonQuotationPointValues
                 : null;

@@ -16,7 +16,7 @@ export default function NonQuotationCheckbox({ pointValue, checked, setChecked }
                 onChange={e => setChecked(e.target.checked)}
             />
             <span className="text-sm">
-                No quotations in {pointValue}-point questions
+                No quotations in {pointValue}-point questions (including substitute and overtime)
             </span>
         </label>);
 }

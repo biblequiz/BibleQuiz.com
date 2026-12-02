@@ -7,6 +7,8 @@ import PointValueRulesSelector from './PointValueRulesSelector';
 interface Props {
     criteria: OtherCriteria;
     regularQuestions: PointValueCriteria;
+    substituteQuestions: PointValueCriteria;
+    overtimeQuestions: PointValueCriteria;
     questionFilter: QuestionTypeFilter;
     setCriteria: (criteria: OtherCriteria) => void;
 }
@@ -17,7 +19,30 @@ export interface OtherCriteria {
     nonQuotationPointValues: number[];
 }
 
-export default function OtherSettingsSelector({ criteria, regularQuestions, questionFilter, setCriteria }: Props) {
+/**
+ * Point values used by the regular, substitute or overtime questions. Each one gets a "No quotations" checkbox,
+ * and only these are sent, since the generator draws all three kinds of N-point questions from the same pool.
+ */
+export const getUsedPointValues = (
+    regularQuestions: PointValueCriteria,
+    substituteQuestions: PointValueCriteria,
+    overtimeQuestions: PointValueCriteria): number[] => {
+
+    return [10, 20, 30].filter(p =>
+        (regularQuestions.type === PointValueOrdering.Manual
+            ? (regularQuestions.manualOrder ?? []).includes(p)
+            : (regularQuestions.counts[p] ?? 0) > 0) ||
+        (substituteQuestions.counts[p] ?? 0) > 0 ||
+        (overtimeQuestions.counts[p] ?? 0) > 0);
+};
+
+export default function OtherSettingsSelector({
+    criteria,
+    regularQuestions,
+    substituteQuestions,
+    overtimeQuestions,
+    questionFilter,
+    setCriteria }: Props) {
 
     const [maxPerHalfMin10, setMaxPerHalfMin10] = useState<number>(5);
     const [maxPerHalfMin20, setMaxPerHalfMin20] = useState<number>(5);
@@ -100,7 +125,11 @@ export default function OtherSettingsSelector({ criteria, regularQuestions, ques
         });
     }
 
-    const manualPointValues = [10, 20, 30].filter(p => regularQuestions.manualOrder?.includes(p));
+    // Point values without a rules row below still need their checkbox.
+    const hasRulesRow = (pointValue: number) =>
+        regularQuestions.type !== PointValueOrdering.Manual && regularQuestions.counts[pointValue] > 0;
+    const otherPointValues = getUsedPointValues(regularQuestions, substituteQuestions, overtimeQuestions)
+        .filter(p => !hasRulesRow(p));
 
     const setOtherRequirements = (
         rules: QuestionPointValueRules,
@@ -203,9 +232,10 @@ export default function OtherSettingsSelector({ criteria, regularQuestions, ques
                             disableLastRequirement={isLastRequired(10) || isLastRequired(20)}
                         />)}
                 </>)}
-            {regularQuestions.type === PointValueOrdering.Manual && showNonQuotation && manualPointValues.length > 0 && (
+            {showNonQuotation && otherPointValues.length > 0 && (
                 <div className="bg-base-100 border-base-300 rounded-box border p-4 grid grid-cols-1 md:grid-cols-3 gap-4">
-                    {manualPointValues.map(pointValue => (
+                    <span className="label-text font-medium md:col-span-3">Quotations</span>
+                    {otherPointValues.map(pointValue => (
                         <NonQuotationCheckbox
                             key={`no-quotations-${pointValue}`}
                             pointValue={pointValue}

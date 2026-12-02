@@ -69,6 +69,8 @@ export default function CustomRulesSelector({ criteria, setCriteria }: Props) {
             <OtherSettingsSelector
                 criteria={criteria.other}
                 regularQuestions={criteria.regularQuestions}
+                substituteQuestions={criteria.substituteQuestions}
+                overtimeQuestions={criteria.overtimeQuestions}
                 questionFilter={criteria.questionFilter}
                 setCriteria={c => setCriteria({ ...criteria, other: c })} />
         </div>);
