@@ -121,10 +121,10 @@ const seasonAwards = await getDocPage("tbq/season-awards");
         </section>
 
         <section id="history">
-            <!-- Nationals records and history exist only for TBQ; JBQ gets a pointer to them instead. -->
-            <p data-bq-program-content="jbq" data-bq-program-script-only hidden class="bq-program-pointer">
+            <!-- Nationals records and history exist only for TBQ; JBQ (and a first visit) gets a pointer to them instead. -->
+            <p data-bq-program-pointer="tbq" hidden class="bq-program-pointer">
                 Nationals records and history cover Teen Bible Quiz only.{" "}
-                <button type="button" data-program="tbq">Show TBQ history</button>
+                <button type="button" data-program="tbq" data-bq-program-scroll="history">Show TBQ history</button>
             </p>
 
             <div data-bq-program-content="tbq" hidden style="flex-direction: column">

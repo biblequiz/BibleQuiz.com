@@ -3,7 +3,9 @@
  * The inline JBQ / TBQ switch for Task Hubs whose content differs by Program (D14). Content for
  * each Program is marked with `data-bq-program-content="jbq|tbq"`. The browser remembers the
  * choice; on a first visit the page asks with two large buttons instead of showing either. Any other
- * `button[data-program]` on the page (e.g. a "Show TBQ history" pointer) also sets the Program.
+ * `button[data-program]` on the page also sets the Program, and scrolls to the element whose id is
+ * its `data-bq-program-scroll`. An element marked `data-bq-program-pointer="tbq"` stands in for
+ * content only that Program has: it shows until that Program is chosen.
  *
  * The switch shows the full Program names when they fit on the line it shares with its neighbours,
  * and the acronyms when the full names would make it, or them, wrap.
@@ -33,8 +35,8 @@
 
 <noscript>
     <style>
-        /* Without scripts the switch can't work, so show both Programs' content (but not script-only pointers). */
-        [data-bq-program-content][hidden][hidden]:not([data-bq-program-script-only]) {
+        /* Without scripts the switch can't work, so show both Programs' content. */
+        [data-bq-program-content][hidden][hidden] {
             display: flex !important;
         }
 
@@ -67,6 +69,10 @@
             element.hidden = program === null || element.dataset.bqProgramContent !== program;
         });
 
+        document.querySelectorAll<HTMLElement>("[data-bq-program-pointer]").forEach((element) => {
+            element.hidden = element.dataset.bqProgramPointer === program;
+        });
+
         document.querySelectorAll<HTMLElement>("[data-bq-program-ask]").forEach((element) => {
             element.hidden = program !== null;
         });
@@ -78,6 +84,7 @@
 
     class BqProgramSwitch extends HTMLElement {
         private lastRowWidth = -1;
+        private fitPending = false;
 
         connectedCallback() {
             applyProgram(readProgram());
@@ -93,16 +100,25 @@
                     }
 
                     applyProgram(program);
+                    if (button.dataset.bqProgramScroll) {
+                        document.getElementById(button.dataset.bqProgramScroll)?.scrollIntoView();
+                    }
                 }));
 
             const row = this.parentElement;
             if (row) {
                 // Only width changes can change what fits; the labels themselves change the row's height.
+                // Fitting waits for the next frame: changing the observed row's size inside the callback
+                // raises "ResizeObserver loop completed with undelivered notifications".
                 new ResizeObserver((entries) => {
                     const width = entries[entries.length - 1].contentRect.width;
-                    if (width !== this.lastRowWidth) {
+                    if (width !== this.lastRowWidth && !this.fitPending) {
                         this.lastRowWidth = width;
-                        this.fitLabels(row);
+                        this.fitPending = true;
+                        requestAnimationFrame(() => {
+                            this.fitPending = false;
+                            this.fitLabels(row);
+                        });
                     }
                 }).observe(row);
 
