@@ -48,7 +48,9 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
         <span class="bq-header-feedback">
             <FeedbackButton client:only="react" />
         </span>
-        <AuthButton type={AuthButtonType.Header} client:only="react" />
+        <span class="bq-header-auth">
+            <AuthButton type={AuthButtonType.Header} client:only="react" />
+        </span>
         <button type="button" class="bq-menu-button" data-bq-open-menu aria-haspopup="dialog" aria-controls="bq-menu-dialog">
             <FontAwesomeIcon icon="fas faBars" />
             <span>Menu</span>
@@ -106,6 +108,33 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
             gap: 0.5rem;
             align-items: center;
             margin-inline-start: auto;
+            /*
+             * Shrinks ahead of the Task links when space is short. From 50rem search is the only part of it that shrinks,
+             * so it can give way down to nothing; AuthButton caps a signed-in name narrower at 76-85rem so it doesn't.
+             */
+            flex-shrink: 100;
+            min-width: 0;
+        }
+
+        /*
+         * From 50rem Starlight sizes the search button with a percentage width, which this group (sized by its content)
+         * can't resolve: the group came out narrower than its buttons, so Give feedback ran into Sign in and Create
+         * account ran off the edge (#2986). A fixed width gives the group its real size. Below 50rem search is an icon.
+         */
+        @media (min-width: 50rem) {
+            .bq-header-actions :global(button[data-open-modal]) {
+                width: 13.5rem;
+                min-width: 0;
+            }
+        }
+
+        .bq-header-feedback,
+        .bq-header-auth {
+            flex: none;
+        }
+
+        .bq-header-auth {
+            display: flex;
         }
 
         .bq-menu-button {
@@ -134,6 +163,7 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
         }
 
         /* The Task links fit from this width; narrower screens use the Menu instead (D11). */
+        /* AuthButton's Create account (from 80rem) and narrower name (76-85rem) were measured against this layout: re-check them if widths here change. */
         @media (min-width: 76rem) {
             .bq-task-links,
             .bq-header-feedback {

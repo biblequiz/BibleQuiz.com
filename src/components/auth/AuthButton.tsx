@@ -85,8 +85,9 @@ export default function AuthButton({ type }: Props) {
             (userProfile.districtPermissions && Object.keys(userProfile.districtPermissions).length > 0) ||
             (userProfile.churchPermissions && userProfile.churchPermissions.size > 0));
         const canManagePayouts = !authManager.isImpersonating && userProfile.isPayoutManager;
+        // In the header the name is capped narrower at 76-85rem, where it shares the row with the Task links.
         const buttonClassName = isHeader
-            ? `btn btn-sm h-10 m-0 max-w-40 md:max-w-60 ${authManager.isImpersonating ? "btn-error text-white" : "btn-ghost border border-white/40 text-white"}`
+            ? `btn btn-sm h-10 m-0 max-w-40 md:max-w-60 min-[76rem]:max-w-40 min-[85rem]:max-w-60 ${authManager.isImpersonating ? "btn-error text-white" : "btn-ghost border border-white/40 text-white"}`
             : authManager.isImpersonating ? "btn btn-error text-white m-1" : "btn btn-primary m-1";
         const buttonLabel = authManager.isImpersonating ? `Impersonating: ${displayName}` : displayName;
 
@@ -195,7 +196,7 @@ export default function AuthButton({ type }: Props) {
         buttonElement = (
             isHeader
                 ? (
-                    // The header is narrow on a phone, so "Create account" joins "Sign in" only where the Task links fit (76rem).
+                    // "Create account" joins "Sign in" only from 80rem: below that it doesn't fit beside the Task links (76rem and up).
                     <div className="flex gap-2">
                         <button
                             className="btn btn-sm h-10 m-0 btn-ghost border border-white/40 text-white"
@@ -206,7 +207,7 @@ export default function AuthButton({ type }: Props) {
                             Sign in
                         </button>
                         <button
-                            className="btn btn-sm h-10 m-0 btn-ghost text-white hidden min-[76rem]:inline-flex"
+                            className="btn btn-sm h-10 m-0 btn-ghost text-white hidden min-[80rem]:inline-flex"
                             disabled={isBusy}
                             onClick={() => {
                                 authManager.login(true);
