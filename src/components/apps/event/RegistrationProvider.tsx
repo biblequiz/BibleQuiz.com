@@ -84,6 +84,8 @@ export default function RegistrationProvider({ }: Props) {
         setEventType,
         setEventIsHidden,
         setLatestEvent,
+        savedAt,
+        setSavedAt,
         rootUrl
     } = useOutletContext<EventProviderContext>();
 
@@ -181,7 +183,6 @@ export default function RegistrationProvider({ }: Props) {
     const [impactingChanges, setImpactingChanges] = useState<string[] | undefined>(undefined);
     const [isSavingRegistration, setIsSavingRegistration] = useState(false);
     const [savingError, setSavingError] = useState<string | undefined>(undefined);
-    const [savedAt, setSavedAt] = useState<number | null>(null);
 
     const saveRegistration =
         async () => {
@@ -361,11 +362,8 @@ export default function RegistrationProvider({ }: Props) {
                         return;
                     }
 
-                    // What was changed is saved now, so the next save doesn't warn about it again.
-                    setHasChangedFields(false);
-                    setHasChangedForms(false);
-                    setHasChangedCosts(false);
-                    setOtherInfo(o => ({ ...o, hasChangedScoring: false }));
+                    // This mounts the pages again from the saved event (see EventProvider), which also clears what
+                    // was changed, so the next save doesn't warn about it again.
                     setSavedAt(Date.now());
                 })
                 .catch(err => {

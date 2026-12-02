@@ -4,7 +4,7 @@ import FontAwesomeIcon from "components/FontAwesomeIcon";
 import { DataTypeHelpers } from "utils/DataTypeHelpers";
 import { copyToClipboard } from "utils/Clipboard";
 import { getRegistrationUrl } from "utils/RegistrationLinks";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 interface Props {
 }
@@ -32,15 +32,18 @@ export default function EventDashboardPage({ }: Props) {
     const navigate = useNavigate();
 
     const [hasCopiedLink, setHasCopiedLink] = useState(false);
-
-    const copyRegistrationLink = async () => {
-        if (!info?.Id || !await copyToClipboard(getRegistrationUrl(info.Id), "Copy this registration link:")) {
+    useEffect(() => {
+        if (!hasCopiedLink) {
             return;
         }
 
-        if (!hasCopiedLink) {
+        const timeout = setTimeout(() => setHasCopiedLink(false), 5000);
+        return () => clearTimeout(timeout);
+    }, [hasCopiedLink]);
+
+    const copyRegistrationLink = async () => {
+        if (info?.Id && await copyToClipboard(getRegistrationUrl(info.Id), "Copy this registration link:")) {
             setHasCopiedLink(true);
-            setTimeout(() => setHasCopiedLink(false), 5000);
         }
     };
 

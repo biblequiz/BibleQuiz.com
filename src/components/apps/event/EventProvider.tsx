@@ -27,6 +27,10 @@ export interface EventProviderContext {
     setEventType: (typeId: string) => void;
     setEventIsHidden: (isHidden: boolean) => void;
     setLatestEvent: (event: EventInfo | null) => void;
+    /** When the event's settings were last saved on this visit (Date.now()), or null. */
+    savedAt: number | null;
+    /** Records a save. The pages under the event are drawn again, so they show what was saved (e.g. new ids). */
+    setSavedAt: (savedAt: number) => void;
     setDatabases: (databases: OnlineDatabaseSummary[]) => void;
     setClonePermissionsFromEventId: (eventId: string | undefined) => void;
 }
@@ -167,6 +171,7 @@ export default function EventProvider({ }: Props) {
     const [eventTypeId, setEventTypeId] = useState<string>("agjbq");
     const [eventIsHidden, setEventIsHidden] = useState<boolean>(false);
     const [clonePermissionsFromEventId, setClonePermissionsFromEventId] = useState<string | undefined>(undefined);
+    const [savedAt, setSavedAt] = useState<number | null>(null);
 
 
     useEffect(() => {
@@ -285,7 +290,10 @@ export default function EventProvider({ }: Props) {
                     !!currentEvent?.PublishToArchives &&
                     currentEvent.RegistrationStatus !== EventRegistrationStatus.FutureOpen}
             />
-            <Outlet context={{
+            {/* A save keeps the person on the page, so the pages are mounted again (keyed on the save) to start from the
+                saved event. Otherwise they'd keep what they read when they opened: a record added this visit would
+                still have no id, and the next save would delete and recreate it. */}
+            <Outlet key={savedAt ?? 0} context={{
                 auth: auth,
                 eventId: eventId,
                 clonePermissionsFromEventId: clonePermissionsFromEventId,
@@ -302,6 +310,8 @@ export default function EventProvider({ }: Props) {
                 setEventType: setEventTypeId,
                 setEventIsHidden: setEventIsHidden,
                 setLatestEvent: setCurrentEvent,
+                savedAt: savedAt,
+                setSavedAt: setSavedAt,
                 setDatabases: d => {
                     setDatabases(d);
                     currentDatabaseSummaries.set(d);

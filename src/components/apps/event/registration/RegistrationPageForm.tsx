@@ -79,15 +79,17 @@ export default function RegistrationPageForm({
 
     const [hasCopiedLink, setHasCopiedLink] = useState(false);
 
-    // Saving stays on the page, so the Save button shows "Saved" for a moment instead.
+    // Saving stays on the page, so the Save button shows "Saved" for 5 seconds after a save instead. The page is
+    // mounted again by the save, and may be left for another one, so it counts from the save, not from the mount.
     const [hasSaved, setHasSaved] = useState(false);
     useEffect(() => {
-        if (!context.savedAt) {
+        const remaining = context.savedAt ? context.savedAt + 5000 - Date.now() : 0;
+        if (remaining <= 0) {
             return;
         }
 
         setHasSaved(true);
-        const timeout = setTimeout(() => setHasSaved(false), 5000);
+        const timeout = setTimeout(() => setHasSaved(false), remaining);
         return () => clearTimeout(timeout);
     }, [context.savedAt]);
 
@@ -215,15 +217,14 @@ export default function RegistrationPageForm({
                 className={`btn btn-${nextPageLink ? "primary" : "success"} m-0`}
                 onClick={handleSave}
                 disabled={!allowSave || isSaving}>
-                <FontAwesomeIcon icon={`fas ${hasSaved ? "faCheck" : "faFloppyDisk"}`} />
-                {hasSaved ? "Saved" : "Save Changes"}
+                {/* An edit after the save means there is something to save again. */}
+                <FontAwesomeIcon icon={`fas ${hasSaved && !allowSave ? "faCheck" : "faFloppyDisk"}`} />
+                {hasSaved && !allowSave ? "Saved" : "Save Changes"}
             </button>
 
             <button
                 type="button"
                 className={`btn btn-accent m-0`}
-                title="Copy registration link"
-                aria-label="Copy registration link"
                 onClick={async () => {
                     if (!context.registrationLink) {
                         return;
@@ -240,6 +241,7 @@ export default function RegistrationPageForm({
                 }}
                 disabled={isSaving || context.isNewEvent}>
                 <FontAwesomeIcon icon={`fas ${hasCopiedLink ? "faCheck" : "faLink"}`} />
+                {hasCopiedLink ? "Copied" : "Copy registration link"}
             </button>
         </>);
 
