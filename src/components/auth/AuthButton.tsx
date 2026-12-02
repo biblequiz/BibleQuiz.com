@@ -34,7 +34,8 @@ export default function AuthButton({ type }: Props) {
     if (authManager.popupType === PopupType.LoginRequired) {
         buttonElement = (
             <button
-                className="btn btn-primary mt-0 mb-0"
+                // In the header, outlined like its other buttons: the header is the primary color itself.
+                className={isHeader ? "btn btn-sm h-10 m-0 btn-ghost border border-white/40 text-white" : "btn btn-primary mt-0 mb-0"}
                 onClick={() => {
                     authManager.login();
                 }}>

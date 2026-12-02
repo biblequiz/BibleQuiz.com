@@ -377,17 +377,16 @@ export default function EventListFilters({
             <option value="other/">Local</option>
             <option value="reports/">Reports</option>
           </select>
-          {!hasFilters && (
-            <div className="mt-0">
-              <button
-                type="button"
-                className="btn btn-sm btn-outline mt-0"
-                onClick={() => setShowDefaultDialog(true)}>
-                <FontAwesomeIcon icon={`fas faHouse`} />
-                Set Default Location
-              </button>
-            </div>
-          )}
+          {/* Always shown: it's the only way to open the dialog, including after picking a filter. */}
+          <div className="mt-0">
+            <button
+              type="button"
+              className="btn btn-sm btn-outline mt-0"
+              onClick={() => setShowDefaultDialog(true)}>
+              <FontAwesomeIcon icon={`fas faHouse`} />
+              Set Default Location
+            </button>
+          </div>
           {hasFilters && (
             <div className="mt-0">
               <button

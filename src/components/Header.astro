@@ -131,7 +131,12 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
                 color: #fff;
             }
 
-            .bq-header-actions :global(button[data-open-modal] kbd) {
+            .bq-header-actions :global(button[data-open-modal]:hover) {
+                border-color: rgba(255, 255, 255, 0.7);
+                background-color: rgba(255, 255, 255, 0.18);
+            }
+
+            .bq-header-actions :global(button[data-open-modal] > kbd) {
                 background-color: rgba(255, 255, 255, 0.16);
                 color: #fff;
             }
