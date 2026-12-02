@@ -2,6 +2,9 @@ import { useNavigate, useOutletContext } from "react-router-dom";
 import type { EventProviderContext } from "./EventProvider";
 import FontAwesomeIcon from "components/FontAwesomeIcon";
 import { DataTypeHelpers } from "utils/DataTypeHelpers";
+import { copyToClipboard } from "utils/Clipboard";
+import { getRegistrationUrl } from "utils/RegistrationLinks";
+import { useEffect, useState } from "react";
 
 interface Props {
 }
@@ -28,8 +31,34 @@ export default function EventDashboardPage({ }: Props) {
 
     const navigate = useNavigate();
 
+    const [hasCopiedLink, setHasCopiedLink] = useState(false);
+    useEffect(() => {
+        if (!hasCopiedLink) {
+            return;
+        }
+
+        const timeout = setTimeout(() => setHasCopiedLink(false), 5000);
+        return () => clearTimeout(timeout);
+    }, [hasCopiedLink]);
+
+    const copyRegistrationLink = async () => {
+        if (info?.Id && await copyToClipboard(getRegistrationUrl(info.Id), "Copy this registration link:")) {
+            setHasCopiedLink(true);
+        }
+    };
+
     return (
         <>
+            <div className="flex flex-wrap gap-2 mt-0 mb-2">
+                <button
+                    type="button"
+                    className="btn btn-accent btn-sm m-0"
+                    onClick={copyRegistrationLink}
+                    disabled={!info?.Id}>
+                    <FontAwesomeIcon icon={`fas ${hasCopiedLink ? "faCheck" : "faLink"}`} />
+                    {hasCopiedLink ? "Copied" : "Copy registration link"}
+                </button>
+            </div>
             <div className="flex flex-wrap gap-2 mt-0">
                 <button
                     type="button"

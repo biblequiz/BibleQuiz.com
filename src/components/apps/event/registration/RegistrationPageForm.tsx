@@ -50,6 +50,8 @@ export interface RegistrationFormContext {
     registrationLink: string | null;
     isNewEvent: boolean;
     hasRegistrations: boolean;
+    /** When the event was last saved (Date.now()), or null if it hasn't been saved on this visit. */
+    savedAt: number | null;
     saveRegistration: () => Promise<void>;
 }
 
@@ -76,6 +78,20 @@ export default function RegistrationPageForm({
     const registrationFormRef = useRef<HTMLFormElement>(null);
 
     const [hasCopiedLink, setHasCopiedLink] = useState(false);
+
+    // Saving stays on the page, so the Save button shows "Saved" for 5 seconds after a save instead. The page is
+    // mounted again by the save, and may be left for another one, so it counts from the save, not from the mount.
+    const [hasSaved, setHasSaved] = useState(false);
+    useEffect(() => {
+        const remaining = context.savedAt ? context.savedAt + 5000 - Date.now() : 0;
+        if (remaining <= 0) {
+            return;
+        }
+
+        setHasSaved(true);
+        const timeout = setTimeout(() => setHasSaved(false), remaining);
+        return () => clearTimeout(timeout);
+    }, [context.savedAt]);
 
     // Set after a failed attempt to move on or save. Until then, untouched fields aren't flagged.
     const [problems, setProblems] = useState<ValidationProblem[] | null>(null);
@@ -201,8 +217,9 @@ export default function RegistrationPageForm({
                 className={`btn btn-${nextPageLink ? "primary" : "success"} m-0`}
                 onClick={handleSave}
                 disabled={!allowSave || isSaving}>
-                <FontAwesomeIcon icon="fas faFloppyDisk" />
-                Save Changes
+                {/* An edit after the save means there is something to save again. */}
+                <FontAwesomeIcon icon={`fas ${hasSaved && !allowSave ? "faCheck" : "faFloppyDisk"}`} />
+                {hasSaved && !allowSave ? "Saved" : "Save Changes"}
             </button>
 
             <button
@@ -224,6 +241,7 @@ export default function RegistrationPageForm({
                 }}
                 disabled={isSaving || context.isNewEvent}>
                 <FontAwesomeIcon icon={`fas ${hasCopiedLink ? "faCheck" : "faLink"}`} />
+                {hasCopiedLink ? "Copied" : "Copy registration link"}
             </button>
         </>);
 
