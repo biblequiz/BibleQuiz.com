@@ -127,34 +127,38 @@ const seasonAwards = await getDocPage("tbq/season-awards");
                 <button type="button" data-program="tbq" data-bq-program-scroll="history">Show TBQ history</button>
             </p>
 
-            <div data-bq-program-content="tbq" hidden style="flex-direction: column">
-                <h2>Nationals records &amp; history</h2>
-                <p class="bq-hub-intro" style="margin-bottom: 0.75rem">Teen Bible Quiz history going back to 1963.</p>
-                <div class="bq-cards">
-                    {
-                        nationalsHistory.map((page) => (
-                            <a class="bq-card" href={page.href}>
-                                <span class="bq-card-text"><span class="bq-card-title">{page.title}</span></span>
-                            </a>
-                        ))
-                    }
-                    {
-                        seasonAwards && (
-                            <a class="bq-card" href={seasonAwards.href}>
-                                <span class="bq-card-text"><span class="bq-card-title">{seasonAwards.title}</span></span>
-                            </a>
-                        )
-                    }
+            <div data-bq-program-content="tbq" hidden class="bq-hub">
+                <div>
+                    <h2>Nationals records &amp; history</h2>
+                    <p class="bq-hub-intro" style="margin-bottom: 0.75rem">Teen Bible Quiz history going back to 1963.</p>
+                    <div class="bq-cards">
+                        {
+                            nationalsHistory.map((page) => (
+                                <a class="bq-card" href={page.href}>
+                                    <span class="bq-card-text"><span class="bq-card-title">{page.title}</span></span>
+                                </a>
+                            ))
+                        }
+                        {
+                            seasonAwards && (
+                                <a class="bq-card" href={seasonAwards.href}>
+                                    <span class="bq-card-text"><span class="bq-card-title">{seasonAwards.title}</span></span>
+                                </a>
+                            )
+                        }
+                    </div>
                 </div>
-                <h3 style="margin-top: 1.25rem">More history</h3>
-                <div class="bq-cards">
-                    {
-                        generalHistory.map((page) => (
-                            <a class="bq-card" href={page.href}>
-                                <span class="bq-card-text"><span class="bq-card-title">{page.title}</span></span>
-                            </a>
-                        ))
-                    }
+                <div>
+                    <h3>More history</h3>
+                    <div class="bq-cards">
+                        {
+                            generalHistory.map((page) => (
+                                <a class="bq-card" href={page.href}>
+                                    <span class="bq-card-text"><span class="bq-card-title">{page.title}</span></span>
+                                </a>
+                            ))
+                        }
+                    </div>
                 </div>
             </div>
         </section>

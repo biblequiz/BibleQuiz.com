@@ -31,7 +31,9 @@ const training = await getDocPagesUnder("tbq/training/");
 
 <StarlightPage frontmatter={frontmatter}>
     <div class="not-content bq-wide bq-hub">
-        <ProgramSwitch />
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem;">
+            <ProgramSwitch />
+        </div>
 
         <div data-bq-program-content="tbq" hidden class="bq-hub">
             <section>

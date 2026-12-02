@@ -82,28 +82,33 @@
         });
     }
 
+    // One listener for every Program button on the page, however many switches render it.
+    document.addEventListener("click", (event) => {
+        const button = (event.target as Element | null)?.closest<HTMLButtonElement>("button[data-program]");
+        if (!button) {
+            return;
+        }
+
+        const program = button.dataset.program!;
+        try {
+            localStorage.setItem(STORAGE_KEY, program);
+        }
+        catch {
+            // Private browsing can block storage; the choice still applies to this page.
+        }
+
+        applyProgram(program);
+        if (button.dataset.bqProgramScroll) {
+            document.getElementById(button.dataset.bqProgramScroll)?.scrollIntoView();
+        }
+    });
+
     class BqProgramSwitch extends HTMLElement {
         private lastRowWidth = -1;
         private fitPending = false;
 
         connectedCallback() {
             applyProgram(readProgram());
-
-            document.querySelectorAll<HTMLButtonElement>("button[data-program]")
-                .forEach((button) => button.addEventListener("click", () => {
-                    const program = button.dataset.program!;
-                    try {
-                        localStorage.setItem(STORAGE_KEY, program);
-                    }
-                    catch {
-                        // Private browsing can block storage; the choice still applies to this page.
-                    }
-
-                    applyProgram(program);
-                    if (button.dataset.bqProgramScroll) {
-                        document.getElementById(button.dataset.bqProgramScroll)?.scrollIntoView();
-                    }
-                }));
 
             const row = this.parentElement;
             if (row) {
