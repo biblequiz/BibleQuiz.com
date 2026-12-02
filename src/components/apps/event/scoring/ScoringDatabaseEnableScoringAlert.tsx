@@ -46,7 +46,7 @@ export default function ScoringDatabaseEnableScoringAlert({ divisionCount, enabl
                         ? "A division has"
                         : `${divisionCount} divisions have`} EZScore checked, but scorers cannot connect
                     until electronic scoring is turned on. You can also change this later under Scoring / General
-                    or Registration / Other.
+                    or Event Setup / Other.
                 </span>
             </div>
             <form className="flex flex-wrap items-end gap-2" onSubmit={handleEnable}>

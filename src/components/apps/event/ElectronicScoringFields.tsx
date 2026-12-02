@@ -7,7 +7,7 @@ interface Props {
 
 /**
  * Checkbox and scoring code that turn on electronic scoring (EZScore) for an event. Shared by the
- * Scoring/General and Registration/Other pages so both edit the same setting.
+ * Scoring/General and Event Setup/Other pages so both edit the same setting.
  */
 export default function ElectronicScoringFields({ enabled, code, disabled, onChange }: Props) {
     return (
