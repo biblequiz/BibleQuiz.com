@@ -140,7 +140,7 @@ function buildSidebar(
         [
             {
                 type: 'group' as const,
-                label: "Registration",
+                label: "Event Setup",
                 icon: "fas faUserPen",
                 entries: [
                     {
