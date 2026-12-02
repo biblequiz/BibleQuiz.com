@@ -1,17 +1,14 @@
 import { ArchiveVersionsContext, type ArchiveVersionManifest } from "components/apps/ArchivePendingBanner";
-import { createHashRouter, RouterProvider, Outlet, useNavigate, useMatches, type UIMatch, useParams, type Params, type NavigateFunction, useLocation, useBlocker } from 'react-router-dom';
+import { createHashRouter, RouterProvider, Outlet, useLocation, useBlocker } from 'react-router-dom';
 import { useStore } from '@nanostores/react';
 import { useEffect, useState } from 'react';
 import { BlockerCallbackResult, sharedDirtyWindowState, sharedRequireBlockerCallback } from 'utils/SharedState';
 import ConfirmationDialog from '../../ConfirmationDialog';
 import ProtectedRoute from '../../auth/ProtectedRoute';
-import { reactSidebarEntries, type ReactSidebarEntry, type ReactSidebarGroup, type ReactSidebarLink } from 'components/sidebar/ReactSidebar';
+import { reactSidebarEntries } from 'components/sidebar/ReactSidebar';
 import ErrorPage from '../ErrorPage';
 import NotFoundError from 'components/NotFoundError';
-import { NEW_ID_PLACEHOLDER } from './EventProvider';
 import { AuthManager } from 'types/AuthManager';
-import type { DatabaseSettings } from 'types/services/DatabasesService';
-import { createMultiReactAtom } from 'utils/MultiReactNanoStore';
 import EventReportSettingsPage from './report/EventReportSettingsPage';
 import SeasonReportDevicesPage from './report/SeasonReportDevicesPage';
 import SeasonReportProvider from './SeasonReportProvider';
@@ -20,28 +17,9 @@ interface Props {
     loadingElementId: string;
 }
 
-const DASHBOARD_ID = "dashboard";
-const SCORES_GROUP_ID = "scores";
-const DATABASE_GROUP_ID_PREFIX = "db-";
-const DATABASE_LOADING_ID = DATABASE_GROUP_ID_PREFIX + "loading";
-const PERMISSIONS_ID = "permissions";
-const REGISTRATIONS_ID = "registrations";
-const PAYMENTS_ID = "payments";
-const PAYMENTS_RECEIPT_ID = "payments-receipt";
-const REPORTS_ID = "reports";
-const REPORT_SETTINGS_ID = "report-settings";
-const CLONE_ID = "clone";
-const EMAIL_ID = "email";
-const DELETE_ID = "delete";
-
-export const currentDatabaseSettings = createMultiReactAtom<DatabaseSettings[] | undefined>(
-    "databaseSettings",
-    undefined);
-
 function RootLayout({ loadingElementId }: Props) {
 
     const auth = AuthManager.useNanoStore();
-    const databases = useStore(currentDatabaseSettings);
 
     useEffect(() => {
         const fallback = document.getElementById(loadingElementId);
@@ -49,7 +27,6 @@ function RootLayout({ loadingElementId }: Props) {
     }, [loadingElementId]);
 
     // Subscribe to dirty state
-    const routeParameters: Readonly<Params<string>> = useParams();
     const [showPrompt, setShowPrompt] = useState(false);
 
     useStore(sharedDirtyWindowState);
@@ -80,22 +57,17 @@ function RootLayout({ loadingElementId }: Props) {
         }
     );
 
-    // Configure the routing.
-    const routeMatches: UIMatch<unknown, unknown>[] = useMatches();
-    const navigate = useNavigate();
     const location = useLocation();
 
+    // A season report has no event, so it has no event links in the sidebar. Its pages are reached from the tabs
+    // under its title.
     useEffect(() => {
         reactSidebarEntries.set({
             showParent: auth.userProfile?.canManageEvents ?? false,
             refreshShowParent: (s, p) => s.showParent = p?.canManageEvents ?? false,
-            entries: buildSidebar(
-                routeMatches,
-                routeParameters,
-                databases,
-                navigate)
+            entries: []
         });
-    }, [location.pathname, auth, blocker, databases]);
+    }, [location.pathname, auth, blocker]);
 
     return (
         <>
@@ -115,399 +87,6 @@ function RootLayout({ loadingElementId }: Props) {
                 </ConfirmationDialog>)}
             <Outlet />
         </>);
-}
-
-function buildSidebar(
-    routeMatches: UIMatch<unknown, unknown>[],
-    routeParameters: Readonly<Params<string>>,
-    databases: DatabaseSettings[] | undefined,
-    navigate: NavigateFunction): ReactSidebarEntry[] {
-
-    if (routeParameters["*"]) {
-        return [];
-    }
-
-    const eventId = routeParameters.eventId as string;
-    const rootEventPath = eventId ? `/${eventId}` : "";
-
-    // A season report has no event, so the event links below have nowhere to go (and finding the current one from
-    // the route ids fails for the report's Devices page). Its pages are reached from the tabs under its title.
-    if (!eventId) {
-        return [];
-    }
-
-    const sidebarEntries: ReactSidebarEntry[] =
-        [
-            {
-                type: 'group' as const,
-                label: "Event Setup",
-                icon: "fas faUserPen",
-                entries: [
-                    {
-                        type: 'link' as const,
-                        label: "General",
-                        navigate: () => navigate(`${rootEventPath}/registration/general`),
-                        isCurrent: false,
-                        icon: "fas faCalendar"
-                    },
-                    {
-                        type: 'link' as const,
-                        label: "Teams & Quizzers",
-                        navigate: () => navigate(`${rootEventPath}/registration/teamsAndQuizzers`),
-                        isCurrent: false,
-                        icon: "fas faUserGroup"
-                    },
-                    {
-                        type: 'link' as const,
-                        label: "Officials & Attendees",
-                        navigate: () => navigate(`${rootEventPath}/registration/officials`),
-                        isCurrent: false,
-                        icon: "fas faHelmetSafety"
-                    },
-                    {
-                        type: 'link' as const,
-                        label: "Required Fields",
-                        navigate: () => navigate(`${rootEventPath}/registration/requiredFields`),
-                        isCurrent: false,
-                        icon: "fas faUser"
-                    },
-                    {
-                        type: 'link' as const,
-                        label: "Custom Fields",
-                        navigate: () => navigate(`${rootEventPath}/registration/customFields`),
-                        isCurrent: false,
-                        icon: "fas faBars"
-                    },
-                    {
-                        type: 'link' as const,
-                        label: "Divisions",
-                        navigate: () => navigate(`${rootEventPath}/registration/divisions`),
-                        isCurrent: false,
-                        icon: "fas faLayerGroup"
-                    },
-                    {
-                        type: 'link' as const,
-                        label: "Forms",
-                        navigate: () => navigate(`${rootEventPath}/registration/forms`),
-                        isCurrent: false,
-                        icon: "fas faGavel"
-                    },
-                    {
-                        type: 'link' as const,
-                        label: "Money",
-                        navigate: () => navigate(`${rootEventPath}/registration/money`),
-                        isCurrent: false,
-                        icon: "fas faDollarSign"
-                    },
-                    {
-                        type: 'link' as const,
-                        label: "Other",
-                        navigate: () => navigate(`${rootEventPath}/registration/other`),
-                        isCurrent: false,
-                        icon: "fas faEllipsis"
-                    }
-                ],
-                collapsed: true
-            } as ReactSidebarGroup
-        ];
-
-    let currentPage: any = undefined;
-    const lastSegmentId = routeMatches[routeMatches.length - 1].id;
-    if (eventId && eventId !== NEW_ID_PLACEHOLDER) {
-
-        const dashboardEntry: ReactSidebarLink =
-        {
-            type: 'link' as const,
-            label: "Dashboard",
-            navigate: () => navigate(`${rootEventPath}/dashboard`),
-            isCurrent: false,
-            icon: "fas faGauge"
-        };
-        sidebarEntries.unshift(dashboardEntry);
-
-        let databaseEntries: ReactSidebarEntry[];
-        if (databases) {
-            databaseEntries = databases.map(
-                db => buildDatabaseEntry(
-                    rootEventPath,
-                    db.DatabaseId,
-                    db.DisplayNameOverride ?? db.DatabaseName.replaceAll('_', ' '),
-                    navigate));
-
-            databaseEntries.push({
-                type: 'link' as const,
-                id: DATABASE_GROUP_ID_PREFIX + "new",
-                label: "Add Database",
-                navigate: () => navigate(`${rootEventPath}/scoring/addDatabase`),
-                isCurrent: false,
-                icon: "fas faPlus"
-            } as ReactSidebarEntry);
-        }
-        else {
-            databaseEntries = [{
-                type: 'link' as const,
-                id: DATABASE_LOADING_ID,
-                label: "Loading Databases ...",
-                navigate: () => { },
-                isCurrent: false,
-                icon: "fas faSpinner",
-                iconClass: ["fa-spin"]
-            } as ReactSidebarEntry];
-        }
-
-        sidebarEntries.push(
-            {
-                type: 'group' as const,
-                label: "Scoring",
-                id: SCORES_GROUP_ID,
-                icon: "fas faRankingStar",
-                collapsed: true,
-                entries: [
-                    {
-                        type: 'link' as const,
-                        label: "General",
-                        navigate: () => navigate(`${rootEventPath}/scoring`),
-                        isCurrent: false,
-                        icon: "fas faChartLine"
-                    },
-                    {
-                        type: 'group' as const,
-                        label: "Databases",
-                        collapsed: true,
-                        entries: databaseEntries
-                    }
-                ]
-            } as ReactSidebarGroup);
-
-        const registrationsEntry: ReactSidebarLink =
-        {
-            type: 'link' as const,
-            label: "Downloads & Registrations",
-            navigate: () => navigate(`${rootEventPath}/summary/registrations`),
-            isCurrent: false,
-            icon: "fas faFileImport"
-        };
-        sidebarEntries.push(registrationsEntry);
-
-        const paymentsEntry: ReactSidebarLink =
-        {
-            type: 'link' as const,
-            label: "Fees & Payments",
-            navigate: () => navigate(`${rootEventPath}/summary/payments`),
-            isCurrent: false,
-            icon: "fas faSackDollar"
-        };
-        sidebarEntries.push(paymentsEntry);
-
-        const reportsEntry: ReactSidebarLink =
-        {
-            type: 'link' as const,
-            label: "Reports",
-            navigate: () => navigate(`${rootEventPath}/reports`),
-            isCurrent: false,
-            icon: "fas faBook"
-        };
-        sidebarEntries.push(reportsEntry);
-
-        const permissionsEntry: ReactSidebarLink =
-        {
-            type: 'link' as const,
-            label: "Permissions",
-            navigate: () => navigate(`${rootEventPath}/permissions`),
-            isCurrent: false,
-            icon: "fas faLock"
-        };
-        sidebarEntries.push(permissionsEntry);
-
-        const emailEntry: ReactSidebarLink =
-        {
-            type: 'link' as const,
-            label: "E-mail",
-            navigate: () => navigate(`${rootEventPath}/email`),
-            isCurrent: false,
-            icon: "fas faEnvelope"
-        };
-        sidebarEntries.push(emailEntry);
-
-        const cloneEntry: ReactSidebarLink =
-        {
-            type: 'link' as const,
-            label: "Clone & Copy",
-            navigate: () => navigate(`${rootEventPath}/clone`),
-            isCurrent: false,
-            icon: "fas faClone"
-        };
-        sidebarEntries.push(cloneEntry);
-
-        const deleteEntry: ReactSidebarLink =
-        {
-            type: 'link' as const,
-            label: "Delete Event",
-            navigate: () => navigate(`${rootEventPath}/delete`),
-            isCurrent: false,
-            icon: "fas faTrash"
-        };
-        sidebarEntries.push(deleteEntry);
-
-        switch (lastSegmentId) {
-            case DASHBOARD_ID:
-                currentPage = dashboardEntry;
-                break;
-            case REGISTRATIONS_ID:
-                currentPage = registrationsEntry;
-                break;
-            case PAYMENTS_ID:
-            case PAYMENTS_RECEIPT_ID:
-                currentPage = paymentsEntry;
-                break;
-            case REPORTS_ID:
-            case REPORT_SETTINGS_ID:
-                currentPage = reportsEntry;
-                break;
-            case PERMISSIONS_ID:
-                currentPage = permissionsEntry;
-                break;
-            case EMAIL_ID:
-                currentPage = emailEntry;
-                break;
-            case CLONE_ID:
-                currentPage = cloneEntry;
-                break;
-            case DELETE_ID:
-                currentPage = deleteEntry;
-                break;
-        }
-    }
-
-    // Determine the current page (if it isn't already known).
-    if (!currentPage) {
-        const segmentIndexes = lastSegmentId
-            .substring(6)
-            .split('-')
-            .map(s => parseInt(s));
-
-        // When there is a new event, the first link for the dashboard doesn't appear.
-        if (eventId === NEW_ID_PLACEHOLDER && segmentIndexes.length > 0 &&
-            segmentIndexes[0] === 1) {
-            segmentIndexes[0] = 0;
-        }
-
-        currentPage = { entries: sidebarEntries };
-        for (const segment of segmentIndexes) {
-            const currentPageGroup = currentPage as ReactSidebarGroup;
-
-            let segmentOffset = 0;
-            if (currentPageGroup.id === SCORES_GROUP_ID && segment > 0) {
-                currentPage = currentPage.entries[1]; // Databases section.
-
-                // Handle the scenario where the databases are still loading.
-                if (currentPage.entries.length === 1 &&
-                    currentPage.entries[0].id === DATABASE_LOADING_ID) {
-                    return sidebarEntries;
-                }
-
-                let entryIndex = 0;
-                const findId = DATABASE_GROUP_ID_PREFIX + (routeParameters.databaseId ?? "new");
-                for (const child of currentPage.entries) {
-                    if (child.id === findId) {
-                        break;
-                    }
-
-                    entryIndex++;
-                }
-
-                if (entryIndex < currentPage.entries.length) {
-                    segmentOffset = entryIndex - segment;
-                }
-            }
-
-            currentPage = (currentPage as ReactSidebarGroup).entries[segment + segmentOffset];
-        }
-    }
-
-    if (currentPage.type === "group") {
-        while (currentPage?.type === "group") {
-            currentPage = (currentPage as ReactSidebarGroup).entries[0];
-        }
-    }
-
-    if (currentPage.type === "link") {
-        (currentPage as ReactSidebarLink).isCurrent = true;
-    }
-
-    return sidebarEntries;
-}
-
-function buildDatabaseEntry(
-    rootPath: string,
-    databaseId: string,
-    databaseName: string,
-    navigate: (path: string) => void): ReactSidebarGroup {
-
-    return {
-        type: 'group' as const,
-        label: databaseName,
-        collapsed: true,
-        icon: "fas faDatabase",
-        id: DATABASE_GROUP_ID_PREFIX + databaseId,
-        entries: [
-            {
-                type: 'link' as const,
-                label: "Dashboard",
-                navigate: () => navigate(`${rootPath}/scoring/databases/${databaseId}/dashboard`),
-                isCurrent: false,
-                icon: "fas faGauge"
-            },
-            {
-                type: 'link' as const,
-                label: "Divisions",
-                navigate: () => navigate(`${rootPath}/scoring/databases/${databaseId}/meets`),
-                isCurrent: false,
-                icon: "fas faLayerGroup"
-            },
-            {
-                type: 'link' as const,
-                label: "Teams & Quizzers",
-                navigate: () => navigate(`${rootPath}/scoring/databases/${databaseId}/teamsAndQuizzers`),
-                isCurrent: false,
-                icon: "fas faUserGroup"
-            },
-            {
-                type: 'link' as const,
-                label: "Live Scores",
-                navigate: () => navigate(`${rootPath}/scoring/databases/${databaseId}/liveScores`),
-                isCurrent: false,
-                icon: "fas faBroadcastTower"
-            },
-            {
-                type: 'link' as const,
-                label: "Playoffs",
-                navigate: () => navigate(`${rootPath}/scoring/databases/${databaseId}/playoffs`),
-                isCurrent: false,
-                icon: "fas faPeopleArrows"
-            },
-            {
-                type: 'link' as const,
-                label: "Devices & Apps",
-                navigate: () => navigate(`${rootPath}/scoring/databases/${databaseId}/apps`),
-                isCurrent: false,
-                icon: "fas faTabletAlt"
-            },
-            {
-                type: 'link' as const,
-                label: "Awards",
-                navigate: () => navigate(`${rootPath}/scoring/databases/${databaseId}/awards`),
-                isCurrent: false,
-                icon: "fas faTrophy"
-            },
-            {
-                type: 'link' as const,
-                label: "Delete Database",
-                navigate: () => navigate(`${rootPath}/scoring/databases/${databaseId}/delete`),
-                isCurrent: false,
-                icon: "fas faTrash"
-            }]
-    };
 }
 
 const router = createHashRouter([
