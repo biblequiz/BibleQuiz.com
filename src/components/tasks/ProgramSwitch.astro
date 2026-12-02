@@ -2,14 +2,18 @@
 /**
  * The inline JBQ / TBQ switch for Task Hubs whose content differs by Program (D14). Content for
  * each Program is marked with `data-bq-program-content="jbq|tbq"`. The browser remembers the
- * choice; on a first visit the page asks with two large buttons instead of showing either.
+ * choice; on a first visit the page asks with two large buttons instead of showing either. Any other
+ * `button[data-program]` on the page (e.g. a "Show TBQ history" pointer) also sets the Program.
+ *
+ * The switch shows the full Program names when they fit on the line it shares with its neighbours,
+ * and the acronyms when the full names would make it, or them, wrap.
  */
 ---
 
 <bq-program-switch class="bq-program-switch">
     <div class="bq-switch" role="group" aria-label="Program">
-        <button type="button" data-program="jbq" aria-pressed="false">JBQ</button>
-        <button type="button" data-program="tbq" aria-pressed="false">TBQ</button>
+        <button type="button" data-program="jbq" aria-pressed="false"><span class="bq-switch-full">Junior Bible Quiz (JBQ)</span><span class="bq-switch-short">JBQ</span></button>
+        <button type="button" data-program="tbq" aria-pressed="false"><span class="bq-switch-full">Teen Bible Quiz (TBQ)</span><span class="bq-switch-short">TBQ</span></button>
     </div>
 </bq-program-switch>
 
@@ -18,19 +22,19 @@
     <div class="bq-program-ask-buttons">
         <button type="button" data-program="jbq">
             <img src="/assets/logos/jbq/jbq-logo.png" alt="" width="48" height="48" />
-            <span><strong>Junior Bible Quiz</strong><br />Grades 1–6</span>
+            <span><strong>Junior Bible Quiz (JBQ)</strong><br />Grades 1–6</span>
         </button>
         <button type="button" data-program="tbq">
             <img src="/assets/logos/tbq/tbq-logo.png" alt="" width="48" height="48" />
-            <span><strong>Teen Bible Quiz</strong><br />Middle & high school</span>
+            <span><strong>Teen Bible Quiz (TBQ)</strong><br />Middle & high school</span>
         </button>
     </div>
 </div>
 
 <noscript>
     <style>
-        /* Without scripts the switch can't work, so show both Programs' content. */
-        [data-bq-program-content][hidden][hidden] {
+        /* Without scripts the switch can't work, so show both Programs' content (but not script-only pointers). */
+        [data-bq-program-content][hidden][hidden]:not([data-bq-program-script-only]) {
             display: flex !important;
         }
 
@@ -73,10 +77,12 @@
     }
 
     class BqProgramSwitch extends HTMLElement {
+        private lastRowWidth = -1;
+
         connectedCallback() {
             applyProgram(readProgram());
 
-            document.querySelectorAll<HTMLButtonElement>(".bq-switch button[data-program], [data-bq-program-ask] button[data-program]")
+            document.querySelectorAll<HTMLButtonElement>("button[data-program]")
                 .forEach((button) => button.addEventListener("click", () => {
                     const program = button.dataset.program!;
                     try {
@@ -88,6 +94,43 @@
 
                     applyProgram(program);
                 }));
+
+            const row = this.parentElement;
+            if (row) {
+                // Only width changes can change what fits; the labels themselves change the row's height.
+                new ResizeObserver((entries) => {
+                    const width = entries[entries.length - 1].contentRect.width;
+                    if (width !== this.lastRowWidth) {
+                        this.lastRowWidth = width;
+                        this.fitLabels(row);
+                    }
+                }).observe(row);
+
+                document.fonts?.ready.then(() => this.fitLabels(row));
+            }
+        }
+
+        /**
+         * Tries the full names and keeps them only if the row stays the same height (nothing wrapped
+         * onto a new line) and the switch still fits across the row.
+         */
+        private fitLabels(row: HTMLElement) {
+            const switchElement = this.querySelector<HTMLElement>(".bq-switch");
+            if (!switchElement) {
+                return;
+            }
+
+            switchElement.removeAttribute("data-full");
+            const shortHeight = row.offsetHeight;
+            const shortTop = this.offsetTop;
+
+            switchElement.setAttribute("data-full", "");
+            const fits = row.offsetHeight === shortHeight
+                && this.offsetTop === shortTop
+                && switchElement.offsetWidth <= row.clientWidth;
+            if (!fits) {
+                switchElement.removeAttribute("data-full");
+            }
         }
     }
 
