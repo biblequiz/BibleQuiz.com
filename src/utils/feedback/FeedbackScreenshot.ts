@@ -256,8 +256,8 @@ function movedByTransform(win: Window, transform: string): boolean {
 
 /**
  * The elements scrolled out of sight below a scrolling box inside the page (the sidebar's open groups), which the copy can leave out, where
- * laterChildrenMoveNothing says that moves nothing that is shown. Kept anyway: positioned (sticky, absolute, fixed) and transformed elements and
- * whatever holds one, since they can show up away from their place, and anything in a table (a row further down can change the widths of the columns
+ * laterChildrenMoveNothing says that moves nothing that is shown. Kept anyway: positioned elements (sticky, absolute, fixed), elements a transform
+ * moves (movedByTransform) and whatever holds one, since they can show up away from their place, and anything in a table (a row further down can change the widths of the columns
  * shown). Only boxes inside the body are looked at, not the document's own scroll.
  */
 function scrolledOutOfView(win: Window): Set<Element> {
