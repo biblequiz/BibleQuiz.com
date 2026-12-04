@@ -9,6 +9,8 @@ import FontAwesomeIcon from "components/FontAwesomeIcon";
 import { DatabasesService } from "types/services/DatabasesService";
 import { sharedEventScoringReportState } from "utils/SharedState";
 import { TeamAndQuizzerFavorites } from "types/TeamAndQuizzerFavorites";
+import PrintDialogContent, { PrintDialogModalId } from "components/scores/PrintDialogContent";
+import PrintDialogResolver from "components/scores/PrintDialogResolver";
 
 interface Props {
 }
@@ -18,6 +20,9 @@ const roomScheduleTabId = "room_schedule_tab";
 const scheduleGridTabId = "schedule_grid_tab";
 const coordinatorTabId = "coordinator_grid_tab";
 const statsTabId = "stats_tab";
+
+// Event and database of the report in sharedEventScoringReportState, which outlives this page.
+let loadedReportKey: string | null = null;
 
 export default function ScoringDatabaseLiveScoresPage({ }: Props) {
     const {
@@ -32,15 +37,25 @@ export default function ScoringDatabaseLiveScoresPage({ }: Props) {
 
     useEffect(() => {
         if (!eventId || !databaseId) return;
-        if (!isReloading && sharedEventScoringReportState.get()) return;
+
+        const reportKey = `${eventId}/${databaseId}`;
+        if (!isReloading && loadedReportKey === reportKey && sharedEventScoringReportState.get()) {
+            setIsLoading(false);
+            return;
+        }
+
+        let isCancelled = false;
 
         setIsLoading(true);
         setLoadError(null);
+        loadedReportKey = null;
         sharedEventScoringReportState.set(null);
 
         DatabasesService.getEventScoringReport(auth, eventId, databaseId)
             .then(report => {
+                if (isCancelled) return;
 
+                loadedReportKey = reportKey;
                 sharedEventScoringReportState.set({
                     report: report,
                     favorites: TeamAndQuizzerFavorites.load(),
@@ -54,10 +69,14 @@ export default function ScoringDatabaseLiveScoresPage({ }: Props) {
                 setLoadError(null);;
             })
             .catch(err => {
+                if (isCancelled) return;
+
                 sharedEventScoringReportState.set(null);
                 setLoadError(err.message || "Failed to load live scores.");
                 setIsLoading(false);
             });
+
+        return () => { isCancelled = true; };
     }, [auth, eventId, databaseId, isReloading]);
 
     // Loading state
@@ -96,9 +115,11 @@ export default function ScoringDatabaseLiveScoresPage({ }: Props) {
         );
     }
 
+    const eventName = sharedEventScoringReportState.get()?.report?.EventName ?? "Live Scores";
+
     return (
         <>
-            <div>
+            <div className="flex gap-2 hide-on-print">
                 <button type="button" className="btn btn-primary" onClick={() => {
                     setIsReloading(true);
                     setIsLoading(true);
@@ -106,8 +127,14 @@ export default function ScoringDatabaseLiveScoresPage({ }: Props) {
                 }}>
                     <FontAwesomeIcon icon="fas faArrowsRotate" /> Refresh Scores
                 </button>
+                <button
+                    type="button"
+                    className="btn btn-primary mt-0"
+                    onClick={() => (document.getElementById(PrintDialogModalId) as HTMLDialogElement | null)?.showModal()}>
+                    <FontAwesomeIcon icon="fas faPrint" /> Print
+                </button>
             </div>
-            <div className="tabs tabs-border">
+            <div className="tabs tabs-border hide-on-print">
                 <input
                     type="radio"
                     name="live_score_tabs"
@@ -174,5 +201,25 @@ export default function ScoringDatabaseLiveScoresPage({ }: Props) {
                     <CoordinatorTabContent eventId={eventId} />
                 </div>
             </div>
+            <dialog id={PrintDialogModalId} className="modal">
+                <div className="modal-box w-full max-w-5xl">
+                    <form method="dialog">
+                        <button className="btn btn-sm btn-circle btn-ghost absolute right-2 top-2">✕</button>
+                    </form>
+                    <PrintDialogContent
+                        eventId={eventId}
+                        eventName={eventName}
+                        meets={null}
+                    />
+                </div>
+            </dialog>
+            <PrintDialogResolver
+                eventId={eventId}
+                event={null}
+                teamScheduleTabId={teamScheduleTabId}
+                roomScheduleTabId={roomScheduleTabId}
+                scheduleGridTabId={scheduleGridTabId}
+            />
+            <style>{"@media print { @page { size: landscape; } }"}</style>
         </>);
 }

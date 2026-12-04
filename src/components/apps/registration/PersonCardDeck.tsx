@@ -5,6 +5,7 @@ import { EventField, EventFieldDataType, EventFieldScopes, type EventInfo } from
 import { PersonRole } from "types/services/PeopleService";
 import { OfficialRole, RegistrationOfficial, type RegistrationPerson } from "types/services/RegistrationService";
 import { DataTypeHelpers } from "utils/DataTypeHelpers";
+import { formatDivisionLabel } from "utils/DivisionLabels";
 
 interface Props {
     /** Section title displayed above the card deck. */
@@ -179,9 +180,12 @@ export default function PersonCardDeck({
                         const preferences = (official.RolePreferences ?? [])
                             .map(p => OfficialRole[p])
                             .join(", ");
-                        const divisionLabel = official.DivisionId
-                            ? event.Divisions?.find(d => d.Id === official.DivisionId)?.Label ?? official.DivisionId
-                            : null;
+                        const division = official.DivisionId
+                            ? event.Divisions?.find(d => d.Id === official.DivisionId)
+                            : undefined;
+                        const divisionLabel = division
+                            ? formatDivisionLabel(division)
+                            : official.DivisionId ?? null;
                         officialMetadata = (
                             <>
                                 {preferences && (

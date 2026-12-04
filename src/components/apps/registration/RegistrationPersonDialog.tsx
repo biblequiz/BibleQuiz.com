@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import FontAwesomeIcon from "components/FontAwesomeIcon";
 import PersonDialog from "components/PersonDialog";
-import PersonLookupDialog from "components/PersonLookupDialog";
+import PersonLookup from "components/PersonLookup";
 import { Person, PersonParentType, PersonRole } from "types/services/PeopleService";
 import {
     EventFieldControlType,
@@ -19,6 +19,7 @@ import type { Church } from "types/services/ChurchesService";
 import RegistrationFieldsGrid from "./RegistrationFieldsGrid";
 import { useModalDialog } from "hooks/useModalDialog";
 import { DataTypeHelpers } from "utils/DataTypeHelpers";
+import { formatDivisionLabel } from "utils/DivisionLabels";
 
 interface Props {
     /** Title for the dialog (e.g. "Add Quizzer"). */
@@ -40,10 +41,12 @@ interface Props {
     role: PersonRole;
 
     /**
-     * Set of person/role keys that are already used in this registration
-     * (so duplicates can be flagged).
+     * Person/role keys (`IdRolePair.generateKey`) that are already used in this registration, so
+     * duplicates can be flagged. Each maps to the names of the other teams the person is already on
+     * (e.g. "B1 and C2"), or null if they're already on the team being edited, so the error can say
+     * where to remove them.
      */
-    existingPeopleIds: Set<string>;
+    existingPeople: Map<string, string | null>;
 
     /** Whether the dialog should disable all editing controls. */
     readOnly?: boolean;
@@ -121,7 +124,7 @@ export default function RegistrationPersonDialog({
     church,
     existingPerson,
     role,
-    existingPeopleIds,
+    existingPeople,
     readOnly = false,
     onClose,
     onSave,
@@ -150,27 +153,40 @@ export default function RegistrationPersonDialog({
         return null;
     });
 
-    const [isShowingLookup, setIsShowingLookup] = useState<boolean>(false);
+    // When adding, the search is shown in this dialog straight away. Once a person is picked it's
+    // hidden, and "Change person" shows it again.
+    const [isShowingLookup, setIsShowingLookup] = useState<boolean>(!existingPerson && !readOnly);
+    const [isAddingNewPerson, setIsAddingNewPerson] = useState<boolean>(false);
     const [isEditingRequiredDetails, setIsEditingRequiredDetails] = useState<boolean>(false);
     const [validationError, setValidationError] = useState<string | null>(null);
     const [isSaving, setIsSaving] = useState<boolean>(false);
     const [saveErrorHtml, setSaveErrorHtml] = useState<string | null>(null);
+    const validationErrorRef = useRef<HTMLDivElement>(null);
+    const [errorScrollCount, setErrorScrollCount] = useState<number>(0);
 
-    // Promote to the browser's top layer so this dialog (and its nested person lookup)
+    // The error is at the top of the dialog, which can be scrolled out of view when a person is
+    // picked further down in the search results (e.g. a duplicate), so bring it into view. The
+    // count changes on every duplicate pick, even when the message is the same as before.
+    useEffect(() => {
+        if (validationError) {
+            validationErrorRef.current?.scrollIntoView({ block: "nearest" });
+        }
+    }, [validationError, errorScrollCount]);
+
+    // Promote to the browser's top layer so this dialog (and its nested person dialogs)
     // stack above Starlight's header/sidebar and any parent dialog. The dialog can be
-    // Escape-closed unless a nested lookup dialog is up (so the lookup closes first).
+    // Escape-closed unless a nested dialog (the search's "New" person, or Edit Required
+    // Details) is up, so that one closes first. While the search is changing a linked
+    // person, Escape puts the search away (as "Keep" does) instead of closing.
     useModalDialog(
         dialogRef,
-        () => onClose(null), isShowingLookup || isEditingRequiredDetails || isSaving);
-
-    // Adding someone starts with the search of people already in the system, with "New [role]" as the
-    // fallback (R3 in docs/task-navigation-plan.md). It opens once this dialog is showing, so the search
-    // stacks on top of it: the last modal opened is the one in front.
-    useEffect(() => {
-        if (!existingPerson && !readOnly) {
-            setIsShowingLookup(true);
-        }
-    }, []);
+        isShowingLookup && linkedPerson
+            ? () => {
+                setIsShowingLookup(false);
+                setValidationError(null);
+            }
+            : () => onClose(null),
+        isAddingNewPerson || isEditingRequiredDetails || isSaving);
 
     /** Saves the result (if there's a save handler) and closes the dialog once it succeeds. */
     const complete = async (result: RegistrationPerson | "delete"): Promise<void> => {
@@ -222,34 +238,42 @@ export default function RegistrationPersonDialog({
         return false;
     };
 
-    const isDuplicate = (candidatePersonId: string | null): boolean => {
+    /**
+     * Returns the error to show if the person is already used in this registration, or null if they aren't.
+     *
+     * @param candidatePersonId Id of the person being added.
+     * @param name Name to use in the message.
+     */
+    const getDuplicateError = (candidatePersonId: string | null, name: string): string | null => {
         if (!candidatePersonId) {
-            return false;
+            return null;
         }
 
         // It's not a duplicate if it's the person already being edited.
         if (existingPerson?.PersonId === candidatePersonId) {
-            return false;
+            return null;
         }
 
-        const key = IdRolePair.generateKey(candidatePersonId, role);
-        return existingPeopleIds.has(key);
+        const location = existingPeople.get(IdRolePair.generateKey(candidatePersonId, role));
+        if (location === undefined) {
+            return null;
+        }
+
+        return location === null
+            ? `${name} is already on this team.`
+            : `${name} is already registered as a ${roleLabel} on ${location}. Remove them from there first.`;
     };
 
-    const handleSelectExistingPerson = (selected: Person | null): void => {
-        setIsShowingLookup(false);
-        if (!selected) {
-            // Closing the search before anyone was chosen cancels adding.
-            if (!existingPerson && !linkedPerson) {
-                onClose(null);
-            }
+    const handleSelectExistingPerson = (selected: Person): void => {
+        // A duplicate leaves the search open so another person can be picked.
+        const duplicateError = getDuplicateError(selected.Id ?? null, `${selected.FirstName} ${selected.LastName}`.trim());
+        if (duplicateError) {
+            setValidationError(duplicateError);
+            setErrorScrollCount(count => count + 1);
             return;
         }
 
-        if (isDuplicate(selected.Id ?? null)) {
-            setValidationError(`${selected.FirstName} ${selected.LastName} is already registered as a ${roleLabel}, or is already on this team.`);
-            return;
-        }
+        setIsShowingLookup(false);
 
         const gradeFields = (event.Fields ?? []).filter(field =>
             field.ControlType === EventFieldControlType.GradeList &&
@@ -289,8 +313,9 @@ export default function RegistrationPersonDialog({
             return;
         }
 
-        if (isDuplicate(personId)) {
-            setValidationError(`This person is already registered as a ${roleLabel}, or is already on this team.`);
+        const duplicateError = getDuplicateError(personId, "This person");
+        if (duplicateError) {
+            setValidationError(duplicateError);
             return;
         }
 
@@ -354,7 +379,7 @@ export default function RegistrationPersonDialog({
                     </button>
 
                     {validationError && (
-                        <div role="alert" className="alert alert-error mt-2 mb-2 w-full">
+                        <div ref={validationErrorRef} role="alert" className="alert alert-error mt-2 mb-2 w-full">
                             <FontAwesomeIcon icon="fas faCircleExclamation" />
                             <div>
                                 <b>Error: </b> {validationError}
@@ -371,44 +396,71 @@ export default function RegistrationPersonDialog({
                             </div>
                         </div>)}
 
-                    <form onSubmit={handleSubmit}>
-                        <div className="w-full mt-0">
-                            <label className="label mb-0">
-                                <span className="label-text font-medium text-sm">Person</span>
-                                <span className="label-text-alt text-error">*</span>
-                            </label>
-                            <div className="join w-full mt-0 mb-0">
-                                <input
-                                    type="text"
-                                    className="input input-bordered join-item w-full"
-                                    value={linkedPersonDisplay}
-                                    placeholder="No person selected"
-                                    readOnly
-                                    required
-                                />
-                                <button
-                                    type="button"
-                                    className="btn btn-info join-item mt-0"
-                                    onClick={() => setIsShowingLookup(true)}
-                                    disabled={readOnly}>
-                                    <FontAwesomeIcon icon="fas faMagnifyingGlass" />
-                                    Find Person
-                                </button>
-                            </div>
-                            {linkedPerson?.Email && (
-                                <p className="text-sm text-base-content/70 mt-1">
-                                    <FontAwesomeIcon icon="fas faEnvelope" /> {linkedPerson.Email}
-                                </p>)}
-                            {linkedPerson && !readOnly && (
-                                <button
-                                    type="button"
-                                    className="btn btn-outline btn-sm mt-2"
-                                    onClick={() => setIsEditingRequiredDetails(true)}>
-                                    <FontAwesomeIcon icon="fas faPen" />
-                                    Edit Required Details (e.g., Name, DOB, etc.)
-                                </button>)}
-                        </div>
+                    {/* The person is picked outside the form, so pressing Enter in the search doesn't submit it. */}
+                    <div className="w-full mt-0">
+                        <label className="label mb-0">
+                            <span className="label-text font-medium text-sm">Person</span>
+                            <span className="label-text-alt text-error">*</span>
+                        </label>
+                        {isShowingLookup && (
+                            <PersonLookup
+                                parentType={PersonParentType.Church}
+                                parentId={church.Id ?? undefined}
+                                eventId={event.Id ?? undefined}
+                                allowParentChange={!event.IsOfficial}
+                                newParentRegionId={event.RegionId ?? undefined}
+                                newParentDistrictId={event.DistrictId ?? undefined}
+                                newEntityLabel={roleLabel}
+                                requiredFields={requiredFields}
+                                hideOptionalFieldsOnPersonPage={true}
+                                currentParent={church}
+                                onSelect={handleSelectExistingPerson}
+                                onStatusChange={(_, isAddingPerson) => setIsAddingNewPerson(isAddingPerson)}
+                                actions={linkedPerson && (
+                                    <button
+                                        type="button"
+                                        className="btn btn-outline mt-0"
+                                        onClick={() => {
+                                            setIsShowingLookup(false);
+                                            setValidationError(null);
+                                        }}>
+                                        Keep {linkedPersonDisplay}
+                                    </button>)} />)}
+                        {!isShowingLookup && (
+                            <>
+                                <div className="join w-full mt-0 mb-0">
+                                    <input
+                                        type="text"
+                                        className="input input-bordered join-item w-full"
+                                        value={linkedPersonDisplay}
+                                        placeholder="No person selected"
+                                        readOnly
+                                    />
+                                    <button
+                                        type="button"
+                                        className="btn btn-info join-item mt-0"
+                                        onClick={() => setIsShowingLookup(true)}
+                                        disabled={readOnly || isSaving}>
+                                        <FontAwesomeIcon icon="fas faMagnifyingGlass" />
+                                        {linkedPerson ? "Change person" : "Find Person"}
+                                    </button>
+                                </div>
+                                {linkedPerson?.Email && (
+                                    <p className="text-sm text-base-content/70 mt-1">
+                                        <FontAwesomeIcon icon="fas faEnvelope" /> {linkedPerson.Email}
+                                    </p>)}
+                                {linkedPerson && !readOnly && (
+                                    <button
+                                        type="button"
+                                        className="btn btn-outline btn-sm mt-2"
+                                        onClick={() => setIsEditingRequiredDetails(true)}>
+                                        <FontAwesomeIcon icon="fas faPen" />
+                                        Edit Required Details (e.g., Name, DOB, etc.)
+                                    </button>)}
+                            </>)}
+                    </div>
 
+                    <form onSubmit={handleSubmit}>
                         {role === PersonRole.Official && (
                             <>
                                 <div className="w-full mt-2">
@@ -460,7 +512,7 @@ export default function RegistrationPersonDialog({
                                             <option value="">No preference</option>
                                             {event.Divisions.map(division => (
                                                 <option key={`division-${division.Id}`} value={division.Id ?? ""}>
-                                                    {division.Label} ({division.Abbreviation})
+                                                    {formatDivisionLabel(division)}
                                                 </option>))}
                                         </select>
                                     </div>)}
@@ -506,22 +558,6 @@ export default function RegistrationPersonDialog({
                     </form>
                 </div>
             </dialog>
-
-            {isShowingLookup && (
-                <PersonLookupDialog
-                    title={`Find ${/^[AEIOU]/i.test(roleLabel) ? "an" : "a"} ${roleLabel}`}
-                    parentType={PersonParentType.Church}
-                    parentId={church.Id ?? undefined}
-                    eventId={event.Id ?? undefined}
-                    allowParentChange={!event.IsOfficial}
-                    newParentRegionId={event.RegionId ?? undefined}
-                    newParentDistrictId={event.DistrictId ?? undefined}
-                    newEntityLabel={roleLabel}
-                    requiredFields={requiredFields}
-                    hideOptionalFieldsOnPersonPage={true}
-                    currentParent={church}
-                    onSelect={handleSelectExistingPerson}
-                />)}
 
             {isEditingRequiredDetails && linkedPerson && (
                 <PersonDialog

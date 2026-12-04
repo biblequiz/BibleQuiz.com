@@ -1,5 +1,5 @@
 {
-  "EventName": "NYS TBQ Sectional Meets",
+  "EventName": "NYS TBQ Sectionals - Meet #1",
   "DatabaseNames": {
     "8a4aa9f3-3b68-4873-a32c-564bfdecec40": "NYS_TBQ_2026-2027"
   },
@@ -12,8 +12,8 @@
         "HasLinkedMeets": false,
         "HasQuestionStats": false,
         "Name": "Champion Division - Meet 1",
-        "LastUpdated": "11/29/26 12:01 PM",
-        "DatabaseLastUpdated": "2026-11-28T22:06:31.7624762+00:00",
+        "LastUpdated": "12/4/26 6:01 PM",
+        "DatabaseLastUpdated": "2026-12-04T17:55:33.5233967+00:00",
         "CompetitionType": "TBQ",
         "IsIndividualCompetition": false,
         "Teams": [
@@ -21,7 +21,8 @@
             "CoachName": null,
             "Quizzers": [
               1,
-              2
+              2,
+              3
             ],
             "Id": "t_03dbd15e96c041ba80060f48168ce14d",
             "Name": "Redeemer Church - Team 1",
@@ -100,7 +101,7 @@
             "CoachName": null,
             "Quizzers": [
               0,
-              3
+              4
             ],
             "Id": "t_aa739688c61a4c559ebb5f544a453e15",
             "Name": "Redeemer Church - Team 2",
@@ -241,6 +242,34 @@
           {
             "TeamName": "Redeemer Church - Team 1",
             "YearsQuizzing": null,
+            "Id": "q_8a4aa9f33b684873a32c564bfdecec40_76",
+            "Name": "Eliana #2",
+            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
+            "ChurchName": "Redeemer Church",
+            "City": "Utica",
+            "State": "NY",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 5,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Redeemer Church - Team 1",
+            "YearsQuizzing": null,
             "Id": "q_15206a932d2e4f541ce808dd6e6b2000",
             "Name": "Eliana Oxenford",
             "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
@@ -298,8 +327,9 @@
         "RankedQuizzers": [
           0,
           1,
-          2,
-          3
+          3,
+          4,
+          2
         ],
         "QuizzerFootnotes": [],
         "MeetNames": null,
@@ -413,8 +443,8 @@
         "HasLinkedMeets": false,
         "HasQuestionStats": false,
         "Name": "Contender Division - Meet 1",
-        "LastUpdated": "11/29/26 12:01 PM",
-        "DatabaseLastUpdated": "2026-11-28T22:06:31.7624762+00:00",
+        "LastUpdated": "12/4/26 6:01 PM",
+        "DatabaseLastUpdated": "2026-12-04T17:55:33.5233967+00:00",
         "CompetitionType": "TBQ",
         "IsIndividualCompetition": false,
         "Teams": [
@@ -2411,5 +2441,5 @@
       }
     }
   ],
-  "Freshness": "2026-11-28T22:06:32.1472239+00:00"
+  "Freshness": "2026-12-04T18:14:26.1525723+00:00"
 }

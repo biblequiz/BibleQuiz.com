@@ -2,9 +2,9 @@ import { useRef, useState, useEffect } from "react";
 import { useModalDialog } from "hooks/useModalDialog";
 import { Quizzer, Team } from "types/Meets";
 import FontAwesomeIcon from "components/FontAwesomeIcon";
-import PersonLookupDialog from "components/PersonLookupDialog";
+import PersonLookup from "components/PersonLookup";
 import type { Church } from "types/services/ChurchesService";
-import { PersonParentType } from "types/services/PeopleService";
+import { Person, PersonParentType } from "types/services/PeopleService";
 import ChurchLookup, { ChurchSearchTips, type SelectedChurch } from "components/ChurchLookup";
 import { DataTypeHelpers } from "utils/DataTypeHelpers";
 
@@ -63,7 +63,9 @@ export default function QuizzerDialog({
         setPerson(newPersonName
             ? { id: quizzer?.RemotePersonId, name: newPersonName } as SelectedPerson
             : undefined);
-        setIsSelectingPerson(false);
+
+        // When adding, the person search is shown in this dialog straight away.
+        setIsSelectingPerson(!quizzer && !isReadOnly);
 
         // Handle case where quizzer has no team (TeamId is undefined/null)
         const initialTeamId = quizzer?.TeamId ?? defaultTeamId;
@@ -84,6 +86,27 @@ export default function QuizzerDialog({
         setIsHidden(quizzer?.IsHidden || false);
         setIsVerified(quizzer?.IsVerifiedRemotely);
     }, [quizzer, defaultTeamId]);
+
+    const lookupChurchId = church?.id || team?.RemoteChurchId;
+    const isShowingLookup = isSelectingPerson && !isReadOnly && !!lookupChurchId;
+
+    const handleSelectPerson = (selectedPerson: Person) => {
+        const name = `${selectedPerson.FirstName} ${selectedPerson.LastName}`;
+        if (selectedPerson.Id !== person?.id) {
+            // The verification was for the previous person. Leave it unset so the
+            // automatic verification can check the new person.
+            setIsVerified(undefined);
+        }
+
+        setPerson({ id: selectedPerson.Id!, name });
+        people[selectedPerson.Id!] = name;
+
+        if (isDefaultPersonName) {
+            setName(name);
+        }
+
+        setIsSelectingPerson(false);
+    };
 
     const handleSave = (e: React.MouseEvent | React.FormEvent) => {
         e.preventDefault();
@@ -117,16 +140,18 @@ export default function QuizzerDialog({
         dialogRef.current?.close();
     };
 
-    // Promote to the browser's top layer so this dialog (and its nested person lookup)
-    // stack above Starlight's header/sidebar and any parent dialog. Escape cancels
-    // this dialog, but is disabled while the nested person lookup is open so that
-    // the nested dialog is dismissed first.
-    useModalDialog(dialogRef, handleClose, isSelectingPerson);
+    // Promote to the browser's top layer so this dialog stacks above Starlight's
+    // header/sidebar and any parent dialog. The person search is part of this dialog
+    // and opens no dialog of its own (it has no "New"). While it's changing a linked
+    // person, Escape puts the search away (as "Keep" does); otherwise it cancels.
+    useModalDialog(
+        dialogRef,
+        isShowingLookup && person ? () => setIsSelectingPerson(false) : handleClose);
 
     return (
         <>
             <dialog ref={dialogRef} className="modal" onClose={handleClose}>
-                <div className="modal-box w-full max-w-lg">
+                <div className={`modal-box w-full ${isShowingLookup ? "max-w-3xl" : "max-w-lg"}`}>
                     <h3 className="font-bold text-lg">
                         {quizzer ? "Edit Quizzer" : "Add Quizzer"}
                     </h3>
@@ -183,30 +208,48 @@ export default function QuizzerDialog({
                                         }}
                                     />)}
                             </>)}
-                        <div className={`relative flex gap-2 ${!isReadOnly ? "mt-4" : "mt-0"} mb-0`}>
-                            <input
-                                type="text"
-                                className="input input-bordered grow"
-                                placeholder="Person"
-                                value={person?.name ?? ""}
-                                title="Select a Person"
-                                required
-                                readOnly
-                            />
-                            {!isReadOnly && (
-                                <button
-                                    type="button"
-                                    className="btn btn-primary"
-                                    onClick={() => setIsSelectingPerson(true)}
-                                    disabled={isSelectingPerson || (!team && !church)}
-                                    title={!team ? "Find a person from the selected church" : "Find a person from the team's church"}
-                                >
-                                    <FontAwesomeIcon icon="fas faSearch" />
-                                    Find
-                                </button>)}
-                        </div>
+                        {isShowingLookup && (
+                            <div className="mt-4 mb-0">
+                                <PersonLookup
+                                    key={lookupChurchId}
+                                    description={`Find a person from ${church?.displayName || team?.Church}.`}
+                                    parentType={PersonParentType.Church}
+                                    parentId={lookupChurchId}
+                                    excludeIds={new Set<string>(excludePeopleId.filter(id => id !== person?.id))}
+                                    onSelect={handleSelectPerson}
+                                    actions={person && (
+                                        <button
+                                            type="button"
+                                            className="btn btn-outline mt-0"
+                                            onClick={() => setIsSelectingPerson(false)}>
+                                            Keep {person.name}
+                                        </button>)} />
+                            </div>)}
+                        {!isShowingLookup && (
+                            <div className={`relative flex gap-2 ${!isReadOnly ? "mt-4" : "mt-0"} mb-0`}>
+                                <input
+                                    type="text"
+                                    className="input input-bordered grow"
+                                    placeholder="Person"
+                                    value={person?.name ?? ""}
+                                    title="Select a Person"
+                                    required
+                                    readOnly
+                                />
+                                {!isReadOnly && (
+                                    <button
+                                        type="button"
+                                        className="btn btn-primary"
+                                        onClick={() => setIsSelectingPerson(true)}
+                                        disabled={!lookupChurchId}
+                                        title={church ? "Find a person from the selected church" : "Find a person from the team's church"}
+                                    >
+                                        <FontAwesomeIcon icon="fas faSearch" />
+                                        {person ? "Change person" : "Find"}
+                                    </button>)}
+                            </div>)}
                         <div className="mt-0 text-xs text-gray-500 italic">
-                            {!team
+                            {!lookupChurchId
                                 ? "Select a church to enable person lookup."
                                 : "Selecting a person helps deduplicate when generating reports."}
                         </div>
@@ -351,32 +394,5 @@ export default function QuizzerDialog({
                     <button onClick={handleClose}>close</button>
                 </form>
             </dialog>
-            {isSelectingPerson && (
-                <PersonLookupDialog
-                    title="Find Person"
-                    description={`Find a person from ${church?.displayName || team?.Church}.`}
-                    parentType={PersonParentType.Church}
-                    parentId={church?.id || team?.RemoteChurchId!}
-                    excludeIds={new Set<string>(excludePeopleId.filter(id => id !== person?.id))}
-                    onSelect={selectedPerson => {
-                        if (selectedPerson) {
-                            const name = `${selectedPerson.FirstName} ${selectedPerson.LastName}`;
-                            if (selectedPerson.Id !== person?.id) {
-                                // The verification was for the previous person. Leave it unset so the
-                                // automatic verification can check the new person.
-                                setIsVerified(undefined);
-                            }
-
-                            setPerson({ id: selectedPerson.Id!, name });
-                            people[selectedPerson.Id!] = name;
-
-                            if (isDefaultPersonName) {
-                                setName(name);
-                            }
-                        }
-
-                        setIsSelectingPerson(false);
-                    }}
-                />)}
         </>);
 }

@@ -18,6 +18,7 @@ import {
 } from "types/services/RegistrationService";
 import type { Church } from "types/services/ChurchesService";
 import { AuthManager } from "types/AuthManager";
+import { formatDivisionLabel } from "utils/DivisionLabels";
 
 interface Props {
     event: EventInfo;
@@ -58,12 +59,31 @@ export default function RegistrationTeamDialog({
     const keyOf = (p: RegistrationPerson) => IdRolePair.generateKey(p.PersonId, p.Role);
     const isSamePerson = (a: RegistrationPerson, b: RegistrationPerson) => keyOf(a) === keyOf(b);
 
-    // Keys the person dialog treats as duplicates for the role being added. The server rejects
-    // a person who is on this team twice (in any role) or in the same role on another team.
-    const getTakenKeys = (role: PersonRole): Set<string> => new Set([
-        ...people.map(p => IdRolePair.generateKey(p.PersonId, role)),
-        ...otherTeams.flatMap(t => t.People ?? []).filter(p => p.Role === role).map(keyOf),
-    ]);
+    // Keys the person dialog treats as duplicates for the role being added, each mapped to the other
+    // teams the person is on (null for this team) so the error can say where. The server rejects a
+    // person who is on this team twice (in any role) or in the same role on another team.
+    const getTakenKeys = (role: PersonRole): Map<string, string | null> => {
+        // Every team is named, in case stale data has someone on more than one.
+        const otherTeamNames = new Map<string, string[]>();
+        for (const otherTeam of otherTeams) {
+            for (const person of (otherTeam.People ?? []).filter(p => p.Role === role)) {
+                const key = keyOf(person);
+                otherTeamNames.set(key, [...(otherTeamNames.get(key) ?? []), otherTeam.Name?.trim() || "another team"]);
+            }
+        }
+
+        const taken = new Map<string, string | null>();
+        for (const [key, names] of otherTeamNames) {
+            taken.set(key, names.join(" and "));
+        }
+
+        // Being on this team is what the user needs to know first, so it wins over another team.
+        for (const person of people) {
+            taken.set(IdRolePair.generateKey(person.PersonId, role), null);
+        }
+
+        return taken;
+    };
 
     useEscapeToClose(() => onClose(null), isSaving || isDeleting || editingPerson !== null);
 
@@ -229,7 +249,7 @@ export default function RegistrationTeamDialog({
                                 >
                                     <option value="" disabled>Select a division…</option>
                                     {event.Divisions.map(d => (
-                                        <option key={d.Id} value={d.Id!}>{d.Label}</option>
+                                        <option key={d.Id} value={d.Id!}>{formatDivisionLabel(d)}</option>
                                     ))}
                                 </select>
                             </div>
@@ -341,7 +361,7 @@ export default function RegistrationTeamDialog({
                     church={church}
                     existingPerson={editingPerson.person}
                     role={editingPerson.role}
-                    existingPeopleIds={getTakenKeys(editingPerson.role)}
+                    existingPeople={getTakenKeys(editingPerson.role)}
                     onClose={handlePersonDialogClose}
                 />
             )}

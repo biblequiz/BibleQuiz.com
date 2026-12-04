@@ -11,6 +11,7 @@ import { EventFieldScopes, EventsService, type PaymentEntry } from "types/servic
 import { RegistrationService, type RegistrationPerson, type RegistrationOfficial, type RegistrationTeam } from "types/services/RegistrationService";
 import RegistrationPersonDialog from "./RegistrationPersonDialog";
 import { DataTypeHelpers } from "utils/DataTypeHelpers";
+import { formatDivisionLabel } from "utils/DivisionLabels";
 import type { Church } from "types/services/ChurchesService";
 import EmailForm from "components/apps/event/EmailForm";
 import { EmailRecipientType } from "types/services/EmailService";
@@ -353,9 +354,10 @@ export default function RegistrationPage() {
                 </div>)}
             <div className="bq-people">
                 {registration?.Teams?.map(team => {
-                    const divisionLabel = team.DivisionId
-                        ? event.Divisions?.find(d => d.Id === team.DivisionId)?.Label
+                    const division = team.DivisionId
+                        ? event.Divisions?.find(d => d.Id === team.DivisionId)
                         : undefined;
+                    const divisionLabel = division ? formatDivisionLabel(division) : undefined;
                     const coachCount = team.People?.filter(p => p.Role === PersonRole.Coach).length ?? 0;
                     const quizzerCount = (team.People?.length ?? 0) - coachCount;
 
@@ -982,7 +984,7 @@ export default function RegistrationPage() {
                     church={church}
                     existingPerson={editingPerson.person}
                     role={editingPerson.role}
-                    existingPeopleIds={new Set()}
+                    existingPeople={new Map()}
                     onSave={async (result) => {
                         if (result === "delete") {
                             if (editingPerson.person) {
