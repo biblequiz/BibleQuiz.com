@@ -777,7 +777,7 @@ export default function RegistrationPage() {
                     church={church}
                     existingPerson={editingPerson.person}
                     role={editingPerson.role}
-                    existingPeopleIds={new Set()}
+                    existingPeople={new Map()}
                     onSave={async (result) => {
                         if (result === "delete") {
                             if (editingPerson.person) {
