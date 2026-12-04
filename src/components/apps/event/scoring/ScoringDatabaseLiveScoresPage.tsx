@@ -21,6 +21,9 @@ const scheduleGridTabId = "schedule_grid_tab";
 const coordinatorTabId = "coordinator_grid_tab";
 const statsTabId = "stats_tab";
 
+// Event and database of the report in sharedEventScoringReportState, which outlives this page.
+let loadedReportKey: string | null = null;
+
 export default function ScoringDatabaseLiveScoresPage({ }: Props) {
     const {
         auth,
@@ -34,15 +37,25 @@ export default function ScoringDatabaseLiveScoresPage({ }: Props) {
 
     useEffect(() => {
         if (!eventId || !databaseId) return;
-        if (!isReloading && sharedEventScoringReportState.get()) return;
+
+        const reportKey = `${eventId}/${databaseId}`;
+        if (!isReloading && loadedReportKey === reportKey && sharedEventScoringReportState.get()) {
+            setIsLoading(false);
+            return;
+        }
+
+        let isCancelled = false;
 
         setIsLoading(true);
         setLoadError(null);
+        loadedReportKey = null;
         sharedEventScoringReportState.set(null);
 
         DatabasesService.getEventScoringReport(auth, eventId, databaseId)
             .then(report => {
+                if (isCancelled) return;
 
+                loadedReportKey = reportKey;
                 sharedEventScoringReportState.set({
                     report: report,
                     favorites: TeamAndQuizzerFavorites.load(),
@@ -56,10 +69,14 @@ export default function ScoringDatabaseLiveScoresPage({ }: Props) {
                 setLoadError(null);;
             })
             .catch(err => {
+                if (isCancelled) return;
+
                 sharedEventScoringReportState.set(null);
                 setLoadError(err.message || "Failed to load live scores.");
                 setIsLoading(false);
             });
+
+        return () => { isCancelled = true; };
     }, [auth, eventId, databaseId, isReloading]);
 
     // Loading state
