@@ -40,10 +40,12 @@ interface Props {
     role: PersonRole;
 
     /**
-     * Set of person/role keys that are already used in this registration
-     * (so duplicates can be flagged).
+     * Person/role keys (`IdRolePair.generateKey`) that are already used in this registration, so
+     * duplicates can be flagged. Each maps to the names of the other teams the person is already on
+     * (e.g. "B1 and C2"), or null if they're already on the team being edited, so the error can say
+     * where to remove them.
      */
-    existingPeopleIds: Set<string>;
+    existingPeople: Map<string, string | null>;
 
     /** Whether the dialog should disable all editing controls. */
     readOnly?: boolean;
@@ -121,7 +123,7 @@ export default function RegistrationPersonDialog({
     church,
     existingPerson,
     role,
-    existingPeopleIds,
+    existingPeople,
     readOnly = false,
     onClose,
     onSave,
@@ -213,18 +215,30 @@ export default function RegistrationPersonDialog({
         return false;
     };
 
-    const isDuplicate = (candidatePersonId: string | null): boolean => {
+    /**
+     * Returns the error to show if the person is already used in this registration, or null if they aren't.
+     *
+     * @param candidatePersonId Id of the person being added.
+     * @param name Name to use in the message.
+     */
+    const getDuplicateError = (candidatePersonId: string | null, name: string): string | null => {
         if (!candidatePersonId) {
-            return false;
+            return null;
         }
 
         // It's not a duplicate if it's the person already being edited.
         if (existingPerson?.PersonId === candidatePersonId) {
-            return false;
+            return null;
         }
 
-        const key = IdRolePair.generateKey(candidatePersonId, role);
-        return existingPeopleIds.has(key);
+        const location = existingPeople.get(IdRolePair.generateKey(candidatePersonId, role));
+        if (location === undefined) {
+            return null;
+        }
+
+        return location === null
+            ? `${name} is already on this team.`
+            : `${name} is already registered as a ${roleLabel} on ${location}. Remove them from there first.`;
     };
 
     const handleSelectExistingPerson = (selected: Person | null): void => {
@@ -233,8 +247,9 @@ export default function RegistrationPersonDialog({
             return;
         }
 
-        if (isDuplicate(selected.Id ?? null)) {
-            setValidationError(`${selected.FirstName} ${selected.LastName} is already registered as a ${roleLabel}, or is already on this team.`);
+        const duplicateError = getDuplicateError(selected.Id ?? null, `${selected.FirstName} ${selected.LastName}`.trim());
+        if (duplicateError) {
+            setValidationError(duplicateError);
             return;
         }
 
@@ -276,8 +291,9 @@ export default function RegistrationPersonDialog({
             return;
         }
 
-        if (isDuplicate(personId)) {
-            setValidationError(`This person is already registered as a ${roleLabel}, or is already on this team.`);
+        const duplicateError = getDuplicateError(personId, "This person");
+        if (duplicateError) {
+            setValidationError(duplicateError);
             return;
         }
 
