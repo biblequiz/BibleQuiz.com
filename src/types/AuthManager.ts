@@ -467,7 +467,8 @@ export class AuthManager {
     private _hasUserInteracted: boolean = false;
     private _hasReportedSilentRenewalFailure: boolean = false;
     private _isRedirectRenewalStarted: boolean = false;
-    private _waitingForRedirectRenewal: Array<(error: any) => void> = [];
+    private _hasTriedRedirectRenewal: boolean = false;
+    private _waitingForRedirectRenewal: Array<() => void> = [];
 
     private _accessTokenResolve: ((value: string | null | PromiseLike<string | null>) => void) | null = null;
     private _accessTokenReject: ((reason?: any) => void) | null = null
@@ -499,6 +500,7 @@ export class AuthManager {
 
         // Initialize background token renewal. The redirect page only completes a sign-in and leaves.
         if (AuthManager.isPersistenceSupported() && !AuthManager.isRedirectPage()) {
+            AuthManager.recoverAbandonedRedirectRenewal();
             this.setupPeriodicTokenRefresh();
             this.watchForUserInteraction();
         }
@@ -751,12 +753,18 @@ export class AuthManager {
                     if (this._isRedirectRenewalStarted ||
                         this.startRedirectRenewal(client, activeAccount, error)) {
 
-                        this._waitingForRedirectRenewal.push((redirectError: any) => {
+                        this._waitingForRedirectRenewal.push(() => {
                             if (isBackground) {
                                 resolve(null);
                             }
+                            else if (this._accessTokenResolve || this._accessTokenReject) {
+                                reject(error);
+                            }
                             else {
-                                reject(redirectError);
+                                // As without the redirect: resume this caller once the user signs in.
+                                this._accessTokenResolve = resolve;
+                                this._accessTokenReject = reject;
+                                this.getNanoState().setKey("popupType", PopupType.LoginConfirmationDialog);
                             }
                         });
                         return;
@@ -924,53 +932,54 @@ export class AuthManager {
 
     /**
      * Completes a redirect renewal on the redirect page and sends the browser back to the page it
-     * started on. Does nothing for any other visit to the redirect page (e.g. the sign-in popup).
+     * started on. Only acts on a top-level visit that carries the response to this tab's renewal: the
+     * same page also receives the sign-in popup's response and MSAL's hidden silent-renewal iframe.
      */
     public static async completeRedirectRenewal(): Promise<void> {
 
-        if (typeof window === "undefined" || window.opener) {
+        if (typeof window === "undefined" || window.opener || window !== window.top) {
             return;
         }
 
-        let state: RedirectRenewalState | null = null;
-        try {
-            state = JSON.parse(sessionStorage.getItem(REDIRECT_RENEWAL_STORAGE_KEY) ?? "null");
-        } catch {
-            state = null;
+        const response = window.location.hash + window.location.search;
+        const state = AuthManager.readRedirectRenewalState();
+        if (!state || !AuthManager.safeDecode(response).includes(`|${state.attempt}`)) {
+            // Not this tab's renewal. If nothing came back at all (e.g. the page was reloaded), there
+            // is nothing to wait for on this blank page.
+            if (!/[#?&](code|error)=/.test(response)) {
+                window.location.replace("/");
+            }
+            return;
         }
 
         sessionStorage.removeItem(REDIRECT_RENEWAL_STORAGE_KEY);
-        if (!state) {
-            return;
-        }
 
         const manager = AuthManager._instance;
         const attempt = state.attempt;
         try {
             const client = await manager.getInitializedClient();
             const result = await client.handleRedirectPromise();
-            if (result?.account) {
-                client.setActiveAccount(result.account);
-                AuthManager.clearRedirectRenewalFailure();
-
-                reportSignInProgress(
-                    {
-                        kind: "Completed",
-                        stage: "renewRedirect",
-                        attempt,
-                        elapsedMs: Date.now() - state.startedAt,
-                        correlationId: result.correlationId ?? null,
-                    },
-                    result.accessToken);
-            }
-            else {
+            if (!result?.account) {
                 throw new Error("The redirect returned no account.");
             }
+
+            client.setActiveAccount(result.account);
+            AuthManager.clearRedirectRenewalFailure();
+
+            reportSignInProgress(
+                {
+                    kind: "Completed",
+                    stage: "renewRedirect",
+                    attempt,
+                    elapsedMs: Date.now() - state.startedAt,
+                    correlationId: result.correlationId ?? null,
+                },
+                result.accessToken);
         }
         catch (error: any) {
             // Usually login_required: the identity provider's own session has ended too, so the user has
             // to sign in for real. Don't redirect this account again until they have.
-            localStorage.setItem(REDIRECT_RENEWAL_FAILED_STORAGE_KEY, state.homeAccountId);
+            AuthManager.recordRedirectRenewalFailure(state.homeAccountId);
 
             reportSignInError({
                 stage: "renewRedirect",
@@ -1312,7 +1321,7 @@ export class AuthManager {
                 ? window.location.origin + REDIRECT_PATH
                 : `https://biblequiz.com${REDIRECT_PATH}`;
 
-            this._resolvedClient = await PublicClientApplication.createPublicClientApplication({
+            const client = await PublicClientApplication.createPublicClientApplication({
                 auth: {
                     clientId: "1058ea35-28ff-4b8a-953a-269f36d90235", // This is the ONLY mandatory field that you need to supply.
                     authority: "https://biblequizusers.ciamlogin.com/", // Replace the placeholder with your tenant subdomain
@@ -1364,11 +1373,14 @@ export class AuthManager {
             // page itself processes the response in completeRedirectRenewal instead.
             if (!AuthManager.isRedirectPage()) {
                 try {
-                    await this._resolvedClient.handleRedirectPromise();
+                    await client.handleRedirectPromise();
                 } catch (error) {
                     console.log("Clearing the redirect state failed:", error);
                 }
             }
+
+            // Published only now, so nothing (e.g. login's synchronous path) uses it mid-cleanup.
+            this._resolvedClient = client;
         } finally {
             if (!skipLock) {
                 this._lock.release();
@@ -1383,17 +1395,21 @@ export class AuthManager {
      * session is still alive, it returns straight to the redirect page with a new token, without asking
      * anything, and the redirect page returns the user to this page (completeRedirectRenewal).
      *
-     * Only done before the user has interacted with the page, so nothing they entered is lost.
+     * Only done before the user has interacted with the page, so nothing they entered is lost, and at
+     * most once per page load.
      * @returns True if the browser is being redirected.
      */
     private startRedirectRenewal(client: IPublicClientApplication, account: AccountInfo, error: any): boolean {
 
-        if (this._hasUserInteracted ||
+        if (this._hasTriedRedirectRenewal ||
+            this._hasUserInteracted ||
             !AuthManager.isPersistenceSupported() ||
             !AuthManager.isRenewableByRedirect(error) ||
             localStorage.getItem(REDIRECT_RENEWAL_FAILED_STORAGE_KEY) === account.homeAccountId) {
             return false;
         }
+
+        this._hasTriedRedirectRenewal = true;
 
         const state: RedirectRenewalState = {
             returnUrl: window.location.href,
@@ -1412,38 +1428,35 @@ export class AuthManager {
         this.getNanoState().setKey("popupType", PopupType.Login);
         reportSignInProgress({ kind: "Started", stage: "renewRedirect", attempt: state.attempt });
 
+        // Back from the identity provider can restore this page from the back/forward cache exactly as it
+        // was left, mid-redirect. Reload it instead: the reload either finds a renewed token or, if the
+        // renewal was never completed, treats it as abandoned (recoverAbandonedRedirectRenewal).
+        window.addEventListener("pageshow", AuthManager.reloadIfRestoredFromCache);
+
+        const giveUp = (giveUpError: any) => {
+            reportSignInError({
+                stage: "renewRedirect",
+                attempt: state.attempt,
+                elapsedMs: Date.now() - state.startedAt,
+                errorCode: giveUpError?.errorCode ?? giveUpError?.name ?? null,
+                subError: giveUpError?.subError ?? null,
+                correlationId: giveUpError?.correlationId ?? null,
+                message: giveUpError?.errorMessage ?? giveUpError?.message ?? `${giveUpError}`,
+            });
+
+            this.abandonRedirectRenewal();
+        };
+
         client
             .acquireTokenRedirect({
                 scopes: TOKEN_SCOPES,
                 account,
                 prompt: "none",
+                state: state.attempt,
             })
-            .catch((redirectError: any) => {
-
-                // The redirect never started.
-                reportSignInError({
-                    stage: "renewRedirect",
-                    attempt: state.attempt,
-                    elapsedMs: Date.now() - state.startedAt,
-                    errorCode: redirectError?.errorCode ?? redirectError?.name ?? null,
-                    subError: redirectError?.subError ?? null,
-                    correlationId: redirectError?.correlationId ?? null,
-                    message: redirectError?.errorMessage ?? redirectError?.message ?? `${redirectError}`,
-                });
-
-                this.abandonRedirectRenewal(error);
-            });
-
-        // If the user presses Back on the identity provider's page, the browser can restore this page as
-        // it was left (mid-redirect). Treat that as giving up on the redirect.
-        const onPageShow = (event: PageTransitionEvent) => {
-            if (event.persisted && this._isRedirectRenewalStarted) {
-                window.removeEventListener("pageshow", onPageShow);
-                localStorage.setItem(REDIRECT_RENEWAL_FAILED_STORAGE_KEY, account.homeAccountId);
-                this.abandonRedirectRenewal(error);
-            }
-        };
-        window.addEventListener("pageshow", onPageShow);
+            // MSAL only resolves if the browser never left (it gives up waiting for the navigation).
+            .then(() => giveUp(new Error("The browser did not navigate to the identity provider.")))
+            .catch(giveUp);
 
         return true;
     }
@@ -1451,20 +1464,82 @@ export class AuthManager {
     /**
      * Gives up on a redirect renewal that never left the page and falls back to asking the user to
      * sign in, as without it.
-     * @param error The silent renewal error that started it.
      */
-    private abandonRedirectRenewal(error: any): void {
+    private async abandonRedirectRenewal(): Promise<void> {
 
         sessionStorage.removeItem(REDIRECT_RENEWAL_STORAGE_KEY);
+        window.removeEventListener("pageshow", AuthManager.reloadIfRestoredFromCache);
+
+        // Clear MSAL's record of the redirect, or the next sign-in fails with interaction_in_progress.
+        try {
+            await this._resolvedClient?.handleRedirectPromise();
+        } catch (error) {
+            console.log("Clearing the redirect state failed:", error);
+        }
 
         this._isRedirectRenewalStarted = false;
         this.getNanoState().setKey(
             "popupType",
             this._showLoginWindowFromBackground ? PopupType.LoginConfirmationDialog : PopupType.LoginRequired);
 
+        // Foreground callers switch to the sign-in dialog and resume once the user signs in.
         const waiting = this._waitingForRedirectRenewal;
         this._waitingForRedirectRenewal = [];
-        waiting.forEach((settle) => settle(error));
+        waiting.forEach((settle) => settle());
+    }
+
+    private static reloadIfRestoredFromCache(event: PageTransitionEvent): void {
+        if (event.persisted) {
+            window.location.reload();
+        }
+    }
+
+    /**
+     * A renewal still recorded when a page loads was started but never reached the redirect page (e.g.
+     * the user pressed Back on the identity provider's page). Treat it as failed so the page doesn't
+     * redirect again straight away.
+     */
+    private static recoverAbandonedRedirectRenewal(): void {
+
+        const state = AuthManager.readRedirectRenewalState();
+        if (!state) {
+            return;
+        }
+
+        sessionStorage.removeItem(REDIRECT_RENEWAL_STORAGE_KEY);
+        AuthManager.recordRedirectRenewalFailure(state.homeAccountId);
+
+        reportSignInError({
+            stage: "renewRedirect",
+            attempt: state.attempt,
+            elapsedMs: Date.now() - state.startedAt,
+            errorCode: "abandoned",
+            message: "The page loaded again before the redirect renewal finished (e.g. Back on the sign-in page).",
+        });
+    }
+
+    private static readRedirectRenewalState(): RedirectRenewalState | null {
+        try {
+            return JSON.parse(sessionStorage.getItem(REDIRECT_RENEWAL_STORAGE_KEY) ?? "null");
+        } catch {
+            return null;
+        }
+    }
+
+    private static recordRedirectRenewalFailure(homeAccountId: string): void {
+        try {
+            localStorage.setItem(REDIRECT_RENEWAL_FAILED_STORAGE_KEY, homeAccountId);
+        } catch {
+            // Storage is full or blocked: at worst the next page load tries the redirect once more.
+        }
+    }
+
+    private static safeDecode(value: string): string {
+        try {
+            return decodeURIComponent(value);
+        } catch {
+            return value;
+        }
     }
 
     /**
