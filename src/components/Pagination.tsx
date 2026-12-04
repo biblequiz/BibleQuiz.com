@@ -70,6 +70,7 @@ export default function Pagination({
         <div ref={containerRef} className="flex justify-center mt-4">
             <div className="join">
                 <button
+                    type="button"
                     className="join-item btn btn-sm mt-0 mb-0"
                     onClick={() => setPage(Math.max(0, currentPage - 1))}
                     disabled={currentPage === 0 || isLoading}
@@ -80,6 +81,7 @@ export default function Pagination({
                 {getPageNumbers().map((pageNumber, index) =>
                     pageNumber === null ? (
                         <button
+                            type="button"
                             key={`ellipsis-${index}`}
                             className="join-item btn btn-sm btn-disabled mt-0 mb-0"
                             disabled
@@ -88,6 +90,7 @@ export default function Pagination({
                         </button>
                     ) : (
                         <button
+                            type="button"
                             key={pageNumber}
                             className={`join-item btn btn-sm ${pageNumber - 1 === currentPage ? 'btn-active' : ''}`}
                             onClick={() => setPage(pageNumber - 1)}
@@ -99,6 +102,7 @@ export default function Pagination({
                 )}
 
                 <button
+                    type="button"
                     className="join-item btn btn-sm mt-0 mb-0"
                     onClick={() => setPage(Math.min(pages - 1, currentPage + 1))}
                     disabled={currentPage === pages - 1 || isLoading}
