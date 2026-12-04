@@ -20,7 +20,8 @@ interface Props {
  *
  * An open modal dialog makes the rest of the page inert, this button included, and nothing outside the dialog can be clicked: not even something in
  * the top layer, such as a popover (BibleQuiz.com#3024). So while one is open, the header's button also puts a copy of itself inside the top-most
- * dialog, over the header button (in the top right corner on a phone, where the header has none). It is left out of screenshots, like the sheet.
+ * dialog, over the header button (in a corner when the header has none, as on a phone, or the dialog's box covers it). It is left out of screenshots,
+ * like the sheet.
  * Starlight's search gets no copy: it closes on any click outside its box, and on a phone its Cancel is where the copy would go.
  */
 export default function FeedbackButton({ mobile = false }: Props) {
@@ -61,14 +62,26 @@ export default function FeedbackButton({ mobile = false }: Props) {
     );
 }
 
+/** Where the copy goes, in viewport pixels. */
+interface CopyPlace {
+    top: number;
+    left: number;
+    /** Just the icon, in the top left corner: the dialog's box covers both other places. */
+    iconOnly: boolean;
+}
+
 /**
- * The copy of the button inside `dialog`, over `headerButton` when that shows (else in the top right corner, above a phone's dialog box). It is in an
- * element of its own, which it adds to the dialog and takes out again, so the code that owns the dialog can change its contents without breaking
- * React here. Its clicks go no further than that element: a dialog that closes on a click outside its box would otherwise close.
+ * The copy of the button inside `dialog`. It goes over `headerButton` when that shows and the dialog's box doesn't cover it, else in the top right
+ * corner when the box doesn't reach there. A daisyUI box can be as tall as the screen (its max height is 100vh), and its close button is in its top
+ * right corner, so when the box covers both places the copy is just the icon, in the top left corner. It is in an element of its own, which it adds
+ * to the dialog and takes out again, so the code that owns the dialog can change its contents without breaking React here. Its clicks go no further
+ * than that element: a dialog that closes on a click outside its box would otherwise close.
  */
 function DialogCopy({ dialog, headerButton, onClick }: { dialog: HTMLDialogElement; headerButton: RefObject<HTMLButtonElement | null>; onClick: () => void }) {
     const [holder, setHolder] = useState<HTMLElement | null>(null);
-    const [place, setPlace] = useState<DOMRect | null>(null);
+    const [place, setPlace] = useState<CopyPlace | null>(null);
+    const copy = useRef<HTMLButtonElement>(null);
+    const labelledWidth = useRef(0);
 
     useLayoutEffect(() => {
         const element = document.createElement("div");
@@ -77,14 +90,57 @@ function DialogCopy({ dialog, headerButton, onClick }: { dialog: HTMLDialogEleme
         element.style.display = "contents";
         dialog.append(element);
         setHolder(element);
-        const measure = () => setPlace(headerButton.current?.getBoundingClientRect() ?? null);
+        return () => element.remove();
+    }, [dialog]);
+
+    useLayoutEffect(() => {
+        if (!holder) {
+            return;
+        }
+
+        // The box's layout position, not its transformed one: it is still growing into place while the dialog opens.
+        const box = Array.from(dialog.children).find((child): child is HTMLElement => child instanceof HTMLElement && child.classList.contains("modal-box"));
+        const measure = () => {
+            const button = copy.current;
+            if (!button) {
+                return;
+            }
+
+            if (!button.classList.contains("btn-square")) {
+                labelledWidth.current = button.offsetWidth;
+            }
+
+            const width = labelledWidth.current;
+            const height = button.offsetHeight;
+            const gap = 4;
+            const clear = (left: number, top: number) => !box
+                || left + width + gap <= box.offsetLeft || left >= box.offsetLeft + box.offsetWidth + gap
+                || top + height + gap <= box.offsetTop || top >= box.offsetTop + box.offsetHeight + gap;
+            const header = headerButton.current?.getBoundingClientRect();
+            if (header && header.width > 0 && clear(header.left, header.top)) {
+                setPlace({ top: header.top, left: header.left, iconOnly: false });
+            }
+            else if (clear(dialog.clientWidth - 8 - width, gap)) {
+                setPlace({ top: gap, left: dialog.clientWidth - 8 - width, iconOnly: false });
+            }
+            else {
+                setPlace({ top: gap, left: gap, iconOnly: true });
+            }
+        };
+
         measure();
+        // A box grows as its content loads.
+        const observer = new ResizeObserver(measure);
+        if (box) {
+            observer.observe(box);
+        }
+
         window.addEventListener("resize", measure);
         return () => {
+            observer.disconnect();
             window.removeEventListener("resize", measure);
-            element.remove();
         };
-    }, [dialog, headerButton]);
+    }, [holder, dialog, headerButton]);
 
     if (!holder) {
         return null;
@@ -92,10 +148,13 @@ function DialogCopy({ dialog, headerButton, onClick }: { dialog: HTMLDialogEleme
 
     return createPortal(
         <button
+            ref={copy}
             type="button"
-            className="btn btn-sm fixed top-1 right-2 z-10 shadow-md"
+            className={`btn btn-sm fixed top-1 right-2 z-10 shadow-md${place?.iconOnly ? " btn-square" : ""}`}
             // No margin: in a page's text, Starlight puts a margin above each element that follows another.
-            style={place && place.width > 0 ? { margin: 0, top: place.top, left: place.left, right: "auto" } : { margin: 0 }}
+            style={place ? { margin: 0, top: place.top, left: place.left, right: "auto" } : { margin: 0 }}
+            aria-label={place?.iconOnly ? "Give feedback" : undefined}
+            title={place?.iconOnly ? "Give feedback" : undefined}
             onClick={event => {
                 event.stopPropagation();
                 onClick();
@@ -103,7 +162,7 @@ function DialogCopy({ dialog, headerButton, onClick }: { dialog: HTMLDialogEleme
             data-report-exclude=""
             data-test="feedback-open-in-dialog">
             <FontAwesomeIcon icon="fas faCommentDots" />
-            <span>Give feedback</span>
+            {!place?.iconOnly && <span>Give feedback</span>}
         </button>,
         holder);
 }
@@ -139,7 +198,13 @@ function useTopModalDialog(enabled: boolean): HTMLDialogElement | null {
             let changed = false;
             for (const record of records) {
                 if (record.type === "attributes" && record.target instanceof HTMLDialogElement) {
-                    if (isModal(record.target) && !stack.includes(record.target)) {
+                    // Last, even if it was already there: closed and opened again in one go, it is now on top.
+                    if (isModal(record.target)) {
+                        const index = stack.indexOf(record.target);
+                        if (index !== -1) {
+                            stack.splice(index, 1);
+                        }
+
                         stack.push(record.target);
                     }
 
