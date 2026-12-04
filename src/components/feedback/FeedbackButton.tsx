@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { AuthManager } from "types/AuthManager";
 import { useModalDialog } from "hooks/useModalDialog";
 import FontAwesomeIcon from "components/FontAwesomeIcon";
@@ -14,11 +15,17 @@ interface Props {
  * The Give feedback button, in the header on a computer and in the menu on a phone. It also makes this page's bridge, which the separate feedback
  * window uses for the context, the screenshots and the calls to the API. On a phone, or when the browser blocks the window, the form opens in a
  * full-screen sheet over the page instead, left out of its screenshots.
+ *
+ * An open modal dialog makes the rest of the page inert, this button included, and nothing outside the dialog can be clicked: not even something in
+ * the top layer, such as a popover (BibleQuiz.com#3024). So while one is open, the header's button also puts a copy of itself inside the top-most
+ * dialog, over the header where the button usually is. It is left out of screenshots, like the sheet.
  */
 export default function FeedbackButton({ mobile = false }: Props) {
     const auth = AuthManager.useNanoStore();
     const bridge = useRef<FeedbackBridge | null>(null);
     const [sheetOpen, setSheetOpen] = useState(false);
+    // Only the header's button does it, so the phone menu's doesn't add a second copy.
+    const dialog = useTopModalDialog(!mobile);
 
     useEffect(() => {
         bridge.current = installFeedbackBridge(auth);
@@ -42,9 +49,71 @@ export default function FeedbackButton({ mobile = false }: Props) {
                 <FontAwesomeIcon icon="fas faCommentDots" />
                 <span>Give feedback</span>
             </button>
+            {dialog && !sheetOpen && createPortal(
+                <button
+                    type="button"
+                    className="btn btn-sm fixed top-3 right-4 z-10 shadow-md"
+                    onClick={open}
+                    data-report-exclude=""
+                    data-test="feedback-open-in-dialog">
+                    <FontAwesomeIcon icon="fas faCommentDots" />
+                    <span>Give feedback</span>
+                </button>,
+                dialog)}
             {sheetOpen && <FeedbackSheet getBridge={() => bridge.current} onClose={() => setSheetOpen(false)} />}
         </>
     );
+}
+
+/**
+ * The modal dialog on top, or null when none is open. Dialogs are opened in many ways (useModalDialog, showModal() in a ref, Astro scripts), so it
+ * watches the page for any <dialog> that opens or closes, or leaves the page while open. The last one opened is the one on top.
+ */
+function useTopModalDialog(enabled: boolean): HTMLDialogElement | null {
+    const [top, setTop] = useState<HTMLDialogElement | null>(null);
+
+    useEffect(() => {
+        if (!enabled) {
+            return;
+        }
+
+        const isModal = (dialog: HTMLDialogElement) => dialog.isConnected && dialog.matches(":modal");
+        const stack = Array.from(document.querySelectorAll("dialog")).filter(isModal);
+        const update = () => {
+            for (let i = stack.length - 1; i >= 0; i--) {
+                if (!isModal(stack[i])) {
+                    stack.splice(i, 1);
+                }
+            }
+
+            setTop(stack.at(-1) ?? null);
+        };
+
+        const observer = new MutationObserver(records => {
+            let changed = false;
+            for (const record of records) {
+                if (record.type === "attributes" && record.target instanceof HTMLDialogElement) {
+                    if (isModal(record.target) && !stack.includes(record.target)) {
+                        stack.push(record.target);
+                    }
+
+                    changed = true;
+                }
+                else if (record.type === "childList" && record.removedNodes.length > 0 && stack.length > 0) {
+                    changed = true;
+                }
+            }
+
+            if (changed) {
+                update();
+            }
+        });
+        observer.observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["open"] });
+        update();
+        return () => observer.disconnect();
+    }, [enabled]);
+
+    return top;
 }
 
 function FeedbackSheet({ getBridge, onClose }: { getBridge: () => FeedbackBridge | null; onClose: () => void }) {
