@@ -108,8 +108,8 @@ export default function RegistrationProvider({ }: Props) {
 
     const [teamsAndQuizzers, setTeamsAndQuizzers] = useState<RegistrationTeamsAndQuizzersInfo>(() =>
     ({
-        minTeamMembers: info?.MinTeamMembers || 1,
-        maxTeamMembers: info?.MaxTeamMembers || 8,
+        minTeamMembers: info?.MinTeamMembers ?? 1,
+        maxTeamMembers: info?.MaxTeamMembers ?? 8,
         requireTeamCoaches: info?.RequireTeamCoaches ?? true,
         allowCustomTeamNames: info?.AllowTeamNames ?? true,
         allowIndividuals: info?.AllowIndividuals || false,
