@@ -161,22 +161,31 @@ export default function RegistrationPersonDialog({
     const [isSaving, setIsSaving] = useState<boolean>(false);
     const [saveErrorHtml, setSaveErrorHtml] = useState<string | null>(null);
     const validationErrorRef = useRef<HTMLDivElement>(null);
+    const [errorScrollCount, setErrorScrollCount] = useState<number>(0);
 
     // The error is at the top of the dialog, which can be scrolled out of view when a person is
-    // picked further down in the search results (e.g. a duplicate), so bring it into view.
+    // picked further down in the search results (e.g. a duplicate), so bring it into view. The
+    // count changes on every duplicate pick, even when the message is the same as before.
     useEffect(() => {
         if (validationError) {
             validationErrorRef.current?.scrollIntoView({ block: "nearest" });
         }
-    }, [validationError]);
+    }, [validationError, errorScrollCount]);
 
     // Promote to the browser's top layer so this dialog (and its nested person dialogs)
     // stack above Starlight's header/sidebar and any parent dialog. The dialog can be
     // Escape-closed unless a nested dialog (the search's "New" person, or Edit Required
-    // Details) is up, so that one closes first.
+    // Details) is up, so that one closes first. While the search is changing a linked
+    // person, Escape puts the search away (as "Keep" does) instead of closing.
     useModalDialog(
         dialogRef,
-        () => onClose(null), isAddingNewPerson || isEditingRequiredDetails || isSaving);
+        isShowingLookup && linkedPerson
+            ? () => {
+                setIsShowingLookup(false);
+                setValidationError(null);
+            }
+            : () => onClose(null),
+        isAddingNewPerson || isEditingRequiredDetails || isSaving);
 
     /** Saves the result (if there's a save handler) and closes the dialog once it succeeds. */
     const complete = async (result: RegistrationPerson | "delete"): Promise<void> => {
@@ -259,6 +268,7 @@ export default function RegistrationPersonDialog({
         const duplicateError = getDuplicateError(selected.Id ?? null, `${selected.FirstName} ${selected.LastName}`.trim());
         if (duplicateError) {
             setValidationError(duplicateError);
+            setErrorScrollCount(count => count + 1);
             return;
         }
 

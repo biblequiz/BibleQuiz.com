@@ -141,9 +141,12 @@ export default function QuizzerDialog({
     };
 
     // Promote to the browser's top layer so this dialog stacks above Starlight's
-    // header/sidebar and any parent dialog. Escape cancels this dialog. The person
-    // search is part of this dialog and opens no dialog of its own (it has no "New").
-    useModalDialog(dialogRef, handleClose);
+    // header/sidebar and any parent dialog. The person search is part of this dialog
+    // and opens no dialog of its own (it has no "New"). While it's changing a linked
+    // person, Escape puts the search away (as "Keep" does); otherwise it cancels.
+    useModalDialog(
+        dialogRef,
+        isShowingLookup && person ? () => setIsSelectingPerson(false) : handleClose);
 
     return (
         <>
@@ -238,8 +241,8 @@ export default function QuizzerDialog({
                                         type="button"
                                         className="btn btn-primary"
                                         onClick={() => setIsSelectingPerson(true)}
-                                        disabled={!team && !church}
-                                        title={!team ? "Find a person from the selected church" : "Find a person from the team's church"}
+                                        disabled={!lookupChurchId}
+                                        title={church ? "Find a person from the selected church" : "Find a person from the team's church"}
                                     >
                                         <FontAwesomeIcon icon="fas faSearch" />
                                         {person ? "Change person" : "Find"}

@@ -198,37 +198,51 @@ export default function PersonLookup({
         const newPageNumber = currentPageNumber ?? 0;
         setIsLoading(true);
 
-        if (!isLoading && !isAssigning && !isAdding) {
-            const useChurchFilter = !!(allowParentChange && parentType === PersonParentType.Church && currentParentChurch);
+        // A newer search (e.g. the church filter changed while loading) replaces this one, so its
+        // results are dropped instead of showing the previous church's people.
+        let isStale = false;
+        const useChurchFilter = !!(allowParentChange && parentType === PersonParentType.Church && currentParentChurch);
 
-            PeopleService.getPeople(
-                auth,
-                15,
-                newPageNumber,
-                parentType,
-                currentParentChurch?.Id ?? parentId ?? null,
-                searchText,
-                excludeWithScope,
-                useChurchFilter,
-                false, // Include people regardless of whether they are approved.
-                false, // Indicates only potential duplicates should be listed.
-                includeOnlyUsers,
-                excludePeopleWithoutEmail,
-                eventId ?? null,
-                includeAllUsers)
-                .then(page => {
-                    setPeople(page.Items);
-                    setPageCount(page.PageCount ?? 0);
-                    setCurrentPageNumber(newPageNumber);
+        PeopleService.getPeople(
+            auth,
+            15,
+            newPageNumber,
+            parentType,
+            currentParentChurch?.Id ?? parentId ?? null,
+            searchText,
+            excludeWithScope,
+            useChurchFilter,
+            false, // Include people regardless of whether they are approved.
+            false, // Indicates only potential duplicates should be listed.
+            includeOnlyUsers,
+            excludePeopleWithoutEmail,
+            eventId ?? null,
+            includeAllUsers)
+            .then(page => {
+                if (isStale) {
+                    return;
+                }
 
-                    setIsLoading(false);
-                    setLoadingOrSavingError(null);
-                })
-                .catch(err => {
-                    setIsLoading(false);
-                    setLoadingOrSavingError(err.message ?? "Unknown error");
-                });
-        }
+                setPeople(page.Items);
+                setPageCount(page.PageCount ?? 0);
+                setCurrentPageNumber(newPageNumber);
+
+                setIsLoading(false);
+                setLoadingOrSavingError(null);
+            })
+            .catch(err => {
+                if (isStale) {
+                    return;
+                }
+
+                setIsLoading(false);
+                setLoadingOrSavingError(err.message ?? "Unknown error");
+            });
+
+        return () => {
+            isStale = true;
+        };
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [searchText, currentPageNumber, currentParentChurch]);
 
     const selectPerson = (person: Person): void => {
@@ -329,7 +343,7 @@ export default function PersonLookup({
                                             isDisabled={excludeIds && excludeIds.has(person.Id!)} />);
                                 })}
                             </div>)}
-                        {!visiblePeople || visiblePeople.length === 0 && (
+                        {(!visiblePeople || visiblePeople.length === 0) && (
                             <div role="alert" className="alert alert-info alert-outline">
                                 <FontAwesomeIcon icon="far faLightbulb" />
                                 <span className="text-base-content">
