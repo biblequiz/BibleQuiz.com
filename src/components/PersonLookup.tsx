@@ -260,6 +260,7 @@ export default function PersonLookup({
                     <p className="mt-0 mb-2">{description}</p>)}
                 {allowParentChange && parentType === PersonParentType.Church && (
                     <div className="w-full mt-0 mb-0">
+                        <div className="text-xs text-base-content/70 mt-0 mb-1">Church</div>
                         <ChurchLookup
                             regionId={newParentRegionId}
                             districtId={newParentDistrictId}
@@ -346,7 +347,7 @@ export default function PersonLookup({
                 <div className="mt-4 text-right gap-2">
                     {newEntityLabel && (
                         <button
-                            className="btn btn-primary mt-0 mr-2"
+                            className={`btn btn-primary mt-0 ${actions ? "mr-2" : ""}`}
                             type="button"
                             disabled={isBusy}
                             onClick={() => setIsAdding(true)}>
