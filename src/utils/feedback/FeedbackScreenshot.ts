@@ -6,7 +6,8 @@
  * anything marked data-report-redact are covered, in the copy that is drawn (never the page itself). An address is found within one run of text, so
  * one split across elements (a name and a domain in separate tags) is not; a screen that shows other people's addresses that way should mark them
  * data-report-redact. The feedback sheet (data-report-exclude), what isn't shown at all (display:none, a closed <details>) and what is scrolled out
- * of sight below a scrolling box (the sidebar) are left out, and pictures from another site are drawn blank rather than fetched again. Text put in by CSS (::before, ::after) is not covered.
+ * of sight below a scrolling box (the sidebar) are left out, and pictures from another site are drawn blank rather than fetched again. Text put in
+ * by CSS (::before, ::after) is not covered.
  *
  * A picture the person attaches is always drawn again, so only its pixels are sent (a phone photo's place, device and time never leave the device).
  */
@@ -214,11 +215,50 @@ function isRendered(win: Window, node: Node): boolean {
     return node.nodeType !== 1 || win.getComputedStyle(node as Element).display !== "none";
 }
 
+const startAligned = ["normal", "start", "flex-start", "stretch"];
+
 /**
- * The elements scrolled out of sight below a scrolling box inside the page (the sidebar's open groups), which the copy can leave out: what comes
- * after the part shown moves nothing that is shown. Kept anyway: positioned elements (sticky, absolute, fixed) and whatever holds one, since they can
- * show up out of their place, and anything in a table (a row further down can change the widths of the columns shown). The page's own scrolling is
- * left alone.
+ * Whether taking away `parent`'s later children leaves its earlier ones where they are: true for plain block flow and for a flex column (or row) laid
+ * out from the start, not reversed. Not for grid (a later item can size the tracks), multi-column layout (the columns re-balance), or a parent that
+ * floats or is taken out of the flow (its width can come from its widest child).
+ */
+function laterChildrenMoveNothing(win: Window, parent: Element): boolean {
+    const style = win.getComputedStyle(parent);
+    if (style.float !== "none" || /absolute|fixed/.test(style.position) || (style.columnCount !== "auto" && style.columnCount !== "1")) {
+        return false;
+    }
+
+    if (style.display === "flex") {
+        return !style.flexDirection.endsWith("reverse") && !style.flexWrap.endsWith("reverse")
+            && startAligned.includes(style.justifyContent) && startAligned.includes(style.alignContent);
+    }
+
+    return ["block", "flow-root", "list-item"].includes(style.display);
+}
+
+/**
+ * Whether a computed `transform` moves an element away from its place (a translation), which could bring it into sight. A rotation or scale in place
+ * (the sidebar's group arrows) doesn't. Unreadable transforms count as moving.
+ */
+function movedByTransform(win: Window, transform: string): boolean {
+    if (transform === "none") {
+        return false;
+    }
+
+    try {
+        const matrix = new (win as Window & typeof globalThis).DOMMatrixReadOnly(transform);
+        return matrix.m41 !== 0 || matrix.m42 !== 0;
+    }
+    catch {
+        return true;
+    }
+}
+
+/**
+ * The elements scrolled out of sight below a scrolling box inside the page (the sidebar's open groups), which the copy can leave out, where
+ * laterChildrenMoveNothing says that moves nothing that is shown. Kept anyway: positioned (sticky, absolute, fixed) and transformed elements and
+ * whatever holds one, since they can show up away from their place, and anything in a table (a row further down can change the widths of the columns
+ * shown). Only boxes inside the body are looked at, not the document's own scroll.
  */
 function scrolledOutOfView(win: Window): Set<Element> {
     const out = new Set<Element>();
@@ -230,7 +270,8 @@ function scrolledOutOfView(win: Window): Set<Element> {
         const bottom = box.getBoundingClientRect().bottom;
         const keep = new Set<Element>();
         for (const inner of Array.from(box.querySelectorAll("*"))) {
-            if (/(sticky|absolute|fixed)/.test(win.getComputedStyle(inner).position)) {
+            const style = win.getComputedStyle(inner);
+            if (/(sticky|absolute|fixed)/.test(style.position) || movedByTransform(win, style.transform)) {
                 for (let element: Element | null = inner; element && element !== box; element = element.parentElement) {
                     keep.add(element);
                 }
@@ -238,12 +279,13 @@ function scrolledOutOfView(win: Window): Set<Element> {
         }
 
         const leaveOut = (parent: Element): void => {
+            const mayLeaveOut = laterChildrenMoveNothing(win, parent);
             for (const child of Array.from(parent.children)) {
                 if (child.closest("table")) {
                     continue;
                 }
 
-                if (keep.has(child)) {
+                if (keep.has(child) || !mayLeaveOut) {
                     leaveOut(child);
                 }
                 else if (child.getBoundingClientRect().top >= bottom) {
@@ -275,8 +317,9 @@ export function screenshotOptions(win: Window, scale: number, quality: number, t
         },
         fetchFn: async (url: string) => (url.startsWith("data:") || sameOrigin(url, win) ? false : blankImage),
         features: { restoreScrollPosition: true },
-        // How long the drawn page may take to load as a picture. Past it, modern-screenshot draws nothing (see isBlank). It stays well inside the
-        // form's 30 seconds for the whole capture.
+        // How long the drawn page may take to load as a picture, once the page has been copied. Past it, modern-screenshot draws nothing (see
+        // isBlank). Copying takes a second or a few, so this leaves room inside the form's 30 seconds for the whole capture; a capture that still runs
+        // past 30 seconds is reported by the form as the main window having gone.
         timeout: 20000,
     };
 }
