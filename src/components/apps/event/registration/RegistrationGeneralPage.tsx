@@ -10,6 +10,8 @@ import { EventPublishType } from "types/services/EventsService";
 import EventTypeSelectorCards from "./EventTypeSelectorCards";
 import { DataTypeHelpers } from "utils/DataTypeHelpers";
 import { useCustomValidity } from "utils/useCustomValidity";
+import ChurchLookup from "components/ChurchLookup";
+import FontAwesomeIcon from "components/FontAwesomeIcon";
 
 interface Props {
 }
@@ -121,6 +123,8 @@ export default function RegistrationGeneralPage({ }: Props) {
     const [isOfficial, setIsOfficial] = useState(general?.isOfficial || false);
     const [locationName, setLocationName] = useState(general?.locationName || "");
     const [eventLocation, setEventLocation] = useState<Address | null>(general?.locationAddress || null);
+    const [locationVersion, setLocationVersion] = useState(0);
+    const [showChurchSearch, setShowChurchSearch] = useState(false);
 
     // These mirror the server's date checks (all but its rule that an event can't span two seasons,
     // which is still only reported after saving) so the problem is shown next to the date at fault,
@@ -361,7 +365,50 @@ export default function RegistrationGeneralPage({ }: Props) {
             </div>
 
             <h5 className="mb-0">Where is the event?</h5>
+            <div className="px-2 mt-0">
+                {!showChurchSearch && (
+                    <button
+                        type="button"
+                        className="btn btn-sm btn-primary mt-0"
+                        onClick={() => setShowChurchSearch(true)}
+                    >
+                        <FontAwesomeIcon icon="fas faMagnifyingGlass" classNames={["mr-1"]} />
+                        Use a church's address
+                    </button>)}
+                {showChurchSearch && (
+                    // This page is a form, so Enter in the search box would otherwise also save the event.
+                    <div
+                        className="mt-0 p-2 border border-base-300 rounded-lg"
+                        onKeyDown={e => {
+                            if (e.key === "Enter") {
+                                e.preventDefault();
+                            }
+                        }}
+                    >
+                        <ChurchLookup
+                            regionId={regionId ?? undefined}
+                            districtId={districtId ?? undefined}
+                            subtitle="Fills in the location's name and address from the church you select."
+                            onSelect={(_selected, info) => {
+                                setLocationName(info.Name);
+                                setEventLocation(info.PhysicalAddress ? { ...info.PhysicalAddress } : null);
+                                setLocationVersion(v => v + 1);
+                                setShowChurchSearch(false);
+                                sharedDirtyWindowState.set(true);
+                            }}
+                        />
+                        <button
+                            type="button"
+                            className="btn btn-sm btn-ghost mt-2"
+                            onClick={() => setShowChurchSearch(false)}
+                        >
+                            Cancel
+                        </button>
+                    </div>)}
+            </div>
             <AddressSelector
+                // AddressSelector copies its values when it mounts, so a new key shows a church's address.
+                key={`location-${locationVersion}`}
                 id="location"
                 label="Name of event's location"
                 name={locationName}
