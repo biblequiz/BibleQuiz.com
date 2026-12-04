@@ -245,6 +245,16 @@ export default function PersonLookup({
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [searchText, currentPageNumber, currentParentChurch]);
 
+    // A new search starts on the first page: the current page may not exist in the new results, and
+    // Pagination hides itself when there's only one page, so there'd be no way back. Blur with the
+    // same text changes nothing, so it doesn't jump back from the page being viewed.
+    const search = (text: string | undefined): void => {
+        if (text !== searchText) {
+            setSearchText(text);
+            setCurrentPageNumber(0);
+        }
+    };
+
     const selectPerson = (person: Person): void => {
         if (lockOnSelect) {
             setIsAssigning(true);
@@ -301,12 +311,12 @@ export default function PersonLookup({
                                     : currentValue;
                                 setIntermediateSearchText(newText);
                             }}
-                            onBlur={() => setSearchText(intermediateSearchText)}
+                            onBlur={() => search(intermediateSearchText)}
                             onKeyDown={e => {
                                 if (e.key === "Enter") {
                                     // Search instead of submitting a form this panel is inside.
                                     e.preventDefault();
-                                    setSearchText(intermediateSearchText);
+                                    search(intermediateSearchText);
                                 }
                             }}
                             disabled={isBusy} />
@@ -316,7 +326,7 @@ export default function PersonLookup({
                                 className="btn btn-ghost btn-xs"
                                 aria-label="Clear search"
                                 onClick={() => {
-                                    setSearchText(undefined);
+                                    search(undefined);
                                     setIntermediateSearchText(undefined);
                                 }}>
                                 <FontAwesomeIcon icon="fas faCircleXmark" />
