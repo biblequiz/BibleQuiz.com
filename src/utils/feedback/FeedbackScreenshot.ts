@@ -142,6 +142,35 @@ function pinFixed(root: Node): void {
     }
 }
 
+/**
+ * Makes copies of the page's custom elements (Starlight's site-search, the site menu, tabs) inert while the page is drawn, and returns what puts
+ * cloning back. modern-screenshot copies each element with cloneNode in the page's own document, and a copy of a defined custom element is built by
+ * its constructor straight away, before any children are added: constructors that look up their children then throw (the "Unhandled Error" toast,
+ * BibleQuiz.com#3019), and others add listeners to the window for a copy that is thrown away. A copy made in a document with no custom element
+ * registry is never built, and the drawn copy is never added to the page, so it stays inert.
+ */
+function cloneCustomElementsInert(win: Window): () => void {
+    const registry = win.customElements;
+    const nodePrototype = (win as Window & { Node?: typeof Node }).Node?.prototype;
+    if (!registry || !nodePrototype || !win.document.implementation?.createHTMLDocument) {
+        return () => { };
+    }
+
+    const inertDocument = win.document.implementation.createHTMLDocument("");
+    const original = nodePrototype.cloneNode;
+    nodePrototype.cloneNode = function (this: Node, deep?: boolean): Node {
+        if (this.nodeType === 1 && registry.get((this as Element).localName)) {
+            return inertDocument.importNode(this, deep);
+        }
+
+        return original.call(this, deep);
+    };
+
+    return () => {
+        nodePrototype.cloneNode = original;
+    };
+}
+
 /** The options given to modern-screenshot for `win`, at `scale` and `quality`. */
 export function screenshotOptions(win: Window, scale: number, quality: number, type: string): Record<string, unknown> {
     return {
@@ -173,6 +202,7 @@ export async function captureScreenshot(win: Window = window, render: DomToBlob 
     // The page is drawn at the size of the window, where it is scrolled to (modern-screenshot keeps the scroll), so the picture is what is on screen.
     const onScreen = { width, height };
     const unmark = markFixed(win);
+    const restoreCloning = cloneCustomElementsInert(win);
     try {
         for (const attempt of attempts) {
             const blob = await domToBlob(root, { ...screenshotOptions(win, fit * attempt.scale, attempt.quality, "image/webp"), ...onScreen });
@@ -184,6 +214,7 @@ export async function captureScreenshot(win: Window = window, render: DomToBlob 
         return null;
     }
     finally {
+        restoreCloning();
         unmark();
     }
 }
