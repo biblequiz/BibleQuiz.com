@@ -16,7 +16,7 @@ interface Props {
 
     /**
      * Last day of registration (from the built data), or null if it was closed when the data was built. Used only
-     * if the live status can't be retrieved.
+     * if the live status request fails; nothing is shown while it is in flight.
      */
     registrationEndDate: string | null;
 }
@@ -42,7 +42,8 @@ export default function EventRegistrationBanner({ eventId, endDate, registration
     // Registration stays open through the end of the closing day.
     const isOpenWhenBuilt = !!builtRegistrationEndDate && builtRegistrationEndDate >= today;
 
-    const [liveRegistrationOpen, setLiveRegistrationOpen] = useState<boolean | null>(null);
+    // undefined while the request is in flight, null if it failed.
+    const [liveRegistrationOpen, setLiveRegistrationOpen] = useState<boolean | null | undefined>(undefined);
     useEffect(() => {
         if (hasEventEnded) {
             return;
@@ -58,7 +59,10 @@ export default function EventRegistrationBanner({ eventId, endDate, registration
         return () => { isCurrent = false; };
     }, [eventId, hasEventEnded]);
 
-    const isRegistrationOpen = !hasEventEnded && (liveRegistrationOpen ?? isOpenWhenBuilt);
+    // Wait for the live answer rather than show the built status first: it can offer registration that has since
+    // closed, then take the banner away.
+    const isRegistrationOpen = !hasEventEnded && liveRegistrationOpen !== undefined &&
+        (liveRegistrationOpen ?? isOpenWhenBuilt);
     if (!reportState || !isRegistrationOpen) {
         return null;
     }
