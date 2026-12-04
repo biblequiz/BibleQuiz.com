@@ -18,6 +18,7 @@ import {
 } from "types/services/RegistrationService";
 import type { Church } from "types/services/ChurchesService";
 import { AuthManager } from "types/AuthManager";
+import { formatDivisionLabel } from "utils/DivisionLabels";
 
 interface Props {
     event: EventInfo;
@@ -248,7 +249,7 @@ export default function RegistrationTeamDialog({
                                 >
                                     <option value="" disabled>Select a division…</option>
                                     {event.Divisions.map(d => (
-                                        <option key={d.Id} value={d.Id!}>{d.Label}</option>
+                                        <option key={d.Id} value={d.Id!}>{formatDivisionLabel(d)}</option>
                                     ))}
                                 </select>
                             </div>

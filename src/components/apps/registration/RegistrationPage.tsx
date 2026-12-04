@@ -12,6 +12,7 @@ import { EventFieldScopes, EventsService, type PaymentEntry } from "types/servic
 import { RegistrationService, type RegistrationPerson, type RegistrationOfficial, type RegistrationTeam } from "types/services/RegistrationService";
 import RegistrationPersonDialog from "./RegistrationPersonDialog";
 import { DataTypeHelpers } from "utils/DataTypeHelpers";
+import { formatDivisionLabel } from "utils/DivisionLabels";
 import type { Church } from "types/services/ChurchesService";
 import EmailForm from "components/apps/event/EmailForm";
 import { EmailRecipientType } from "types/services/EmailService";
@@ -359,9 +360,10 @@ export default function RegistrationPage() {
                                             <div className="card-body p-3">
                                                 <h3 className="card-title text-sm m-0">{team.Name}</h3>
                                                 {event.Divisions?.length > 0 && (() => {
-                                                    const divisionLabel = team.DivisionId
-                                                        ? event.Divisions.find(d => d.Id === team.DivisionId)?.Label
+                                                    const division = team.DivisionId
+                                                        ? event.Divisions.find(d => d.Id === team.DivisionId)
                                                         : undefined;
+                                                    const divisionLabel = division ? formatDivisionLabel(division) : undefined;
                                                     return divisionLabel
                                                         ? <p className="text-xs m-0 opacity-70">{divisionLabel}</p>
                                                         : (
