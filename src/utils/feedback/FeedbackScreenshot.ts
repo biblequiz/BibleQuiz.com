@@ -142,32 +142,61 @@ function pinFixed(root: Node): void {
     }
 }
 
+const inertCloningKey = "__feedbackInertCloning";
+
+/** The page's own cloneNode while one or more screenshots are being drawn, and how many are. */
+interface InertCloning {
+    captures: number;
+    original: Node["cloneNode"];
+}
+
 /**
  * Makes copies of the page's custom elements (Starlight's site-search, the site menu, tabs) inert while the page is drawn, and returns what puts
  * cloning back. modern-screenshot copies each element with cloneNode in the page's own document, and a copy of a defined custom element is built by
  * its constructor straight away, before any children are added: constructors that look up their children then throw (the "Unhandled Error" toast,
  * BibleQuiz.com#3019), and others add listeners to the window for a copy that is thrown away. A copy made in a document with no custom element
  * registry is never built, and the drawn copy is never added to the page, so it stays inert.
+ *
+ * Captures can overlap (two feedback windows share the page), so only the first one changes cloneNode, and only the last one to finish puts it back.
  */
 function cloneCustomElementsInert(win: Window): () => void {
+    const host = win as Window & { Node?: typeof Node; [inertCloningKey]?: InertCloning };
     const registry = win.customElements;
-    const nodePrototype = (win as Window & { Node?: typeof Node }).Node?.prototype;
+    const nodePrototype = host.Node?.prototype;
     if (!registry || !nodePrototype || !win.document.implementation?.createHTMLDocument) {
         return () => { };
     }
 
-    const inertDocument = win.document.implementation.createHTMLDocument("");
-    const original = nodePrototype.cloneNode;
-    nodePrototype.cloneNode = function (this: Node, deep?: boolean): Node {
-        if (this.nodeType === 1 && registry.get((this as Element).localName)) {
-            return inertDocument.importNode(this, deep);
+    const active = host[inertCloningKey];
+    if (active) {
+        active.captures++;
+    }
+    else {
+        const inertDocument = win.document.implementation.createHTMLDocument("");
+        const original = nodePrototype.cloneNode;
+        nodePrototype.cloneNode = function (this: Node, deep?: boolean): Node {
+            if (this.nodeType === 1 && registry.get((this as Element).localName)) {
+                return inertDocument.importNode(this, deep);
+            }
+
+            return original.call(this, deep);
+        };
+        host[inertCloningKey] = { captures: 1, original };
+    }
+
+    let restored = false;
+    return () => {
+        const state = host[inertCloningKey];
+        if (restored || !state) {
+            return;
         }
 
-        return original.call(this, deep);
-    };
-
-    return () => {
-        nodePrototype.cloneNode = original;
+        restored = true;
+        state.captures--;
+        if (state.captures === 0) {
+            nodePrototype.cloneNode = state.original;
+            delete host[inertCloningKey];
+        }
     };
 }
 
