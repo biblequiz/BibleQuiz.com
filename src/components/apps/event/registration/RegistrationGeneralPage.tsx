@@ -377,10 +377,11 @@ export default function RegistrationGeneralPage({ }: Props) {
                     </button>)}
                 {showChurchSearch && (
                     // This page is a form, so Enter in the search box would otherwise also save the event.
+                    // Only text boxes are guarded: Enter on a button is its click.
                     <div
                         className="mt-0 p-2 border border-base-300 rounded-lg"
                         onKeyDown={e => {
-                            if (e.key === "Enter") {
+                            if (e.key === "Enter" && e.target instanceof HTMLInputElement) {
                                 e.preventDefault();
                             }
                         }}
@@ -388,7 +389,9 @@ export default function RegistrationGeneralPage({ }: Props) {
                         <ChurchLookup
                             regionId={regionId ?? undefined}
                             districtId={districtId ?? undefined}
-                            subtitle="Fills in the location's name and address from the church you select."
+                            subtitle={
+                                `${districtId ? "Searches churches in the event's district. " : regionId ? "Searches churches in the event's region. " : ""}` +
+                                "Fills in the location's name and address from the church you select."}
                             onSelect={(_selected, info) => {
                                 setLocationName(info.Name);
                                 setEventLocation(info.PhysicalAddress ? { ...info.PhysicalAddress } : null);
