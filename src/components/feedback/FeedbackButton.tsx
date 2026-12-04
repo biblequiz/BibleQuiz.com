@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import { AuthManager } from "types/AuthManager";
 import { useModalDialog } from "hooks/useModalDialog";
@@ -21,6 +21,7 @@ interface Props {
  * An open modal dialog makes the rest of the page inert, this button included, and nothing outside the dialog can be clicked: not even something in
  * the top layer, such as a popover (BibleQuiz.com#3024). So while one is open, the header's button also puts a copy of itself inside the top-most
  * dialog, over the header button (in the top right corner on a phone, where the header has none). It is left out of screenshots, like the sheet.
+ * Starlight's search gets no copy: it closes on any click outside its box, and on a phone its Cancel is where the copy would go.
  */
 export default function FeedbackButton({ mobile = false }: Props) {
     const auth = AuthManager.useNanoStore();
@@ -29,7 +30,6 @@ export default function FeedbackButton({ mobile = false }: Props) {
     // Only the header's button does it, so the phone menu's doesn't add a second copy.
     const dialog = useTopModalDialog(!mobile);
     const button = useRef<HTMLButtonElement>(null);
-    const place = button.current?.getBoundingClientRect();
 
     useEffect(() => {
         bridge.current = installFeedbackBridge(auth);
@@ -54,19 +54,7 @@ export default function FeedbackButton({ mobile = false }: Props) {
                 <FontAwesomeIcon icon="fas faCommentDots" />
                 <span>Give feedback</span>
             </button>
-            {dialog && createPortal(
-                <button
-                    type="button"
-                    className="btn btn-sm fixed top-3 right-4 z-10 shadow-md"
-                    // No margin: in a page's text, Starlight puts a margin above each element that follows another.
-                    style={place && place.width > 0 ? { margin: 0, top: place.top, left: place.left, right: "auto" } : { margin: 0 }}
-                    onClick={open}
-                    data-report-exclude=""
-                    data-test="feedback-open-in-dialog">
-                    <FontAwesomeIcon icon="fas faCommentDots" />
-                    <span>Give feedback</span>
-                </button>,
-                dialog)}
+            {dialog && <DialogCopy dialog={dialog} headerButton={button} onClick={open} />}
             {/* On the body: the header's button is hidden on a phone, and a dialog in something hidden doesn't show even when it's modal. */}
             {sheetOpen && createPortal(<FeedbackSheet getBridge={() => bridge.current} onClose={() => setSheetOpen(false)} />, document.body)}
         </>
@@ -74,9 +62,56 @@ export default function FeedbackButton({ mobile = false }: Props) {
 }
 
 /**
+ * The copy of the button inside `dialog`, over `headerButton` when that shows (else in the top right corner, above a phone's dialog box). It is in an
+ * element of its own, which it adds to the dialog and takes out again, so the code that owns the dialog can change its contents without breaking
+ * React here. Its clicks go no further than that element: a dialog that closes on a click outside its box would otherwise close.
+ */
+function DialogCopy({ dialog, headerButton, onClick }: { dialog: HTMLDialogElement; headerButton: RefObject<HTMLButtonElement | null>; onClick: () => void }) {
+    const [holder, setHolder] = useState<HTMLElement | null>(null);
+    const [place, setPlace] = useState<DOMRect | null>(null);
+
+    useLayoutEffect(() => {
+        const element = document.createElement("div");
+        element.setAttribute("data-report-exclude", "");
+        // No box of its own, so it takes no place in the dialog's layout (a daisyUI modal is a grid).
+        element.style.display = "contents";
+        dialog.append(element);
+        setHolder(element);
+        const measure = () => setPlace(headerButton.current?.getBoundingClientRect() ?? null);
+        measure();
+        window.addEventListener("resize", measure);
+        return () => {
+            window.removeEventListener("resize", measure);
+            element.remove();
+        };
+    }, [dialog, headerButton]);
+
+    if (!holder) {
+        return null;
+    }
+
+    return createPortal(
+        <button
+            type="button"
+            className="btn btn-sm fixed top-1 right-2 z-10 shadow-md"
+            // No margin: in a page's text, Starlight puts a margin above each element that follows another.
+            style={place && place.width > 0 ? { margin: 0, top: place.top, left: place.left, right: "auto" } : { margin: 0 }}
+            onClick={event => {
+                event.stopPropagation();
+                onClick();
+            }}
+            data-report-exclude=""
+            data-test="feedback-open-in-dialog">
+            <FontAwesomeIcon icon="fas faCommentDots" />
+            <span>Give feedback</span>
+        </button>,
+        holder);
+}
+
+/**
  * The modal dialog on top, or null when none is open. Dialogs are opened in many ways (useModalDialog, showModal() in a ref, Astro scripts), so it
- * watches the page for any <dialog> that opens or closes, or leaves the page while open. The last one opened is the one on top. Null too when that is
- * a feedback sheet.
+ * watches the page for any <dialog> that opens or closes, or leaves the page while open. The last one opened is the one on top (dialogs already open
+ * when it starts are taken in page order, which is only a guess). Null too when that is a feedback sheet or Starlight's search.
  */
 function useTopModalDialog(enabled: boolean): HTMLDialogElement | null {
     const [top, setTop] = useState<HTMLDialogElement | null>(null);
@@ -95,9 +130,9 @@ function useTopModalDialog(enabled: boolean): HTMLDialogElement | null {
                 }
             }
 
-            // Over the feedback sheet (either button's), no copy is needed.
+            // Over the feedback sheet (either button's), no copy is needed; for the search, see FeedbackButton.
             const last = stack.at(-1) ?? null;
-            setTop(last?.hasAttribute(sheetAttribute) ? null : last);
+            setTop(last && (last.hasAttribute(sheetAttribute) || last.closest("site-search")) ? null : last);
         };
 
         const observer = new MutationObserver(records => {
@@ -110,7 +145,8 @@ function useTopModalDialog(enabled: boolean): HTMLDialogElement | null {
 
                     changed = true;
                 }
-                else if (record.type === "childList" && record.removedNodes.length > 0 && stack.length > 0) {
+                else if (record.type === "childList" && record.removedNodes.length > 0 && stack.some(dialog => !dialog.isConnected)) {
+                    // An open dialog left the page.
                     changed = true;
                 }
             }
