@@ -5,7 +5,7 @@
  * screenshot. Before drawing, every email address in the page's text and fields is replaced with "[email hidden]", and password and email fields and
  * anything marked data-report-redact are covered, in the copy that is drawn (never the page itself). An address is found within one run of text, so
  * one split across elements (a name and a domain in separate tags) is not; a screen that shows other people's addresses that way should mark them
- * data-report-redact. The feedback sheet (data-report-exclude) is left
+ * data-report-redact. The feedback sheet (data-report-exclude) and what isn't shown at all (display:none, a closed <details>) are left
  * out, and pictures from another site are drawn blank rather than fetched again. Text put in by CSS (::before, ::after) is not covered.
  *
  * A picture the person attaches is always drawn again, so only its pixels are sent (a phone photo's place, device and time never leave the device).
@@ -96,7 +96,7 @@ function sameOrigin(url: string, win: Window): boolean {
     }
 }
 
-type DomToBlob = (node: Node, options: Record<string, unknown>) => Promise<Blob | null>;
+type DomToCanvas = (node: Node, options: Record<string, unknown>) => Promise<HTMLCanvasElement>;
 
 const fixedAttribute = "data-feedback-fixed";
 
@@ -200,6 +200,20 @@ function cloneCustomElementsInert(win: Window): () => void {
     };
 }
 
+/**
+ * Whether `node` shows on the page at all. What is under display:none, and the contents of a closed <details> (all but its summary), take no space and
+ * show nothing, so they are left out of the copy: on most pages they are nearly all of it (the sidebar's closed groups), and copying them was most of
+ * the time a screenshot took (BibleQuiz.com#3022).
+ */
+function isRendered(win: Window, node: Node): boolean {
+    const parent = node.parentElement;
+    if (parent?.localName === "details" && !(parent as HTMLDetailsElement).open && (node as Element).localName !== "summary") {
+        return false;
+    }
+
+    return node.nodeType !== 1 || win.getComputedStyle(node as Element).display !== "none";
+}
+
 /** The options given to modern-screenshot for `win`, at `scale` and `quality`. */
 export function screenshotOptions(win: Window, scale: number, quality: number, type: string): Record<string, unknown> {
     return {
@@ -207,45 +221,103 @@ export function screenshotOptions(win: Window, scale: number, quality: number, t
         quality,
         type,
         backgroundColor: win.getComputedStyle?.(win.document.body)?.backgroundColor || "#ffffff",
-        filter: (node: Node) => !(node.nodeType === 1 && (node as Element).hasAttribute("data-report-exclude")),
+        filter: (node: Node) => !(node.nodeType === 1 && (node as Element).hasAttribute("data-report-exclude")) && isRendered(win, node),
         onCloneNode: (cloned: Node) => {
             pinFixed(cloned);
             maskClone(cloned);
         },
         fetchFn: async (url: string) => (url.startsWith("data:") || sameOrigin(url, win) ? false : blankImage),
         features: { restoreScrollPosition: true },
-        timeout: 10000,
+        // How long the drawn page may take to load as a picture. Past it, modern-screenshot draws nothing (see isBlank). It stays well inside the
+        // form's 30 seconds for the whole capture.
+        timeout: 20000,
     };
 }
 
 /**
- * The part of the page on screen as an image Blob, drawn smaller and then at a lower quality when it would be too big to send. Null when it is still too
- * big. `render` is modern-screenshot's domToBlob (a test passes its own).
+ * Whether every pixel of `canvas` is the same colour. modern-screenshot gives no error when the drawn page fails to load as a picture, or takes longer
+ * than its timeout: it hands back a canvas holding only the background colour, which was sent as a white picture (BibleQuiz.com#3022). Pixels that
+ * can't be read are taken as drawn.
  */
-export async function captureScreenshot(win: Window = window, render: DomToBlob | null = null): Promise<Blob | null> {
-    const domToBlob: DomToBlob = render ?? ((await import("modern-screenshot")).domToBlob as unknown as DomToBlob);
+export function isBlank(canvas: HTMLCanvasElement): boolean {
+    if (canvas.width === 0 || canvas.height === 0) {
+        return true;
+    }
+
+    const drawing = canvas.getContext("2d");
+    if (!drawing) {
+        return false;
+    }
+
+    let pixels: Uint32Array;
+    try {
+        pixels = new Uint32Array(drawing.getImageData(0, 0, canvas.width, canvas.height).data.buffer);
+    }
+    catch {
+        return false;
+    }
+
+    const first = pixels[0];
+    for (let i = 1; i < pixels.length; i++) {
+        if (pixels[i] !== first) {
+            return false;
+        }
+    }
+
+    return true;
+}
+
+/** `canvas` drawn again at `scale` of its size. */
+function scaled(canvas: HTMLCanvasElement, scale: number): HTMLCanvasElement {
+    if (scale === 1) {
+        return canvas;
+    }
+
+    const smaller = canvas.ownerDocument.createElement("canvas");
+    smaller.width = Math.max(1, Math.round(canvas.width * scale));
+    smaller.height = Math.max(1, Math.round(canvas.height * scale));
+    smaller.getContext("2d")?.drawImage(canvas, 0, 0, smaller.width, smaller.height);
+    return smaller;
+}
+
+/**
+ * The part of the page on screen as an image Blob, sent smaller and then at a lower quality when it would be too big to send. Null when it is still too
+ * big. Throws when the page couldn't be drawn (the form then says so), rather than giving a blank picture. `render` is modern-screenshot's domToCanvas
+ * (a test passes its own).
+ */
+export async function captureScreenshot(win: Window = window, render: DomToCanvas | null = null): Promise<Blob | null> {
+    const domToCanvas: DomToCanvas = render ?? ((await import("modern-screenshot")).domToCanvas as unknown as DomToCanvas);
     const root = win.document.documentElement;
     const width = Math.max(1, win.innerWidth || root.clientWidth || 1);
     const height = Math.max(1, win.innerHeight || root.clientHeight || 1);
     const fit = Math.min(1, Math.sqrt(maxScreenshotPixels / (width * height)));
     // The page is drawn at the size of the window, where it is scrolled to (modern-screenshot keeps the scroll), so the picture is what is on screen.
+    // It is drawn once; a smaller picture is made from that drawing rather than by drawing the page again.
     const onScreen = { width, height };
     const unmark = markFixed(win);
     const restoreCloning = cloneCustomElementsInert(win);
+    let canvas: HTMLCanvasElement;
     try {
-        for (const attempt of attempts) {
-            const blob = await domToBlob(root, { ...screenshotOptions(win, fit * attempt.scale, attempt.quality, "image/webp"), ...onScreen });
-            if (blob && blob.size > 0 && blob.size <= maxScreenshotBytes) {
-                return blob;
-            }
-        }
-
-        return null;
+        canvas = await domToCanvas(root, { ...screenshotOptions(win, fit, attempts[0].quality, "image/webp"), ...onScreen });
     }
     finally {
         restoreCloning();
         unmark();
     }
+
+    if (isBlank(canvas)) {
+        throw new Error("The page couldn't be drawn.");
+    }
+
+    for (const attempt of attempts) {
+        const picture = scaled(canvas, attempt.scale);
+        const blob = await new Promise<Blob | null>(resolve => picture.toBlob(resolve, "image/webp", attempt.quality));
+        if (blob && blob.size > 0 && blob.size <= maxScreenshotBytes) {
+            return blob;
+        }
+    }
+
+    return null;
 }
 
 /**
