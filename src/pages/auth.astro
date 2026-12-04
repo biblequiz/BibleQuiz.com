@@ -1,6 +1,7 @@
 ---
-// This file is intentionally left blank as it's sole purpose is to handle the authentication redirect
-// from Entra.
+// Entra returns here after a sign-in. For the sign-in popup the page stays blank: the opener reads the
+// response from the popup's URL. For a redirect renewal (AuthManager.startRedirectRenewal), the script
+// below finishes it and sends the user back to the page they were on.
 ---
 
 <html>
@@ -8,5 +9,10 @@
         <title>Redirecting from BibleQuiz.com login ...</title>
     </head>
     <body>
+        <script>
+            import { AuthManager } from "types/AuthManager";
+
+            AuthManager.completeRedirectRenewal();
+        </script>
     </body>
 </html>
