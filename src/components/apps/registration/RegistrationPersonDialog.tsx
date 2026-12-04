@@ -19,6 +19,7 @@ import type { Church } from "types/services/ChurchesService";
 import RegistrationFieldsGrid from "./RegistrationFieldsGrid";
 import { useModalDialog } from "hooks/useModalDialog";
 import { DataTypeHelpers } from "utils/DataTypeHelpers";
+import { formatDivisionLabel } from "utils/DivisionLabels";
 
 interface Props {
     /** Title for the dialog (e.g. "Add Quizzer"). */
@@ -463,7 +464,7 @@ export default function RegistrationPersonDialog({
                                             <option value="">No preference</option>
                                             {event.Divisions.map(division => (
                                                 <option key={`division-${division.Id}`} value={division.Id ?? ""}>
-                                                    {division.Label} ({division.Abbreviation})
+                                                    {formatDivisionLabel(division)}
                                                 </option>))}
                                         </select>
                                     </div>)}
