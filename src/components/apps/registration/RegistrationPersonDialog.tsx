@@ -41,8 +41,9 @@ interface Props {
 
     /**
      * Person/role keys (`IdRolePair.generateKey`) that are already used in this registration, so
-     * duplicates can be flagged. Each maps to the name of the other team the person is already on, or
-     * null if they're already on the team being edited, so the error can say where to remove them.
+     * duplicates can be flagged. Each maps to the names of the other teams the person is already on
+     * (e.g. "B1 and C2"), or null if they're already on the team being edited, so the error can say
+     * where to remove them.
      */
     existingPeople: Map<string, string | null>;
 

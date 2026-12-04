@@ -59,14 +59,21 @@ export default function RegistrationTeamDialog({
     const isSamePerson = (a: RegistrationPerson, b: RegistrationPerson) => keyOf(a) === keyOf(b);
 
     // Keys the person dialog treats as duplicates for the role being added, each mapped to the other
-    // team the person is on (null for this team) so the error can say where. The server rejects a
+    // teams the person is on (null for this team) so the error can say where. The server rejects a
     // person who is on this team twice (in any role) or in the same role on another team.
     const getTakenKeys = (role: PersonRole): Map<string, string | null> => {
-        const taken = new Map<string, string | null>();
+        // Every team is named, in case stale data has someone on more than one.
+        const otherTeamNames = new Map<string, string[]>();
         for (const otherTeam of otherTeams) {
             for (const person of (otherTeam.People ?? []).filter(p => p.Role === role)) {
-                taken.set(keyOf(person), otherTeam.Name?.trim() || "another team");
+                const key = keyOf(person);
+                otherTeamNames.set(key, [...(otherTeamNames.get(key) ?? []), otherTeam.Name?.trim() || "another team"]);
             }
+        }
+
+        const taken = new Map<string, string | null>();
+        for (const [key, names] of otherTeamNames) {
+            taken.set(key, names.join(" and "));
         }
 
         // Being on this team is what the user needs to know first, so it wins over another team.
