@@ -39,8 +39,8 @@ export default function ConfirmationDialog({
         const action = closeActionRef.current;
         closeActionRef.current = null;
 
+        // "Yes" already ran onYes from the click itself (see the button below).
         if (action === 'yes') {
-            onYes();
             return;
         }
 
@@ -66,6 +66,11 @@ export default function ConfirmationDialog({
                             onClick={() => {
                                 closeActionRef.current = 'yes';
                                 dialogRef.current?.close();
+
+                                // Run onYes here, in the click, not from the dialog's close event: the close
+                                // event fires later, outside the tap, and Safari then blocks any popup onYes
+                                // opens (e.g. "Sign In" in the Sign-In Required dialog).
+                                onYes();
                             }}>
                             {yesLabel || "Yes"}
                         </button>

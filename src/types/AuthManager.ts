@@ -551,9 +551,23 @@ export class AuthManager {
      * @param signUp Opens the sign-in page on its "Create account" screen (`prompt=create`), where someone new is
      *               offered "Sign up with Google", instead of the sign-in screen.
      */
-    public async login(signUp: boolean = false): Promise<void> {
+    public login(signUp: boolean = false): Promise<void> {
 
-        const client = await this.getInitializedClient();
+        // Safari only lets a page open a popup from the tap itself. An await before loginPopup, even on a
+        // client that is already created, gives that up and the popup is blocked (popup_window_error). So
+        // call it synchronously whenever the client exists, which it almost always does by the time anyone
+        // taps Sign In (the background refresh creates it when the page loads).
+        if (this._resolvedClient) {
+            return this.loginWithClient(this._resolvedClient, signUp);
+        }
+
+        return this.getInitializedClient().then((client) => this.loginWithClient(client, signUp));
+    }
+
+    /**
+     * Opens the sign-in popup. Must not await before calling loginPopup (see login).
+     */
+    private loginWithClient(client: IPublicClientApplication, signUp: boolean): Promise<void> {
 
         const state = this.getNanoState();
         state.setKey("popupType", PopupType.Login);
