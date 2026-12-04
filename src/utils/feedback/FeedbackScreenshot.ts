@@ -5,8 +5,8 @@
  * screenshot. Before drawing, every email address in the page's text and fields is replaced with "[email hidden]", and password and email fields and
  * anything marked data-report-redact are covered, in the copy that is drawn (never the page itself). An address is found within one run of text, so
  * one split across elements (a name and a domain in separate tags) is not; a screen that shows other people's addresses that way should mark them
- * data-report-redact. The feedback sheet (data-report-exclude) and what isn't shown at all (display:none, a closed <details>) are left
- * out, and pictures from another site are drawn blank rather than fetched again. Text put in by CSS (::before, ::after) is not covered.
+ * data-report-redact. The feedback sheet (data-report-exclude), what isn't shown at all (display:none, a closed <details>) and what is scrolled out
+ * of sight below a scrolling box (the sidebar) are left out, and pictures from another site are drawn blank rather than fetched again. Text put in by CSS (::before, ::after) is not covered.
  *
  * A picture the person attaches is always drawn again, so only its pixels are sent (a phone photo's place, device and time never leave the device).
  */
@@ -214,14 +214,61 @@ function isRendered(win: Window, node: Node): boolean {
     return node.nodeType !== 1 || win.getComputedStyle(node as Element).display !== "none";
 }
 
-/** The options given to modern-screenshot for `win`, at `scale` and `quality`. */
-export function screenshotOptions(win: Window, scale: number, quality: number, type: string): Record<string, unknown> {
+/**
+ * The elements scrolled out of sight below a scrolling box inside the page (the sidebar's open groups), which the copy can leave out: what comes
+ * after the part shown moves nothing that is shown. Kept anyway: positioned elements (sticky, absolute, fixed) and whatever holds one, since they can
+ * show up out of their place, and anything in a table (a row further down can change the widths of the columns shown). The page's own scrolling is
+ * left alone.
+ */
+function scrolledOutOfView(win: Window): Set<Element> {
+    const out = new Set<Element>();
+    for (const box of Array.from(win.document.body.querySelectorAll<HTMLElement>("*"))) {
+        if (!/(auto|scroll)/.test(win.getComputedStyle(box).overflowY) || box.scrollHeight <= box.clientHeight) {
+            continue;
+        }
+
+        const bottom = box.getBoundingClientRect().bottom;
+        const keep = new Set<Element>();
+        for (const inner of Array.from(box.querySelectorAll("*"))) {
+            if (/(sticky|absolute|fixed)/.test(win.getComputedStyle(inner).position)) {
+                for (let element: Element | null = inner; element && element !== box; element = element.parentElement) {
+                    keep.add(element);
+                }
+            }
+        }
+
+        const leaveOut = (parent: Element): void => {
+            for (const child of Array.from(parent.children)) {
+                if (child.closest("table")) {
+                    continue;
+                }
+
+                if (keep.has(child)) {
+                    leaveOut(child);
+                }
+                else if (child.getBoundingClientRect().top >= bottom) {
+                    out.add(child);
+                }
+                else {
+                    leaveOut(child);
+                }
+            }
+        };
+        leaveOut(box);
+    }
+
+    return out;
+}
+
+/** The options given to modern-screenshot for `win`, at `scale` and `quality`, leaving out `hidden` (from scrolledOutOfView). */
+export function screenshotOptions(win: Window, scale: number, quality: number, type: string, hidden: ReadonlySet<Element> = new Set()): Record<string, unknown> {
     return {
         scale,
         quality,
         type,
         backgroundColor: win.getComputedStyle?.(win.document.body)?.backgroundColor || "#ffffff",
-        filter: (node: Node) => !(node.nodeType === 1 && (node as Element).hasAttribute("data-report-exclude")) && isRendered(win, node),
+        filter: (node: Node) =>
+            !(node.nodeType === 1 && ((node as Element).hasAttribute("data-report-exclude") || hidden.has(node as Element))) && isRendered(win, node),
         onCloneNode: (cloned: Node) => {
             pinFixed(cloned);
             maskClone(cloned);
@@ -298,7 +345,7 @@ export async function captureScreenshot(win: Window = window, render: DomToCanva
     const restoreCloning = cloneCustomElementsInert(win);
     let canvas: HTMLCanvasElement;
     try {
-        canvas = await domToCanvas(root, { ...screenshotOptions(win, fit, attempts[0].quality, "image/webp"), ...onScreen });
+        canvas = await domToCanvas(root, { ...screenshotOptions(win, fit, attempts[0].quality, "image/webp", scrolledOutOfView(win)), ...onScreen });
     }
     finally {
         restoreCloning();
