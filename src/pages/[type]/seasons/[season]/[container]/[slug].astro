@@ -168,13 +168,6 @@ const event = isArchiveAllowed
     ? await tryReadFileAsJson<EventScoringReport>(eventFilePath)
     : null;
 
-const today: Date = new Date();
-today.setHours(0, 0, 0, 0);
-
-const date = DataTypeHelpers.parseDateOnly(eventInfo.registrationEndDate)!;
-// Registration stays open through the end of the closing day.
-const isRegistrationOpen = date && date >= today;
-
 // Find the label for the scope.
 const frontmatter: StarlightPageFrontmatter = {
     title: eventInfo.name,
@@ -229,9 +222,13 @@ const qstatsTabId = "qstats_tab";
 
 <StarlightPage frontmatter={frontmatter}>
     {
-        isRegistrationOpen && (
+        // Whether registration is open is decided in the browser: this page isn't rebuilt as days pass, and its
+        // data can be hours older than the registration site's.
+        !eventInfo.isReport && (
             <EventRegistrationBanner
                 eventId={eventInfo.id}
+                endDate={eventInfo.endDate}
+                registrationEndDate={eventInfo.registrationEndDate}
                 client:only="react"
             />
         )

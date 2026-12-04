@@ -97,11 +97,11 @@ export class EventsService {
   /**
    * Gets a single Event based on the id.
    *
-   * @param auth AuthManager to use for authentication.
+   * @param auth AuthManager to use for authentication, or null for an anonymous request (the API allows one).
    * @param id Id for the entry.
    */
   public static getEvent(
-    auth: AuthManager,
+    auth: AuthManager | null,
     id: string): Promise<EventInfo> {
 
     return RemoteServiceUtility.getSingle<EventInfo>(
