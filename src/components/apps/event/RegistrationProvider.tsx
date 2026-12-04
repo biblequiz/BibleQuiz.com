@@ -110,8 +110,8 @@ export default function RegistrationProvider({ }: Props) {
     ({
         minTeamMembers: info?.MinTeamMembers || 1,
         maxTeamMembers: info?.MaxTeamMembers || 8,
-        requireTeamCoaches: info?.RequireTeamCoaches || true,
-        allowCustomTeamNames: info?.AllowTeamNames || true,
+        requireTeamCoaches: info?.RequireTeamCoaches ?? true,
+        allowCustomTeamNames: info?.AllowTeamNames ?? true,
         allowIndividuals: info?.AllowIndividuals || false,
     }));
 
@@ -119,9 +119,9 @@ export default function RegistrationProvider({ }: Props) {
     ({
         extendedOfficialsEndDate: normalizeDate(info?.ExtendedOfficialsEndDate || null),
         extendedAttendeesEndDate: normalizeDate(info?.ExtendedAttendeesEndDate || null),
-        allowJudges: info?.HasJudges || true,
-        allowScorekeepers: info?.HasScorekeepers || true,
-        allowTimekeepers: info?.HasTimekeepers || true,
+        allowJudges: info?.HasJudges ?? true,
+        allowScorekeepers: info?.HasScorekeepers ?? true,
+        allowTimekeepers: info?.HasTimekeepers ?? true,
         allowAttendees: info?.AllowAttendees || false,
     }));
 
