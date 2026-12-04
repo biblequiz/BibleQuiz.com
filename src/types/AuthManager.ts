@@ -588,7 +588,11 @@ export class AuthManager {
         // call it synchronously whenever the client exists, which it almost always does by the time anyone
         // taps Sign In (the background refresh creates it when the page loads).
         if (this._resolvedClient) {
-            return this.loginWithClient(this._resolvedClient, signUp);
+            try {
+                return this.loginWithClient(this._resolvedClient, signUp);
+            } catch (error) {
+                return Promise.reject(error);
+            }
         }
 
         return this.getInitializedClient().then((client) => this.loginWithClient(client, signUp));
@@ -655,7 +659,11 @@ export class AuthManager {
                         message: error?.errorMessage ?? error?.message ?? `${error}`,
                     });
 
-                    state.setKey("popupType", PopupType.None);
+                    // A blocked popup is usually a tap that came before the client existed (see login), so
+                    // the next tap opens it: offer "Sign In Again" instead of silently resetting the button.
+                    state.setKey(
+                        "popupType",
+                        error?.errorCode === "popup_window_error" ? PopupType.LoginRequired : PopupType.None);
                     state.setKey("isRetrievingProfile", false);
 
                     if (this._accessTokenReject) {
