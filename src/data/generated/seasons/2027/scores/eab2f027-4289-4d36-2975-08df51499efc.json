@@ -12,7 +12,7 @@
         "HasLinkedMeets": false,
         "HasQuestionStats": false,
         "Name": "Champion Division - Meet 2",
-        "LastUpdated": "12/5/26 12:25 AM",
+        "LastUpdated": "12/5/26 3:01 PM",
         "DatabaseLastUpdated": "2026-12-04T18:25:57.0557292+00:00",
         "CompetitionType": "TBQ",
         "IsIndividualCompetition": false,
@@ -30,15 +30,32 @@
             "ChurchName": "Redeemer Church",
             "City": "Utica",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "Wins": 0,
+              "Losses": 1,
+              "WinPercentage": 0,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 165,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 165.0,
+              "AverageCorrect": 10.0,
+              "QuizOuts": 2,
+              "QuestionCorrectPercentage": 83,
+              "Correct10s": 5,
+              "Correct20s": 5,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
             "Matches": [
               {
-                "Result": null,
-                "Score": null,
+                "Result": "L",
+                "Score": 165,
                 "OtherTeam": 1,
                 "RoomId": 1,
                 "Room": "A",
-                "State": "NotStarted",
+                "State": "Completed",
                 "CurrentQuestion": null
               },
               {
@@ -47,8 +64,8 @@
                 "OtherTeam": 1,
                 "RoomId": 1,
                 "Room": "A",
-                "State": "NotStarted",
-                "CurrentQuestion": null
+                "State": "InProgress",
+                "CurrentQuestion": 16
               },
               {
                 "Result": null,
@@ -87,7 +104,7 @@
                 "CurrentQuestion": null
               }
             ],
-            "CurrentMatchId": null
+            "CurrentMatchId": 1
           },
           {
             "CoachName": null,
@@ -101,15 +118,32 @@
             "ChurchName": "Redeemer Church",
             "City": "Utica",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "Wins": 1,
+              "Losses": 0,
+              "WinPercentage": 100,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 170,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 170.0,
+              "AverageCorrect": 9.0,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 69,
+              "Correct10s": 3,
+              "Correct20s": 3,
+              "Correct30s": 3,
+              "FootnoteIndex": null
+            },
             "Matches": [
               {
-                "Result": null,
-                "Score": null,
+                "Result": "W",
+                "Score": 170,
                 "OtherTeam": 0,
                 "RoomId": 1,
                 "Room": "A",
-                "State": "NotStarted",
+                "State": "Completed",
                 "CurrentQuestion": null
               },
               {
@@ -118,8 +152,8 @@
                 "OtherTeam": 0,
                 "RoomId": 1,
                 "Room": "A",
-                "State": "NotStarted",
-                "CurrentQuestion": null
+                "State": "InProgress",
+                "CurrentQuestion": 16
               },
               {
                 "Result": null,
@@ -158,11 +192,14 @@
                 "CurrentQuestion": null
               }
             ],
-            "CurrentMatchId": null
+            "CurrentMatchId": 1
           }
         ],
-        "RankedTeams": null,
-        "TeamFootnotes": null,
+        "RankedTeams": [
+          1,
+          0
+        ],
+        "TeamFootnotes": [],
         "Quizzers": [
           {
             "TeamName": "Redeemer Church - Team 2",
@@ -173,7 +210,22 @@
             "ChurchName": "Redeemer Church",
             "City": "Utica",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "MaxPoints": 125,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 125,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 125.0,
+              "AverageCorrect": 5.0,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 71,
+              "Correct10s": 0,
+              "Correct20s": 3,
+              "Correct30s": 2,
+              "FootnoteIndex": null
+            },
             "Matches": null,
             "CurrentMatchId": null
           },
@@ -186,7 +238,22 @@
             "ChurchName": "Redeemer Church",
             "City": "Utica",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
             "Matches": null,
             "CurrentMatchId": null
           },
@@ -199,7 +266,22 @@
             "ChurchName": "Redeemer Church",
             "City": "Utica",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "MaxPoints": 100,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 100,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 100.0,
+              "AverageCorrect": 5.0,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 2,
+              "Correct20s": 3,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
             "Matches": null,
             "CurrentMatchId": null
           },
@@ -212,7 +294,22 @@
             "ChurchName": "Redeemer Church",
             "City": "Utica",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "MaxPoints": 65,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 65,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 65.0,
+              "AverageCorrect": 5.0,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 71,
+              "Correct10s": 3,
+              "Correct20s": 2,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
             "Matches": null,
             "CurrentMatchId": null
           },
@@ -225,13 +322,34 @@
             "ChurchName": "Redeemer Church",
             "City": "Utica",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "MaxPoints": 45,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 45,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 45.0,
+              "AverageCorrect": 4.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 67,
+              "Correct10s": 3,
+              "Correct20s": 0,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
             "Matches": null,
             "CurrentMatchId": null
           }
         ],
-        "RankedQuizzers": null,
-        "QuizzerFootnotes": null,
+        "RankedQuizzers": [
+          0,
+          2,
+          3,
+          4,
+          1
+        ],
+        "QuizzerFootnotes": [],
         "MeetNames": null,
         "Rooms": [
           {
@@ -241,8 +359,28 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 0,
-                "Team2": 1,
+                "Team1": 1,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": 16,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "InProgress",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 0,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -251,8 +389,8 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 0,
-                "Team2": 1,
+                "Team1": 1,
+                "Team2": 0,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -261,8 +399,8 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 0,
-                "Team2": 1,
+                "Team1": 1,
+                "Team2": 0,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -271,28 +409,8 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 0,
-                "Team2": 1,
-                "Quizzers": null,
-                "RankedTeamsOrQuizzers": null,
-                "State": "NotStarted",
-                "Blockers": null
-              },
-              {
-                "CurrentQuestion": null,
-                "LinkedMeet": null,
-                "Team1": 0,
-                "Team2": 1,
-                "Quizzers": null,
-                "RankedTeamsOrQuizzers": null,
-                "State": "NotStarted",
-                "Blockers": null
-              },
-              {
-                "CurrentQuestion": null,
-                "LinkedMeet": null,
-                "Team1": 0,
-                "Team2": 1,
+                "Team1": 1,
+                "Team2": 0,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -301,10 +419,10 @@
             ]
           }
         ],
-        "TeamRankingLabel": null,
-        "TeamRankingAwardsLabel": null,
-        "QuizzerRankingLabel": null,
-        "QuizzerRankingAwardsLabel": null,
+        "TeamRankingLabel": "Ranked by win/loss record. 2-way ties broken by head-to-head matches and 3+-way ties broken by points.",
+        "TeamRankingAwardsLabel": "Excellence",
+        "QuizzerRankingLabel": "Ranked by average points, then by total quiz outs.",
+        "QuizzerRankingAwardsLabel": "Excellence",
         "Matches": [
           {
             "Id": 1,
@@ -345,7 +463,7 @@
         ],
         "HasRoomCompletionMismatch": false,
         "HasScoringCompleted": false,
-        "ScoringProgressMessage": "",
+        "ScoringProgressMessage": "1 of 6 Match(es) Done",
         "HasRoomCompletionMismatchForCombined": false,
         "HasScoringCompletedForCombined": false,
         "ScoringProgressMessageForCombined": null,
@@ -359,25 +477,38 @@
         "HasLinkedMeets": false,
         "HasQuestionStats": false,
         "Name": "Contender Division - Meet 2",
-        "LastUpdated": "12/5/26 12:25 AM",
+        "LastUpdated": "12/5/26 3:01 PM",
         "DatabaseLastUpdated": "2026-12-04T18:25:57.0557292+00:00",
         "CompetitionType": "TBQ",
         "IsIndividualCompetition": false,
         "Teams": [
           {
             "CoachName": null,
-            "Quizzers": [
-              0,
-              4,
-              26
-            ],
+            "Quizzers": [],
             "Id": "t_23ba3f4f1c294f2190116b19602ecf34",
             "Name": "Calvary Chapel - Enoch",
             "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
             "ChurchName": "Calvary Chapel",
             "City": "Seneca Falls",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "Wins": 0,
+              "Losses": 0,
+              "WinPercentage": 0,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 0,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
             "Matches": [
               {
                 "Result": null,
@@ -385,8 +516,8 @@
                 "OtherTeam": 3,
                 "RoomId": 3,
                 "Room": "3",
-                "State": "NotStarted",
-                "CurrentQuestion": null
+                "State": "InProgress",
+                "CurrentQuestion": 3
               },
               {
                 "Result": null,
@@ -443,23 +574,35 @@
                 "CurrentQuestion": null
               }
             ],
-            "CurrentMatchId": null
+            "CurrentMatchId": 0
           },
           {
             "CoachName": null,
-            "Quizzers": [
-              6,
-              7,
-              11,
-              18
-            ],
+            "Quizzers": [],
             "Id": "t_24ce1bb2857a4923a261ca19ebd1eeb4",
             "Name": "Calvary Chapel - Felicia",
             "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
             "ChurchName": "Calvary Chapel",
             "City": "Seneca Falls",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "Wins": 0,
+              "Losses": 0,
+              "WinPercentage": 0,
+              "Rank": 6,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 0,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
             "Matches": [
               {
                 "Result": null,
@@ -467,8 +610,8 @@
                 "OtherTeam": 7,
                 "RoomId": 2,
                 "Room": "2",
-                "State": "NotStarted",
-                "CurrentQuestion": null
+                "State": "InProgress",
+                "CurrentQuestion": 2
               },
               {
                 "Result": null,
@@ -525,23 +668,35 @@
                 "CurrentQuestion": null
               }
             ],
-            "CurrentMatchId": null
+            "CurrentMatchId": 0
           },
           {
             "CoachName": null,
-            "Quizzers": [
-              1,
-              12,
-              22,
-              25
-            ],
+            "Quizzers": [],
             "Id": "t_f1d920c343694ac895c41428ed2da8fa",
             "Name": "Calvary Chapel - Garrett",
             "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
             "ChurchName": "Calvary Chapel",
             "City": "Seneca Falls",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "Wins": 0,
+              "Losses": 0,
+              "WinPercentage": 0,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 0,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
             "Matches": [
               {
                 "Result": null,
@@ -549,8 +704,8 @@
                 "OtherTeam": 5,
                 "RoomId": 1,
                 "Room": "1",
-                "State": "NotStarted",
-                "CurrentQuestion": null
+                "State": "InProgress",
+                "CurrentQuestion": 21
               },
               {
                 "Result": null,
@@ -607,23 +762,35 @@
                 "CurrentQuestion": null
               }
             ],
-            "CurrentMatchId": null
+            "CurrentMatchId": 0
           },
           {
             "CoachName": null,
-            "Quizzers": [
-              9,
-              13,
-              15,
-              19
-            ],
+            "Quizzers": [],
             "Id": "t_be9d1616cf554aac9a3062816f1e5109",
             "Name": "Colonial Heights",
             "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
             "ChurchName": "Colonial Heights Free Methodist Church",
             "City": "Niagara Falls",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "Wins": 0,
+              "Losses": 0,
+              "WinPercentage": 0,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 0,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
             "Matches": [
               {
                 "Result": null,
@@ -631,8 +798,8 @@
                 "OtherTeam": 0,
                 "RoomId": 3,
                 "Room": "3",
-                "State": "NotStarted",
-                "CurrentQuestion": null
+                "State": "InProgress",
+                "CurrentQuestion": 3
               },
               {
                 "Result": null,
@@ -689,13 +856,13 @@
                 "CurrentQuestion": null
               }
             ],
-            "CurrentMatchId": null
+            "CurrentMatchId": 0
           },
           {
             "CoachName": null,
             "Quizzers": [
-              21,
-              23
+              2,
+              3
             ],
             "Id": "t_f6683a097bb64efca691e2d77114b493",
             "Name": "Evangel A/G",
@@ -703,15 +870,32 @@
             "ChurchName": "Evangel A/G",
             "City": "Williamsville",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "Wins": 0,
+              "Losses": 1,
+              "WinPercentage": 0,
+              "Rank": 8,
+              "IsTie": false,
+              "TotalPoints": 95,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 95.0,
+              "AverageCorrect": 6.0,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 75,
+              "Correct10s": 3,
+              "Correct20s": 2,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
             "Matches": [
               {
-                "Result": null,
-                "Score": null,
+                "Result": "L",
+                "Score": 95,
                 "OtherTeam": 6,
                 "RoomId": 4,
                 "Room": "4",
-                "State": "NotStarted",
+                "State": "Completed",
                 "CurrentQuestion": null
               },
               {
@@ -773,19 +957,31 @@
           },
           {
             "CoachName": null,
-            "Quizzers": [
-              2,
-              8,
-              17,
-              24
-            ],
+            "Quizzers": [],
             "Id": "t_0d4adb74c76e4937ba2e1a0e4430a38d",
             "Name": "Lake Country Church",
             "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
             "ChurchName": "Lake Country Church",
             "City": "Waterloo",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "Wins": 0,
+              "Losses": 0,
+              "WinPercentage": 0,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 0,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
             "Matches": [
               {
                 "Result": null,
@@ -793,8 +989,8 @@
                 "OtherTeam": 2,
                 "RoomId": 1,
                 "Room": "1",
-                "State": "NotStarted",
-                "CurrentQuestion": null
+                "State": "InProgress",
+                "CurrentQuestion": 21
               },
               {
                 "Result": null,
@@ -851,13 +1047,13 @@
                 "CurrentQuestion": null
               }
             ],
-            "CurrentMatchId": null
+            "CurrentMatchId": 0
           },
           {
             "CoachName": null,
             "Quizzers": [
-              3,
-              5
+              0,
+              1
             ],
             "Id": "t_2418f5a668d74002946a4b9c3442bd43",
             "Name": "Redeemer Church",
@@ -865,15 +1061,32 @@
             "ChurchName": "Redeemer Church",
             "City": "Utica",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "Wins": 1,
+              "Losses": 0,
+              "WinPercentage": 100,
+              "Rank": 7,
+              "IsTie": false,
+              "TotalPoints": 130,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 130.0,
+              "AverageCorrect": 5.0,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 0,
+              "Correct20s": 4,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
             "Matches": [
               {
-                "Result": null,
-                "Score": null,
+                "Result": "W",
+                "Score": 130,
                 "OtherTeam": 4,
                 "RoomId": 4,
                 "Room": "4",
-                "State": "NotStarted",
+                "State": "Completed",
                 "CurrentQuestion": null
               },
               {
@@ -935,19 +1148,31 @@
           },
           {
             "CoachName": null,
-            "Quizzers": [
-              10,
-              14,
-              16,
-              20
-            ],
+            "Quizzers": [],
             "Id": "t_b18f4be0b7c443a0be432857a4488a10",
             "Name": "The Tabernacle",
             "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
             "ChurchName": "The Tabernacle",
             "City": "Orchard Park",
             "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "Wins": 0,
+              "Losses": 0,
+              "WinPercentage": 0,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 0,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
             "Matches": [
               {
                 "Result": null,
@@ -955,8 +1180,8 @@
                 "OtherTeam": 1,
                 "RoomId": 2,
                 "Room": "2",
-                "State": "NotStarted",
-                "CurrentQuestion": null
+                "State": "InProgress",
+                "CurrentQuestion": 2
               },
               {
                 "Result": null,
@@ -1013,51 +1238,21 @@
                 "CurrentQuestion": null
               }
             ],
-            "CurrentMatchId": null
+            "CurrentMatchId": 0
           }
         ],
-        "RankedTeams": null,
-        "TeamFootnotes": null,
+        "RankedTeams": [
+          0,
+          2,
+          5,
+          7,
+          3,
+          1,
+          6,
+          4
+        ],
+        "TeamFootnotes": [],
         "Quizzers": [
-          {
-            "TeamName": "Calvary Chapel - Enoch",
-            "YearsQuizzing": null,
-            "Id": "q_98ba0f297a234698c36308dc4dd60d93",
-            "Name": "Asher Gilbert",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Calvary Chapel",
-            "City": "Seneca Falls",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Calvary Chapel - Garrett",
-            "YearsQuizzing": null,
-            "Id": "q_d75be03924024eb278ea08df26de375d",
-            "Name": "Asher Mullins",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Calvary Chapel",
-            "City": "Seneca Falls",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Lake Country Church",
-            "YearsQuizzing": null,
-            "Id": "q_d5311c36ee264aa4791808df26de375d",
-            "Name": "Chloe Gilbert",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Lake Country Church",
-            "City": "Waterloo",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
           {
             "TeamName": "Redeemer Church",
             "YearsQuizzing": null,
@@ -1067,20 +1262,22 @@
             "ChurchName": "Redeemer Church",
             "City": "Utica",
             "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Calvary Chapel - Enoch",
-            "YearsQuizzing": null,
-            "Id": "q_0f8e1bfa7b7d4be8790008df26de375d",
-            "Name": "Gideon Pineo",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Calvary Chapel",
-            "City": "Seneca Falls",
-            "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "MaxPoints": 130,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 130,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 130.0,
+              "AverageCorrect": 5.0,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 0,
+              "Correct20s": 4,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
             "Matches": null,
             "CurrentMatchId": null
           },
@@ -1093,202 +1290,22 @@
             "ChurchName": "Redeemer Church",
             "City": "Utica",
             "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Calvary Chapel - Felicia",
-            "YearsQuizzing": null,
-            "Id": "q_a7d5f3ad72164d9d78cf08df26de375d",
-            "Name": "Grayson Kinsley",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Calvary Chapel",
-            "City": "Seneca Falls",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Calvary Chapel - Felicia",
-            "YearsQuizzing": null,
-            "Id": "q_8b5c9368948c420ac34b08dc4dd60d93",
-            "Name": "Harper Searing",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Calvary Chapel",
-            "City": "Seneca Falls",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Lake Country Church",
-            "YearsQuizzing": null,
-            "Id": "q_fec0e622f2404e0fc37b08dc4dd60d93",
-            "Name": "Isabella Mantella",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Lake Country Church",
-            "City": "Waterloo",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Colonial Heights",
-            "YearsQuizzing": null,
-            "Id": "q_265bd09b51f7420a80e908dc4483e1e9",
-            "Name": "James Bugyi",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Colonial Heights Free Methodist Church",
-            "City": "Niagara Falls",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "The Tabernacle",
-            "YearsQuizzing": null,
-            "Id": "q_fe81bd94aebb4e78c38d08dc4dd60d93",
-            "Name": "Josh Anand",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "The Tabernacle",
-            "City": "Orchard Park",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Calvary Chapel - Felicia",
-            "YearsQuizzing": null,
-            "Id": "q_3a20e4e4f9b24798c35108dc4dd60d93",
-            "Name": "Liam Torrey",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Calvary Chapel",
-            "City": "Seneca Falls",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Calvary Chapel - Garrett",
-            "YearsQuizzing": null,
-            "Id": "q_751caa43bbcd4b3442b408de89c12e3a",
-            "Name": "Logan Torrey",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Calvary Chapel",
-            "City": "Seneca Falls",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Colonial Heights",
-            "YearsQuizzing": null,
-            "Id": "q_c987171b60e7427780a108dc4483e1e9",
-            "Name": "Makayla Crooks",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Colonial Heights Free Methodist Church",
-            "City": "Niagara Falls",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "The Tabernacle",
-            "YearsQuizzing": null,
-            "Id": "q_4e58ed847719462c423b08de89c12e3a",
-            "Name": "Marcella Rubinas",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "The Tabernacle",
-            "City": "Orchard Park",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Colonial Heights",
-            "YearsQuizzing": null,
-            "Id": "q_9ab62daa99d34853809b08dc4483e1e9",
-            "Name": "Maren Crooks",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Colonial Heights Free Methodist Church",
-            "City": "Niagara Falls",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "The Tabernacle",
-            "YearsQuizzing": null,
-            "Id": "q_087a0dca97414c321d6608dd6e6b2000",
-            "Name": "Mark John",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "The Tabernacle",
-            "City": "Orchard Park",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Lake Country Church",
-            "YearsQuizzing": null,
-            "Id": "q_df84a4b3a8f14c5042c708de89c12e3a",
-            "Name": "Mercy Gilbert",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Lake Country Church",
-            "City": "Waterloo",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Calvary Chapel - Felicia",
-            "YearsQuizzing": null,
-            "Id": "q_726faf26ccad4fe7429b08de89c12e3a",
-            "Name": "Micah Gilbert",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Calvary Chapel",
-            "City": "Seneca Falls",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Colonial Heights",
-            "YearsQuizzing": null,
-            "Id": "q_bed8a2afa2ee42bb809508dc4483e1e9",
-            "Name": "Michael Crooks",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Colonial Heights Free Methodist Church",
-            "City": "Niagara Falls",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "The Tabernacle",
-            "YearsQuizzing": null,
-            "Id": "q_095ea5d0a0cc425d423508de89c12e3a",
-            "Name": "Michelle Rubinas",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "The Tabernacle",
-            "City": "Orchard Park",
-            "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
             "Matches": null,
             "CurrentMatchId": null
           },
@@ -1301,20 +1318,22 @@
             "ChurchName": "Evangel A/G",
             "City": "Williamsville",
             "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Calvary Chapel - Garrett",
-            "YearsQuizzing": null,
-            "Id": "q_ad2b6f258c8345d142a808de89c12e3a",
-            "Name": "Richard Searing",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Calvary Chapel",
-            "City": "Seneca Falls",
-            "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "MaxPoints": 85,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 85,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 85.0,
+              "AverageCorrect": 5.0,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 71,
+              "Correct10s": 2,
+              "Correct20s": 2,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
             "Matches": null,
             "CurrentMatchId": null
           },
@@ -1327,52 +1346,33 @@
             "ChurchName": "Evangel A/G",
             "City": "Williamsville",
             "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Lake Country Church",
-            "YearsQuizzing": null,
-            "Id": "q_bfa51925f7284d4b790c08df26de375d",
-            "Name": "Trinity Barcia",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Lake Country Church",
-            "City": "Waterloo",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Calvary Chapel - Garrett",
-            "YearsQuizzing": null,
-            "Id": "q_02daa25a3b0d4a8278e408df26de375d",
-            "Name": "Tripp Burns",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Calvary Chapel",
-            "City": "Seneca Falls",
-            "State": "NY",
-            "Scores": null,
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
-            "TeamName": "Calvary Chapel - Enoch",
-            "YearsQuizzing": null,
-            "Id": "q_7ff7727d97a54ae7c35708dc4dd60d93",
-            "Name": "Tristan Torrey",
-            "ChurchId": "b5533017-3ac1-4d1e-a18f-1cdef6753157",
-            "ChurchName": "Calvary Chapel",
-            "City": "Seneca Falls",
-            "State": "NY",
-            "Scores": null,
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 10,
+              "Rounds": 1,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 10.0,
+              "AverageCorrect": 1.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 1,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
             "Matches": null,
             "CurrentMatchId": null
           }
         ],
-        "RankedQuizzers": null,
-        "QuizzerFootnotes": null,
+        "RankedQuizzers": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "QuizzerFootnotes": [],
         "MeetNames": null,
         "Rooms": [
           {
@@ -1380,20 +1380,20 @@
             "Name": "1",
             "Matches": [
               {
-                "CurrentQuestion": null,
+                "CurrentQuestion": 21,
                 "LinkedMeet": null,
                 "Team1": 2,
                 "Team2": 5,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
-                "State": "NotStarted",
+                "State": "InProgress",
                 "Blockers": null
               },
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 4,
-                "Team2": 0,
+                "Team1": 0,
+                "Team2": 4,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -1402,8 +1402,8 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 6,
-                "Team2": 7,
+                "Team1": 7,
+                "Team2": 6,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -1412,8 +1412,8 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 4,
-                "Team2": 3,
+                "Team1": 3,
+                "Team2": 4,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -1422,8 +1422,8 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 6,
-                "Team2": 1,
+                "Team1": 1,
+                "Team2": 6,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -1456,13 +1456,13 @@
             "Name": "2",
             "Matches": [
               {
-                "CurrentQuestion": null,
+                "CurrentQuestion": 2,
                 "LinkedMeet": null,
                 "Team1": 7,
                 "Team2": 1,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
-                "State": "NotStarted",
+                "State": "InProgress",
                 "Blockers": null
               },
               {
@@ -1508,8 +1508,8 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 4,
-                "Team2": 5,
+                "Team1": 5,
+                "Team2": 4,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -1532,13 +1532,13 @@
             "Name": "3",
             "Matches": [
               {
-                "CurrentQuestion": null,
+                "CurrentQuestion": 3,
                 "LinkedMeet": null,
                 "Team1": 0,
                 "Team2": 3,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
-                "State": "NotStarted",
+                "State": "InProgress",
                 "Blockers": null
               },
               {
@@ -1554,8 +1554,8 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 4,
-                "Team2": 1,
+                "Team1": 1,
+                "Team2": 4,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -1584,8 +1584,8 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 6,
-                "Team2": 3,
+                "Team1": 3,
+                "Team2": 6,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -1594,8 +1594,8 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 4,
-                "Team2": 2,
+                "Team1": 2,
+                "Team2": 4,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -1610,11 +1610,11 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 4,
-                "Team2": 6,
+                "Team1": 6,
+                "Team2": 4,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
-                "State": "NotStarted",
+                "State": "Completed",
                 "Blockers": null
               },
               {
@@ -1625,7 +1625,22 @@
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
-                "Blockers": null
+                "Blockers": [
+                  {
+                    "RoomId": 3,
+                    "Match": 0,
+                    "Team": 3,
+                    "State": "InProgress",
+                    "CurrentQuestion": 3
+                  },
+                  {
+                    "RoomId": 2,
+                    "Match": 0,
+                    "Team": 1,
+                    "State": "InProgress",
+                    "CurrentQuestion": 2
+                  }
+                ]
               },
               {
                 "CurrentQuestion": null,
@@ -1640,8 +1655,8 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 6,
-                "Team2": 5,
+                "Team1": 5,
+                "Team2": 6,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -1650,8 +1665,8 @@
               {
                 "CurrentQuestion": null,
                 "LinkedMeet": null,
-                "Team1": 4,
-                "Team2": 7,
+                "Team1": 7,
+                "Team2": 4,
                 "Quizzers": null,
                 "RankedTeamsOrQuizzers": null,
                 "State": "NotStarted",
@@ -1680,10 +1695,10 @@
             ]
           }
         ],
-        "TeamRankingLabel": null,
-        "TeamRankingAwardsLabel": null,
-        "QuizzerRankingLabel": null,
-        "QuizzerRankingAwardsLabel": null,
+        "TeamRankingLabel": "Ranked by win/loss record. 2-way ties broken by head-to-head matches and 3+-way ties broken by points.",
+        "TeamRankingAwardsLabel": "Excellence",
+        "QuizzerRankingLabel": "Ranked by average points, then by total quiz outs.",
+        "QuizzerRankingAwardsLabel": "Excellence",
         "Matches": [
           {
             "Id": 1,
@@ -1728,9 +1743,9 @@
             "RegularQuestionStats": null
           }
         ],
-        "HasRoomCompletionMismatch": false,
+        "HasRoomCompletionMismatch": true,
         "HasScoringCompleted": false,
-        "ScoringProgressMessage": "",
+        "ScoringProgressMessage": "0 of 7 Match(es) Done, +1 by some Room(s)",
         "HasRoomCompletionMismatchForCombined": false,
         "HasScoringCompletedForCombined": false,
         "ScoringProgressMessageForCombined": null,
@@ -1769,5 +1784,5 @@
       }
     }
   ],
-  "Freshness": "2026-12-05T00:25:01.260282+00:00"
+  "Freshness": "2026-12-05T14:59:43.81994+00:00"
 }
