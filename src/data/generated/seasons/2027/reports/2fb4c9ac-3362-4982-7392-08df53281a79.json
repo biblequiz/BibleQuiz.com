@@ -1,0 +1,713 @@
+{
+  "EventName": "2026-27 TBQ XP5 Season to date Meet 2",
+  "DatabaseNames": {},
+  "Report": {
+    "Meets": [
+      {
+        "DatabaseId": "00000000-0000-0000-0000-000000000002",
+        "MeetId": 1,
+        "CombinedName": null,
+        "HasLinkedMeets": false,
+        "HasQuestionStats": false,
+        "Name": "2026-27 TBQ XP5 Season to date Meet 2",
+        "LastUpdated": "12/5/26 11:44 PM",
+        "DatabaseLastUpdated": "2026-12-01T20:59:48.1508001+00:00",
+        "CompetitionType": "TBQ",
+        "IsIndividualCompetition": false,
+        "Teams": [
+          {
+            "CoachName": "Ruth Harris",
+            "Quizzers": [
+              0,
+              4,
+              5
+            ],
+            "Id": "t_87cb943adf9e4e94a26fb7227fc9041b",
+            "Name": "2000 Fully Sane Locusts",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "Wins": 4,
+              "Losses": 2,
+              "WinPercentage": 33,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 590,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                null,
+                590
+              ],
+              "AveragePoints": 49.2,
+              "AverageCorrect": 3.3,
+              "QuizOuts": 4,
+              "QuestionCorrectPercentage": 89,
+              "Correct10s": 24,
+              "Correct20s": 13,
+              "Correct30s": 2,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Ruth Harris",
+            "Quizzers": [],
+            "Id": "t_10b4dce8124a4d498d7ad615b64030f8",
+            "Name": "2000 Fully Sane Locusts",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "Wins": 3,
+              "Losses": 3,
+              "WinPercentage": 25,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 600,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                600,
+                null
+              ],
+              "AveragePoints": 50.0,
+              "AverageCorrect": 2.5,
+              "QuizOuts": 4,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 15,
+              "Correct20s": 8,
+              "Correct30s": 7,
+              "FootnoteIndex": 1
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Sean Lebida",
+            "Quizzers": [
+              7,
+              9
+            ],
+            "Id": "t_17e0ff8f50c14cd4af1e7b16a3b0fad3",
+            "Name": "Amazing Apostles",
+            "ChurchId": "ed4b0e7e-73d5-4ab4-5db0-08de251cd1e5",
+            "ChurchName": "The Rock Church",
+            "City": "Scarborough",
+            "State": "ME",
+            "Scores": {
+              "Wins": 3,
+              "Losses": 3,
+              "WinPercentage": 25,
+              "Rank": 6,
+              "IsTie": false,
+              "TotalPoints": 560,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                null,
+                560
+              ],
+              "AveragePoints": 46.7,
+              "AverageCorrect": 2.9,
+              "QuizOuts": 5,
+              "QuestionCorrectPercentage": 88,
+              "Correct10s": 19,
+              "Correct20s": 15,
+              "Correct30s": 1,
+              "FootnoteIndex": 1
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Sean Lebida",
+            "Quizzers": [],
+            "Id": "t_ee2294c1f6644d93bb8594bb71c31f36",
+            "Name": "Amazing Apostles",
+            "ChurchId": "ed4b0e7e-73d5-4ab4-5db0-08de251cd1e5",
+            "ChurchName": "The Rock Church",
+            "City": "Scarborough",
+            "State": "ME",
+            "Scores": {
+              "Wins": 2,
+              "Losses": 4,
+              "WinPercentage": 17,
+              "Rank": 7,
+              "IsTie": false,
+              "TotalPoints": 470,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                470,
+                null
+              ],
+              "AveragePoints": 39.2,
+              "AverageCorrect": 2.6,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 91,
+              "Correct10s": 19,
+              "Correct20s": 12,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": null,
+            "Quizzers": [
+              1,
+              2,
+              3
+            ],
+            "Id": "t_f7bfbe609daa403da5abd2bd9ff26f3a",
+            "Name": "Jordaan Rivah",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "Wins": 0,
+              "Losses": 6,
+              "WinPercentage": 0,
+              "Rank": 8,
+              "IsTie": false,
+              "TotalPoints": 155,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                null,
+                155
+              ],
+              "AveragePoints": 12.9,
+              "AverageCorrect": 1.1,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 76,
+              "Correct10s": 8,
+              "Correct20s": 5,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": null,
+            "Quizzers": [],
+            "Id": "t_6d0ef7fc23e24c9680989b7b13ad283f",
+            "Name": "Jordaan Rivah",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "Wins": 4,
+              "Losses": 2,
+              "WinPercentage": 33,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 780,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                780,
+                null
+              ],
+              "AveragePoints": 65.0,
+              "AverageCorrect": 3.5,
+              "QuizOuts": 6,
+              "QuestionCorrectPercentage": 88,
+              "Correct10s": 19,
+              "Correct20s": 17,
+              "Correct30s": 6,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Holly Lebida",
+            "Quizzers": [
+              6,
+              8,
+              10
+            ],
+            "Id": "t_c229e5c553be409e8aa94cdd175b3da6",
+            "Name": "Rock Solid",
+            "ChurchId": "ed4b0e7e-73d5-4ab4-5db0-08de251cd1e5",
+            "ChurchName": "The Rock Church",
+            "City": "Scarborough",
+            "State": "ME",
+            "Scores": {
+              "Wins": 5,
+              "Losses": 1,
+              "WinPercentage": 42,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 550,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                null,
+                550
+              ],
+              "AveragePoints": 45.8,
+              "AverageCorrect": 3.0,
+              "QuizOuts": 2,
+              "QuestionCorrectPercentage": 92,
+              "Correct10s": 18,
+              "Correct20s": 17,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Holly Lebida",
+            "Quizzers": [],
+            "Id": "t_ca11b10f674344fc9f45a3b279ab87b7",
+            "Name": "Rock Solid",
+            "ChurchId": "ed4b0e7e-73d5-4ab4-5db0-08de251cd1e5",
+            "ChurchName": "The Rock Church",
+            "City": "Scarborough",
+            "State": "ME",
+            "Scores": {
+              "Wins": 3,
+              "Losses": 3,
+              "WinPercentage": 25,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 595,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                595,
+                null
+              ],
+              "AveragePoints": 49.6,
+              "AverageCorrect": 3.3,
+              "QuizOuts": 4,
+              "QuestionCorrectPercentage": 83,
+              "Correct10s": 23,
+              "Correct20s": 15,
+              "Correct30s": 2,
+              "FootnoteIndex": 1
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedTeams": [
+          6,
+          5,
+          0,
+          1,
+          7,
+          2,
+          3,
+          4
+        ],
+        "TeamFootnotes": [
+          {
+            "Symbol": "*",
+            "Text": "Tie couldn't be broken by tie breaking rules."
+          },
+          {
+            "Symbol": "**",
+            "Text": "Tie broken by comparing total points of each team."
+          }
+        ],
+        "Quizzers": [
+          {
+            "TeamName": "2000 Fully Sane Locusts",
+            "YearsQuizzing": null,
+            "Id": "q_d2fe5bfb0e424bd491f408de2462bbf7",
+            "Name": "Abraham Jackson",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 11,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                null,
+                0
+              ],
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Jordaan Rivah",
+            "YearsQuizzing": null,
+            "Id": "q_bbc9baaaf1d24717d6a608df21f76ae1",
+            "Name": "Addison Perry",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": null,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 680,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                680,
+                0
+              ],
+              "AveragePoints": 56.7,
+              "AverageCorrect": 2.5,
+              "QuizOuts": 6,
+              "QuestionCorrectPercentage": 94,
+              "Correct10s": 8,
+              "Correct20s": 16,
+              "Correct30s": 6,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Jordaan Rivah",
+            "YearsQuizzing": null,
+            "Id": "q_ad93605c99ea458c920b08de2462bbf7",
+            "Name": "Braylea Guptil",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": null,
+              "Rank": 7,
+              "IsTie": false,
+              "TotalPoints": 245,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                90,
+                155
+              ],
+              "AveragePoints": 20.4,
+              "AverageCorrect": 2.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 75,
+              "Correct10s": 18,
+              "Correct20s": 6,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Jordaan Rivah",
+            "YearsQuizzing": null,
+            "Id": "q_d3b23fd465a44ec7b0cb08de251e06b1",
+            "Name": "Edythe Little",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": null,
+              "Rank": 10,
+              "IsTie": false,
+              "TotalPoints": 10,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                10,
+                0
+              ],
+              "AveragePoints": 0.8,
+              "AverageCorrect": 0.1,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 1,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "2000 Fully Sane Locusts",
+            "YearsQuizzing": null,
+            "Id": "q_ba5488575cc4417db05e08de251e06b1",
+            "Name": "Emmie Godbout",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": null,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 950,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                540,
+                410
+              ],
+              "AveragePoints": 79.2,
+              "AverageCorrect": 4.3,
+              "QuizOuts": 7,
+              "QuestionCorrectPercentage": 91,
+              "Correct10s": 25,
+              "Correct20s": 17,
+              "Correct30s": 9,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "2000 Fully Sane Locusts",
+            "YearsQuizzing": null,
+            "Id": "q_404ed216f4a74190b05808de251e06b1",
+            "Name": "Jonathan Lewis",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": null,
+              "Rank": 8,
+              "IsTie": false,
+              "TotalPoints": 240,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                60,
+                180
+              ],
+              "AveragePoints": 20.0,
+              "AverageCorrect": 1.5,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 14,
+              "Correct20s": 4,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Rock Solid",
+            "YearsQuizzing": null,
+            "Id": "q_3d9966cbbb364bf2b0fd08de251e06b1",
+            "Name": "Kylee Lebida",
+            "ChurchId": "ed4b0e7e-73d5-4ab4-5db0-08de251cd1e5",
+            "ChurchName": "The Rock Church",
+            "City": "Scarborough",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": null,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 515,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                330,
+                185
+              ],
+              "AveragePoints": 42.9,
+              "AverageCorrect": 2.9,
+              "QuizOuts": 2,
+              "QuestionCorrectPercentage": 90,
+              "Correct10s": 19,
+              "Correct20s": 15,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Amazing Apostles",
+            "YearsQuizzing": null,
+            "Id": "q_31031479369b4f92b0e908de251e06b1",
+            "Name": "Quinton Rosner",
+            "ChurchId": "ed4b0e7e-73d5-4ab4-5db0-08de251cd1e5",
+            "ChurchName": "The Rock Church",
+            "City": "Scarborough",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": null,
+              "Rank": 6,
+              "IsTie": false,
+              "TotalPoints": 275,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                205,
+                70
+              ],
+              "AveragePoints": 22.9,
+              "AverageCorrect": 1.6,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 95,
+              "Correct10s": 12,
+              "Correct20s": 7,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Rock Solid",
+            "YearsQuizzing": null,
+            "Id": "q_29af8195d51b42bf928008de2462bbf7",
+            "Name": "Rayannah Rosner",
+            "ChurchId": "ed4b0e7e-73d5-4ab4-5db0-08de251cd1e5",
+            "ChurchName": "The Rock Church",
+            "City": "Scarborough",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": null,
+              "Rank": 9,
+              "IsTie": false,
+              "TotalPoints": 30,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                30,
+                0
+              ],
+              "AveragePoints": 2.5,
+              "AverageCorrect": 0.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 1,
+              "Correct20s": 1,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Amazing Apostles",
+            "YearsQuizzing": null,
+            "Id": "q_bdf9ae7e63fc4fcdb0f008de251e06b1",
+            "Name": "Samuel Nelson",
+            "ChurchId": "ed4b0e7e-73d5-4ab4-5db0-08de251cd1e5",
+            "ChurchName": "The Rock Church",
+            "City": "Scarborough",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": null,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 755,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                265,
+                490
+              ],
+              "AveragePoints": 62.9,
+              "AverageCorrect": 3.9,
+              "QuizOuts": 7,
+              "QuestionCorrectPercentage": 87,
+              "Correct10s": 26,
+              "Correct20s": 20,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Rock Solid",
+            "YearsQuizzing": null,
+            "Id": "q_f7b6cd33f332431bb10908de251e06b1",
+            "Name": "Zayka Nelson",
+            "ChurchId": "ed4b0e7e-73d5-4ab4-5db0-08de251cd1e5",
+            "ChurchName": "The Rock Church",
+            "City": "Scarborough",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": null,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 600,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                235,
+                365
+              ],
+              "AveragePoints": 50.0,
+              "AverageCorrect": 3.3,
+              "QuizOuts": 4,
+              "QuestionCorrectPercentage": 85,
+              "Correct10s": 21,
+              "Correct20s": 16,
+              "Correct30s": 2,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedQuizzers": [
+          4,
+          9,
+          1,
+          10,
+          6,
+          7,
+          2,
+          5,
+          8,
+          3,
+          0
+        ],
+        "QuizzerFootnotes": [],
+        "MeetNames": [
+          "2026-27 Central ME TBQ League Meet 1 (TBQ): XP5 Meet 1",
+          "2026-27 Central ME TBQ League Meet 2 (TBQ): Experience"
+        ],
+        "Rooms": null,
+        "TeamRankingLabel": "Ranked by win percentage. 2-way ties broken by head-to-head matches and 3+-way ties broken by points.. All Averages Calculated with 12 rounds.",
+        "TeamRankingAwardsLabel": "Excellence",
+        "QuizzerRankingLabel": "Ranked by average points, then by total quiz outs.. All Averages Calculated with 12 rounds.",
+        "QuizzerRankingAwardsLabel": "Excellence",
+        "Matches": null,
+        "HasRoomCompletionMismatch": false,
+        "HasScoringCompleted": true,
+        "ScoringProgressMessage": "All Room(s) Reported",
+        "HasRoomCompletionMismatchForCombined": false,
+        "HasScoringCompletedForCombined": false,
+        "ScoringProgressMessageForCombined": null,
+        "ShowYearsQuizzing": false,
+        "IsCombinedReport": true
+      }
+    ]
+  },
+  "MeetDisplay": [
+    {
+      "Teams": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      },
+      "Quizzers": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      }
+    }
+  ],
+  "Freshness": "2026-12-05T23:44:41.7229628+00:00"
+}
