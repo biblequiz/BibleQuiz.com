@@ -1,0 +1,1596 @@
+{
+  "EventName": "Kentucky TBQ League #2",
+  "DatabaseNames": {
+    "2ab2aed6-7385-4847-acf5-25211225161d": "League 2"
+  },
+  "Report": {
+    "Meets": [
+      {
+        "DatabaseId": "2ab2aed6-7385-4847-acf5-25211225161d",
+        "MeetId": 1,
+        "CombinedName": null,
+        "HasLinkedMeets": false,
+        "HasQuestionStats": false,
+        "Name": "Contender/XP5",
+        "LastUpdated": "12/5/26 6:23 PM",
+        "DatabaseLastUpdated": "2026-12-05T03:23:54.5275467+00:00",
+        "CompetitionType": "TBQ",
+        "IsIndividualCompetition": false,
+        "Teams": [
+          {
+            "CoachName": null,
+            "Quizzers": [
+              0,
+              8,
+              14
+            ],
+            "Id": "t_2ab2aed673854847acf525211225161d_3",
+            "Name": "Be Salty",
+            "ChurchId": "e32ff651-b9f5-40fc-bf50-55e5d7aa7529",
+            "ChurchName": "Trinity Assembly of God, Georgetown",
+            "City": "Georgetown",
+            "State": "KY",
+            "Scores": {
+              "Wins": 5,
+              "Losses": 1,
+              "WinPercentage": 83,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 1125,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 187.5,
+              "AverageCorrect": 8.8,
+              "QuizOuts": 7,
+              "QuestionCorrectPercentage": 87,
+              "Correct10s": 18,
+              "Correct20s": 19,
+              "Correct30s": 16,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 205,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              null,
+              {
+                "Result": "W",
+                "Score": 165,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 175,
+                "OtherTeam": 1,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 165,
+                "OtherTeam": 6,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 255,
+                "OtherTeam": 5,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 160,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": null,
+            "Quizzers": [
+              2,
+              6,
+              10
+            ],
+            "Id": "t_2ab2aed673854847acf525211225161d_5",
+            "Name": "Much Commotion",
+            "ChurchId": "e32ff651-b9f5-40fc-bf50-55e5d7aa7529",
+            "ChurchName": "Trinity Assembly of God, Georgetown",
+            "City": "Georgetown",
+            "State": "KY",
+            "Scores": {
+              "Wins": 2,
+              "Losses": 4,
+              "WinPercentage": 33,
+              "Rank": 6,
+              "IsTie": false,
+              "TotalPoints": 420,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 70.0,
+              "AverageCorrect": 4.8,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 73,
+              "Correct10s": 10,
+              "Correct20s": 19,
+              "Correct30s": 0,
+              "FootnoteIndex": 1
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 85,
+                "OtherTeam": 4,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 70,
+                "OtherTeam": 6,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 5,
+                "OtherTeam": 5,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 130,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              null,
+              {
+                "Result": "L",
+                "Score": 80,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": null,
+            "Quizzers": [
+              15,
+              16,
+              20
+            ],
+            "Id": "t_2ab2aed673854847acf525211225161d_1",
+            "Name": "Not Listening",
+            "ChurchId": "b63a23a9-ce54-4f79-86e2-8209ab9bd3dc",
+            "ChurchName": "King's Way Assembly of God",
+            "City": "Versailles",
+            "State": "KY",
+            "Scores": {
+              "Wins": 4,
+              "Losses": 2,
+              "WinPercentage": 67,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 700,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 116.7,
+              "AverageCorrect": 8.2,
+              "QuizOuts": 6,
+              "QuestionCorrectPercentage": 82,
+              "Correct10s": 31,
+              "Correct20s": 16,
+              "Correct30s": 2,
+              "FootnoteIndex": 0
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 115,
+                "OtherTeam": 4,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 120,
+                "OtherTeam": 6,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              null,
+              {
+                "Result": "W",
+                "Score": 130,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 120,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 125,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": null,
+            "Quizzers": [
+              5,
+              17,
+              19
+            ],
+            "Id": "t_2ab2aed673854847acf525211225161d_7",
+            "Name": "Peoples Church",
+            "ChurchId": "4b6ae6aa-90aa-46f8-5f7a-08df50eff5a0",
+            "ChurchName": "Peoples Church",
+            "City": "City",
+            "State": "KY",
+            "Scores": {
+              "Wins": 0,
+              "Losses": 6,
+              "WinPercentage": 0,
+              "Rank": 7,
+              "IsTie": false,
+              "TotalPoints": 320,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 53.3,
+              "AverageCorrect": 5.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 75,
+              "Correct10s": 20,
+              "Correct20s": 10,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 15,
+                "OtherTeam": 6,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              null,
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 4,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 65,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 70,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 70,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": null,
+            "Quizzers": [
+              1,
+              4,
+              12
+            ],
+            "Id": "t_2ab2aed673854847acf525211225161d_4",
+            "Name": "Stay Lit",
+            "ChurchId": "e32ff651-b9f5-40fc-bf50-55e5d7aa7529",
+            "ChurchName": "Trinity Assembly of God, Georgetown",
+            "City": "Georgetown",
+            "State": "KY",
+            "Scores": {
+              "Wins": 4,
+              "Losses": 2,
+              "WinPercentage": 67,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 660,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 110.0,
+              "AverageCorrect": 5.7,
+              "QuizOuts": 5,
+              "QuestionCorrectPercentage": 77,
+              "Correct10s": 7,
+              "Correct20s": 23,
+              "Correct30s": 4,
+              "FootnoteIndex": 0
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 60,
+                "OtherTeam": 1,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 130,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 120,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              null,
+              {
+                "Result": "W",
+                "Score": 135,
+                "OtherTeam": 6,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 125,
+                "OtherTeam": 5,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": null,
+            "Quizzers": [
+              7,
+              11,
+              18
+            ],
+            "Id": "t_2ab2aed673854847acf525211225161d_2",
+            "Name": "Telling Many Stories",
+            "ChurchId": "b63a23a9-ce54-4f79-86e2-8209ab9bd3dc",
+            "ChurchName": "King's Way Assembly of God",
+            "City": "Versailles",
+            "State": "KY",
+            "Scores": {
+              "Wins": 2,
+              "Losses": 4,
+              "WinPercentage": 33,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 360,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 60.0,
+              "AverageCorrect": 4.0,
+              "QuizOuts": 4,
+              "QuestionCorrectPercentage": 69,
+              "Correct10s": 13,
+              "Correct20s": 8,
+              "Correct30s": 3,
+              "FootnoteIndex": 1
+            },
+            "Matches": [
+              null,
+              {
+                "Result": "W",
+                "Score": 85,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 85,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 6,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 15,
+                "OtherTeam": 2,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 5,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 80,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": null,
+            "Quizzers": [
+              3,
+              9,
+              13
+            ],
+            "Id": "t_2ab2aed673854847acf525211225161d_6",
+            "Name": "The nameless ones",
+            "ChurchId": "c1d0b23f-bb38-4564-aacb-6b1ac7f4b669",
+            "ChurchName": "First Assembly of God, Lexington",
+            "City": "Lexington",
+            "State": "KY",
+            "Scores": {
+              "Wins": 4,
+              "Losses": 2,
+              "WinPercentage": 67,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 775,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 129.2,
+              "AverageCorrect": 8.3,
+              "QuizOuts": 6,
+              "QuestionCorrectPercentage": 82,
+              "Correct10s": 25,
+              "Correct20s": 23,
+              "Correct30s": 2,
+              "FootnoteIndex": 0
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 150,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 80,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 85,
+                "OtherTeam": 2,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 175,
+                "OtherTeam": 5,
+                "RoomId": 2,
+                "Room": "2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 170,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 115,
+                "OtherTeam": 4,
+                "RoomId": 3,
+                "Room": "3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              null
+            ],
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedTeams": [
+          0,
+          6,
+          2,
+          4,
+          5,
+          1,
+          3
+        ],
+        "TeamFootnotes": [
+          {
+            "Symbol": "*",
+            "Text": "Tie broken by comparing total points of each team."
+          },
+          {
+            "Symbol": "**",
+            "Text": "Tie broken by head-to-head record of teams."
+          }
+        ],
+        "Quizzers": [
+          {
+            "TeamName": "Be Salty",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_20",
+            "Name": "Amariah Galliers",
+            "ChurchId": "e32ff651-b9f5-40fc-bf50-55e5d7aa7529",
+            "ChurchName": "Trinity Assembly of God, Georgetown",
+            "City": "Georgetown",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 150,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 865,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 144.2,
+              "AverageCorrect": 5.0,
+              "QuizOuts": 6,
+              "QuestionCorrectPercentage": 97,
+              "Correct10s": 0,
+              "Correct20s": 14,
+              "Correct30s": 16,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Stay Lit",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_31",
+            "Name": "Breese Brookshire",
+            "ChurchId": "e32ff651-b9f5-40fc-bf50-55e5d7aa7529",
+            "ChurchName": "Trinity Assembly of God, Georgetown",
+            "City": "Georgetown",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 20,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Much Commotion",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_40",
+            "Name": "Bryson Brookshire",
+            "ChurchId": "e32ff651-b9f5-40fc-bf50-55e5d7aa7529",
+            "ChurchName": "Trinity Assembly of God, Georgetown",
+            "City": "Georgetown",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 18,
+              "IsTie": false,
+              "TotalPoints": 10,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 1.7,
+              "AverageCorrect": 0.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 1,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "The nameless ones",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_48",
+            "Name": "Croston McCracken",
+            "ChurchId": "c1d0b23f-bb38-4564-aacb-6b1ac7f4b669",
+            "ChurchName": "First Assembly of God, Lexington",
+            "City": "Lexington",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 120,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 555,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 92.5,
+              "AverageCorrect": 4.8,
+              "QuizOuts": 5,
+              "QuestionCorrectPercentage": 81,
+              "Correct10s": 7,
+              "Correct20s": 20,
+              "Correct30s": 2,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Stay Lit",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_30",
+            "Name": "Daima Mashibe",
+            "ChurchId": "e32ff651-b9f5-40fc-bf50-55e5d7aa7529",
+            "ChurchName": "Trinity Assembly of God, Georgetown",
+            "City": "Georgetown",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 13,
+              "IsTie": false,
+              "TotalPoints": 35,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 5.8,
+              "AverageCorrect": 0.8,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 63,
+              "Correct10s": 5,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Peoples Church",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_56",
+            "Name": "Elnatha Mendaye",
+            "ChurchId": "4b6ae6aa-90aa-46f8-5f7a-08df50eff5a0",
+            "ChurchName": "Peoples Church",
+            "City": "City",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 35,
+              "Rank": 10,
+              "IsTie": false,
+              "TotalPoints": 145,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 24.2,
+              "AverageCorrect": 2.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 75,
+              "Correct10s": 6,
+              "Correct20s": 6,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Much Commotion",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_38",
+            "Name": "Enzi Mashibe",
+            "ChurchId": "e32ff651-b9f5-40fc-bf50-55e5d7aa7529",
+            "ChurchName": "Trinity Assembly of God, Georgetown",
+            "City": "Georgetown",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 20,
+              "Rank": 15,
+              "IsTie": false,
+              "TotalPoints": 30,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 5.0,
+              "AverageCorrect": 0.8,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 63,
+              "Correct10s": 5,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Telling Many Stories",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_11",
+            "Name": "Hannah Clifton",
+            "ChurchId": "b63a23a9-ce54-4f79-86e2-8209ab9bd3dc",
+            "ChurchName": "King's Way Assembly of God",
+            "City": "Versailles",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 19,
+              "IsTie": false,
+              "TotalPoints": 5,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.8,
+              "AverageCorrect": 0.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 50,
+              "Correct10s": 1,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Be Salty",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_21",
+            "Name": "Himaya Mashibe",
+            "ChurchId": "e32ff651-b9f5-40fc-bf50-55e5d7aa7529",
+            "ChurchName": "Trinity Assembly of God, Georgetown",
+            "City": "Georgetown",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 20,
+              "Rank": 13,
+              "IsTie": true,
+              "TotalPoints": 35,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 5.8,
+              "AverageCorrect": 0.8,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 63,
+              "Correct10s": 5,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "The nameless ones",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_47",
+            "Name": "Isaac Lin",
+            "ChurchId": "c1d0b23f-bb38-4564-aacb-6b1ac7f4b669",
+            "ChurchName": "First Assembly of God, Lexington",
+            "City": "Lexington",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 65,
+              "Rank": 9,
+              "IsTie": false,
+              "TotalPoints": 200,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 33.3,
+              "AverageCorrect": 3.2,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 83,
+              "Correct10s": 16,
+              "Correct20s": 3,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Much Commotion",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_39",
+            "Name": "Landon Cobble",
+            "ChurchId": "e32ff651-b9f5-40fc-bf50-55e5d7aa7529",
+            "ChurchName": "Trinity Assembly of God, Georgetown",
+            "City": "Georgetown",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 120,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 380,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 63.3,
+              "AverageCorrect": 3.8,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 74,
+              "Correct10s": 4,
+              "Correct20s": 19,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Telling Many Stories",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_13",
+            "Name": "Luci Mjos",
+            "ChurchId": "b63a23a9-ce54-4f79-86e2-8209ab9bd3dc",
+            "ChurchName": "King's Way Assembly of God",
+            "City": "Versailles",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 20,
+              "IsTie": true,
+              "TotalPoints": 0,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Stay Lit",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_29",
+            "Name": "Madelyn Galliers",
+            "ChurchId": "e32ff651-b9f5-40fc-bf50-55e5d7aa7529",
+            "ChurchName": "Trinity Assembly of God, Georgetown",
+            "City": "Georgetown",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 130,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 625,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 104.2,
+              "AverageCorrect": 4.8,
+              "QuizOuts": 5,
+              "QuestionCorrectPercentage": 81,
+              "Correct10s": 2,
+              "Correct20s": 23,
+              "Correct30s": 4,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "The nameless ones",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_49",
+            "Name": "Mathias Tegenaw",
+            "ChurchId": "c1d0b23f-bb38-4564-aacb-6b1ac7f4b669",
+            "ChurchName": "First Assembly of God, Lexington",
+            "City": "Lexington",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 16,
+              "IsTie": false,
+              "TotalPoints": 20,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 3.3,
+              "AverageCorrect": 0.3,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 2,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Be Salty",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_23",
+            "Name": "Nathaniel Joseph",
+            "ChurchId": "e32ff651-b9f5-40fc-bf50-55e5d7aa7529",
+            "ChurchName": "Trinity Assembly of God, Georgetown",
+            "City": "Georgetown",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 90,
+              "Rank": 8,
+              "IsTie": false,
+              "TotalPoints": 225,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 37.5,
+              "AverageCorrect": 3.0,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 82,
+              "Correct10s": 13,
+              "Correct20s": 5,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Not Listening",
+            "YearsQuizzing": null,
+            "Id": "q_85be77c94fbc4c7df2dd08ddff6180fc",
+            "Name": "Nathaniel Self",
+            "ChurchId": "b63a23a9-ce54-4f79-86e2-8209ab9bd3dc",
+            "ChurchName": "King's Way Assembly of God",
+            "City": "Versailles",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 90,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 410,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 68.3,
+              "AverageCorrect": 4.8,
+              "QuizOuts": 5,
+              "QuestionCorrectPercentage": 74,
+              "Correct10s": 18,
+              "Correct20s": 10,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Not Listening",
+            "YearsQuizzing": null,
+            "Id": "q_68a6822854724f4482cb08df342f443e",
+            "Name": "Riley Baker",
+            "ChurchId": "b63a23a9-ce54-4f79-86e2-8209ab9bd3dc",
+            "ChurchName": "King's Way Assembly of God",
+            "City": "Versailles",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 90,
+              "Rank": 7,
+              "IsTie": false,
+              "TotalPoints": 270,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 45.0,
+              "AverageCorrect": 3.0,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 95,
+              "Correct10s": 11,
+              "Correct20s": 6,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Peoples Church",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_58",
+            "Name": "Samuel Besera",
+            "ChurchId": "4b6ae6aa-90aa-46f8-5f7a-08df50eff5a0",
+            "ChurchName": "Peoples Church",
+            "City": "City",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 30,
+              "Rank": 12,
+              "IsTie": false,
+              "TotalPoints": 60,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 10.0,
+              "AverageCorrect": 1.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 86,
+              "Correct10s": 5,
+              "Correct20s": 1,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Telling Many Stories",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_12",
+            "Name": "Violet Self",
+            "ChurchId": "b63a23a9-ce54-4f79-86e2-8209ab9bd3dc",
+            "ChurchName": "King's Way Assembly of God",
+            "City": "Versailles",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 90,
+              "Rank": 6,
+              "IsTie": false,
+              "TotalPoints": 355,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 59.2,
+              "AverageCorrect": 3.8,
+              "QuizOuts": 4,
+              "QuestionCorrectPercentage": 70,
+              "Correct10s": 12,
+              "Correct20s": 8,
+              "Correct30s": 3,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Peoples Church",
+            "YearsQuizzing": null,
+            "Id": "q_2ab2aed673854847acf525211225161d_57",
+            "Name": "Yoel Mendaye",
+            "ChurchId": "4b6ae6aa-90aa-46f8-5f7a-08df50eff5a0",
+            "ChurchName": "Peoples Church",
+            "City": "City",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 45,
+              "Rank": 11,
+              "IsTie": false,
+              "TotalPoints": 115,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 19.2,
+              "AverageCorrect": 2.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 71,
+              "Correct10s": 9,
+              "Correct20s": 3,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Not Listening",
+            "YearsQuizzing": null,
+            "Id": "q_3128dd9187e64cc075ab08de08e1689b",
+            "Name": "Zac Clifton",
+            "ChurchId": "b63a23a9-ce54-4f79-86e2-8209ab9bd3dc",
+            "ChurchName": "King's Way Assembly of God",
+            "City": "Versailles",
+            "State": "KY",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 16,
+              "IsTie": true,
+              "TotalPoints": 20,
+              "Rounds": 6,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 3.3,
+              "AverageCorrect": 0.3,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 2,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedQuizzers": [
+          0,
+          12,
+          3,
+          15,
+          10,
+          18,
+          16,
+          14,
+          9,
+          5,
+          19,
+          17,
+          4,
+          8,
+          6,
+          13,
+          20,
+          2,
+          7,
+          1,
+          11
+        ],
+        "QuizzerFootnotes": [
+          {
+            "Symbol": "*",
+            "Text": "Tie couldn't be broken by tie breaking rules."
+          }
+        ],
+        "MeetNames": null,
+        "Rooms": [
+          {
+            "RoomId": 1,
+            "Name": "1",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 6,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 5,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 4,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              }
+            ]
+          },
+          {
+            "RoomId": 2,
+            "Name": "2",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 6,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 6,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 4,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              }
+            ]
+          },
+          {
+            "RoomId": 3,
+            "Name": "3",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 4,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 5,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 6,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 6,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              }
+            ]
+          }
+        ],
+        "TeamRankingLabel": "Ranked by win/loss record. 2-way ties broken by head-to-head matches and 3+-way ties broken by points.",
+        "TeamRankingAwardsLabel": "Excellence",
+        "QuizzerRankingLabel": "Ranked by average points, then by total quiz outs.",
+        "QuizzerRankingAwardsLabel": "Excellence",
+        "Matches": [
+          {
+            "Id": 1,
+            "MatchTime": null,
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 2,
+            "MatchTime": null,
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 3,
+            "MatchTime": null,
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 4,
+            "MatchTime": null,
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 5,
+            "MatchTime": null,
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 6,
+            "MatchTime": null,
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 7,
+            "MatchTime": null,
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          }
+        ],
+        "HasRoomCompletionMismatch": false,
+        "HasScoringCompleted": true,
+        "ScoringProgressMessage": "All Room(s) Reported",
+        "HasRoomCompletionMismatchForCombined": false,
+        "HasScoringCompletedForCombined": false,
+        "ScoringProgressMessageForCombined": null,
+        "ShowYearsQuizzing": false,
+        "IsCombinedReport": false
+      }
+    ]
+  },
+  "MeetDisplay": [
+    {
+      "Teams": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      },
+      "Quizzers": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      }
+    }
+  ],
+  "Freshness": "2026-12-05T18:23:31.6381577+00:00"
+}
