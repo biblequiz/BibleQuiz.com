@@ -1,6 +1,5 @@
 {
   "EventName": "2026-27 WI/NM District EauClaire Teams Combined",
-  "Description": "November and December",
   "DatabaseNames": {},
   "Report": {
     "Meets": [
@@ -18,7 +17,10 @@
         "Teams": [
           {
             "CoachName": "Dave Thomassen",
-            "Quizzers": [],
+            "Quizzers": [
+              6,
+              7
+            ],
             "Id": "t_686d8526bf414b55bf37559e4c07235f",
             "Name": "Dallas Bible Bears",
             "ChurchId": "ede96cec-4edf-4e94-baef-3ee0d5a81cb0",
@@ -51,7 +53,11 @@
           },
           {
             "CoachName": "Tom Hagen",
-            "Quizzers": [],
+            "Quizzers": [
+              4,
+              9,
+              21
+            ],
             "Id": "t_e9d8cca4aa744a2bb1fbe44c18a557ad",
             "Name": "Eau Claire JVC Trio",
             "ChurchId": "62df0bdd-36f0-4b07-b973-6d5f74410dce",
@@ -84,7 +90,10 @@
           },
           {
             "CoachName": "Jeff Rapp",
-            "Quizzers": [],
+            "Quizzers": [
+              0,
+              3
+            ],
             "Id": "t_6669a6785ccf4f28931c96249c0cb47c",
             "Name": "New Richmond \"Team Winning\"",
             "ChurchId": "78230ef8-e9c7-42c3-a3b3-0d64cb199fe0",
@@ -117,7 +126,11 @@
           },
           {
             "CoachName": "Janae Rapp",
-            "Quizzers": [],
+            "Quizzers": [
+              8,
+              12,
+              14
+            ],
             "Id": "t_ab3f2e3cde1d47158d5fb2f6e9c42243",
             "Name": "New Richmond JJH Bible Buzzers",
             "ChurchId": "78230ef8-e9c7-42c3-a3b3-0d64cb199fe0",
@@ -150,7 +163,11 @@
           },
           {
             "CoachName": "Tamara Rapp",
-            "Quizzers": [],
+            "Quizzers": [
+              1,
+              15,
+              17
+            ],
             "Id": "t_47f859067c8343269bc0123d4b71dd6d",
             "Name": "New Richmond RevelAtioN",
             "ChurchId": "78230ef8-e9c7-42c3-a3b3-0d64cb199fe0",
@@ -183,7 +200,11 @@
           },
           {
             "CoachName": null,
-            "Quizzers": [],
+            "Quizzers": [
+              2,
+              19,
+              20
+            ],
             "Id": "t_25b09bffade643d2809d23f5841a8893",
             "Name": "Sparta Storming Scripture Squirrels",
             "ChurchId": "c98724cb-a704-4ae4-a09a-862915dcc448",
@@ -216,7 +237,11 @@
           },
           {
             "CoachName": null,
-            "Quizzers": [],
+            "Quizzers": [
+              5,
+              10,
+              13
+            ],
             "Id": "t_5ff89ec70b37431099fd8a631807de41",
             "Name": "Sparta The 3 Dino Nuggies",
             "ChurchId": "c98724cb-a704-4ae4-a09a-862915dcc448",
@@ -249,7 +274,11 @@
           },
           {
             "CoachName": null,
-            "Quizzers": [],
+            "Quizzers": [
+              11,
+              16,
+              18
+            ],
             "Id": "t_d5681775331246fd8af367bb237b2554",
             "Name": "Sparta The Gospel Group",
             "ChurchId": "c98724cb-a704-4ae4-a09a-862915dcc448",
@@ -297,18 +326,724 @@
             "Text": "Tie couldn't be broken by tie breaking rules."
           }
         ],
-        "Quizzers": null,
-        "RankedQuizzers": null,
-        "QuizzerFootnotes": null,
+        "Quizzers": [
+          {
+            "TeamName": "New Richmond \"Team Winning\"",
+            "YearsQuizzing": 3,
+            "Id": "q_9fb8e4d4ad464ad6699608dcf9adf9a0",
+            "Name": "Alexander Howell",
+            "ChurchId": "78230ef8-e9c7-42c3-a3b3-0d64cb199fe0",
+            "ChurchName": "Cornerstone Assembly of God",
+            "City": "New Richmond",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 110,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 520,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                275,
+                245
+              ],
+              "AveragePoints": 40.0,
+              "AverageCorrect": 2.5,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 86,
+              "Correct10s": 9,
+              "Correct20s": 23,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Richmond RevelAtioN",
+            "YearsQuizzing": 2,
+            "Id": "q_9ce53320108248c71a5b08de1687ad9b",
+            "Name": "Allis Wood",
+            "ChurchId": "78230ef8-e9c7-42c3-a3b3-0d64cb199fe0",
+            "ChurchName": "Cornerstone Assembly of God",
+            "City": "New Richmond",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 50,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 430,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                230,
+                200
+              ],
+              "AveragePoints": 33.1,
+              "AverageCorrect": 3.5,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 92,
+              "Correct10s": 46,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Sparta Storming Scripture Squirrels",
+            "YearsQuizzing": 1,
+            "Id": "q_ce3bc9cc2b834489d43008df379bdde4",
+            "Name": "Anna Amstutz",
+            "ChurchId": "c98724cb-a704-4ae4-a09a-862915dcc448",
+            "ChurchName": "New Life Assembly of God",
+            "City": "Sparta",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 335,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                80,
+                255
+              ],
+              "AveragePoints": 25.8,
+              "AverageCorrect": 2.5,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 97,
+              "Correct10s": 31,
+              "Correct20s": 1,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Richmond \"Team Winning\"",
+            "YearsQuizzing": 1,
+            "Id": "q_625082a374424961d4d408df379bdde4",
+            "Name": "Ashley Buttner",
+            "ChurchId": "78230ef8-e9c7-42c3-a3b3-0d64cb199fe0",
+            "ChurchName": "Cornerstone Assembly of God",
+            "City": "New Richmond",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 50,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 175,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                115,
+                60
+              ],
+              "AveragePoints": 13.5,
+              "AverageCorrect": 1.5,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 80,
+              "Correct10s": 20,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Eau Claire JVC Trio",
+            "YearsQuizzing": 2,
+            "Id": "q_f854e2ce0a804a547cf508de04845ac9",
+            "Name": "Caleb Williams",
+            "ChurchId": "62df0bdd-36f0-4b07-b973-6d5f74410dce",
+            "ChurchName": "West Ridge Church",
+            "City": "Eau Claire",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 110,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 1285,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                605,
+                680
+              ],
+              "AveragePoints": 98.8,
+              "AverageCorrect": 5.9,
+              "QuizOuts": 12,
+              "QuestionCorrectPercentage": 99,
+              "Correct10s": 37,
+              "Correct20s": 40,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Sparta The 3 Dino Nuggies",
+            "YearsQuizzing": 1,
+            "Id": "q_59400a9edb6a4e2081fa08df342f443e",
+            "Name": "Deiken Allard",
+            "ChurchId": "c98724cb-a704-4ae4-a09a-862915dcc448",
+            "ChurchName": "New Life Assembly of God",
+            "City": "Sparta",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 725,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                330,
+                395
+              ],
+              "AveragePoints": 55.8,
+              "AverageCorrect": 5.2,
+              "QuizOuts": 8,
+              "QuestionCorrectPercentage": 91,
+              "Correct10s": 68,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Dallas Bible Bears",
+            "YearsQuizzing": 2,
+            "Id": "q_29d223c566c44308b29508dd1880467e",
+            "Name": "Evelyn Juza",
+            "ChurchId": "ede96cec-4edf-4e94-baef-3ee0d5a81cb0",
+            "ChurchName": "Assembly of God",
+            "City": "Dallas",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 6,
+              "IsTie": false,
+              "TotalPoints": 145,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                75,
+                70
+              ],
+              "AveragePoints": 11.2,
+              "AverageCorrect": 0.8,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 73,
+              "Correct10s": 4,
+              "Correct20s": 7,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Dallas Bible Bears",
+            "YearsQuizzing": 3,
+            "Id": "q_5642729159394874b29608dd1880467e",
+            "Name": "Flory Thomassen",
+            "ChurchId": "ede96cec-4edf-4e94-baef-3ee0d5a81cb0",
+            "ChurchName": "Assembly of God",
+            "City": "Dallas",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 25,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                5,
+                20
+              ],
+              "AveragePoints": 1.9,
+              "AverageCorrect": 0.4,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 63,
+              "Correct10s": 5,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Richmond JJH Bible Buzzers",
+            "YearsQuizzing": 1,
+            "Id": "q_0645fc906c9243c8d4bb08df379bdde4",
+            "Name": "Henry Burlingame",
+            "ChurchId": "78230ef8-e9c7-42c3-a3b3-0d64cb199fe0",
+            "ChurchName": "Cornerstone Assembly of God",
+            "City": "New Richmond",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 460,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                200,
+                260
+              ],
+              "AveragePoints": 35.4,
+              "AverageCorrect": 3.5,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 88,
+              "Correct10s": 46,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Eau Claire JVC Trio",
+            "YearsQuizzing": 5,
+            "Id": "q_951c461d136c4b4f68f708db1c497da3",
+            "Name": "Jack Paulseth",
+            "ChurchId": "62df0bdd-36f0-4b07-b973-6d5f74410dce",
+            "ChurchName": "West Ridge Church",
+            "City": "Eau Claire",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 160,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 1730,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                840,
+                890
+              ],
+              "AveragePoints": 133.1,
+              "AverageCorrect": 5.4,
+              "QuizOuts": 10,
+              "QuestionCorrectPercentage": 90,
+              "Correct10s": 0,
+              "Correct20s": 38,
+              "Correct30s": 32,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Sparta The 3 Dino Nuggies",
+            "YearsQuizzing": 1,
+            "Id": "q_6ca3c07709364fc481ff08df342f443e",
+            "Name": "Jackson Meyer",
+            "ChurchId": "c98724cb-a704-4ae4-a09a-862915dcc448",
+            "ChurchName": "New Life Assembly of God",
+            "City": "Sparta",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 20,
+              "Rank": 9,
+              "IsTie": false,
+              "TotalPoints": -20,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                -20,
+                0
+              ],
+              "AveragePoints": -1.5,
+              "AverageCorrect": 0.3,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 27,
+              "Correct10s": 4,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Sparta The Gospel Group",
+            "YearsQuizzing": 2,
+            "Id": "q_c95872529c7a4d6b7bb408de04845ac9",
+            "Name": "Jade Adams",
+            "ChurchId": "c98724cb-a704-4ae4-a09a-862915dcc448",
+            "ChurchName": "New Life Assembly of God",
+            "City": "Sparta",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 130,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 350,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                10,
+                340
+              ],
+              "AveragePoints": 26.9,
+              "AverageCorrect": 1.6,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 84,
+              "Correct10s": 3,
+              "Correct20s": 18,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Richmond JJH Bible Buzzers",
+            "YearsQuizzing": 3,
+            "Id": "q_8d46c469249d4a78698a08dcf9adf9a0",
+            "Name": "Jeffrey Myer",
+            "ChurchId": "78230ef8-e9c7-42c3-a3b3-0d64cb199fe0",
+            "ChurchName": "Cornerstone Assembly of God",
+            "City": "New Richmond",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 195,
+              "Rounds": 6,
+              "PerMeetTotalPoints": [
+                195,
+                null
+              ],
+              "AveragePoints": 32.5,
+              "AverageCorrect": 2.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 76,
+              "Correct10s": 3,
+              "Correct20s": 10,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Sparta The 3 Dino Nuggies",
+            "YearsQuizzing": 4,
+            "Id": "q_3aeada945f9647493d2c08dbd94ef9ff",
+            "Name": "Jeremiah Helgerson",
+            "ChurchId": "c98724cb-a704-4ae4-a09a-862915dcc448",
+            "ChurchName": "New Life Assembly of God",
+            "City": "Sparta",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 160,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 2015,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                940,
+                1075
+              ],
+              "AveragePoints": 155.0,
+              "AverageCorrect": 6.0,
+              "QuizOuts": 13,
+              "QuestionCorrectPercentage": 99,
+              "Correct10s": 1,
+              "Correct20s": 42,
+              "Correct30s": 35,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Richmond JJH Bible Buzzers",
+            "YearsQuizzing": 1,
+            "Id": "q_1cfbe79329ed484dd4c108df379bdde4",
+            "Name": "Jeremiah Krohn",
+            "ChurchId": "78230ef8-e9c7-42c3-a3b3-0d64cb199fe0",
+            "ChurchName": "Cornerstone Assembly of God",
+            "City": "New Richmond",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 20,
+              "Rank": 8,
+              "IsTie": false,
+              "TotalPoints": 35,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                15,
+                20
+              ],
+              "AveragePoints": 2.7,
+              "AverageCorrect": 0.8,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 50,
+              "Correct10s": 10,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Richmond RevelAtioN",
+            "YearsQuizzing": 1,
+            "Id": "q_98341ab04ce14a37d4a208df379bdde4",
+            "Name": "Nicholas Howell",
+            "ChurchId": "78230ef8-e9c7-42c3-a3b3-0d64cb199fe0",
+            "ChurchName": "Cornerstone Assembly of God",
+            "City": "New Richmond",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 30,
+              "Rank": 7,
+              "IsTie": false,
+              "TotalPoints": 110,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                55,
+                55
+              ],
+              "AveragePoints": 8.5,
+              "AverageCorrect": 1.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 71,
+              "Correct10s": 15,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Sparta The Gospel Group",
+            "YearsQuizzing": 2,
+            "Id": "q_4060b04c78d249c27baa08de04845ac9",
+            "Name": "Odin Uker",
+            "ChurchId": "c98724cb-a704-4ae4-a09a-862915dcc448",
+            "ChurchName": "New Life Assembly of God",
+            "City": "Sparta",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 100,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 1060,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                535,
+                525
+              ],
+              "AveragePoints": 81.5,
+              "AverageCorrect": 5.6,
+              "QuizOuts": 9,
+              "QuestionCorrectPercentage": 92,
+              "Correct10s": 45,
+              "Correct20s": 28,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Richmond RevelAtioN",
+            "YearsQuizzing": 3,
+            "Id": "q_f4858d4a08334580699008dcf9adf9a0",
+            "Name": "Ryan Pederson",
+            "ChurchId": "78230ef8-e9c7-42c3-a3b3-0d64cb199fe0",
+            "ChurchName": "Cornerstone Assembly of God",
+            "City": "New Richmond",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 160,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 1240,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                555,
+                685
+              ],
+              "AveragePoints": 95.4,
+              "AverageCorrect": 4.6,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 90,
+              "Correct10s": 1,
+              "Correct20s": 48,
+              "Correct30s": 11,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Sparta The Gospel Group",
+            "YearsQuizzing": 2,
+            "Id": "q_777e2e4312bf4f147bd108de04845ac9",
+            "Name": "Scarlett Baldwin",
+            "ChurchId": "c98724cb-a704-4ae4-a09a-862915dcc448",
+            "ChurchName": "New Life Assembly of God",
+            "City": "Sparta",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 185,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                20,
+                165
+              ],
+              "AveragePoints": 14.2,
+              "AverageCorrect": 1.4,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 95,
+              "Correct10s": 18,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Sparta Storming Scripture Squirrels",
+            "YearsQuizzing": 1,
+            "Id": "q_d0d38955204742add43508df379bdde4",
+            "Name": "Titus Baldwin",
+            "ChurchId": "c98724cb-a704-4ae4-a09a-862915dcc448",
+            "ChurchName": "New Life Assembly of God",
+            "City": "Sparta",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 30,
+              "Rank": 6,
+              "IsTie": false,
+              "TotalPoints": 120,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                105,
+                15
+              ],
+              "AveragePoints": 9.2,
+              "AverageCorrect": 1.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 87,
+              "Correct10s": 13,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Sparta Storming Scripture Squirrels",
+            "YearsQuizzing": 4,
+            "Id": "q_3e6f3890ffdf46a63d4108dbd94ef9ff",
+            "Name": "Violet Baldwin",
+            "ChurchId": "c98724cb-a704-4ae4-a09a-862915dcc448",
+            "ChurchName": "New Life Assembly of God",
+            "City": "Sparta",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 150,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 1230,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                605,
+                625
+              ],
+              "AveragePoints": 94.6,
+              "AverageCorrect": 5.2,
+              "QuizOuts": 7,
+              "QuestionCorrectPercentage": 96,
+              "Correct10s": 20,
+              "Correct20s": 42,
+              "Correct30s": 5,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Eau Claire JVC Trio",
+            "YearsQuizzing": 1,
+            "Id": "q_173128e02bcc4403d68608df379bdde4",
+            "Name": "Vivienne Paulseth",
+            "ChurchId": "62df0bdd-36f0-4b07-b973-6d5f74410dce",
+            "ChurchName": "West Ridge Church",
+            "City": "Eau Claire",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 490,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                220,
+                270
+              ],
+              "AveragePoints": 37.7,
+              "AverageCorrect": 3.6,
+              "QuizOuts": 4,
+              "QuestionCorrectPercentage": 92,
+              "Correct10s": 47,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedQuizzers": [
+          5,
+          21,
+          8,
+          2,
+          3,
+          19,
+          15,
+          14,
+          10,
+          4,
+          16,
+          1,
+          11,
+          18,
+          6,
+          17,
+          0,
+          12,
+          7,
+          13,
+          20,
+          9
+        ],
+        "QuizzerFootnotes": [],
         "MeetNames": [
           "2026-2027 JBQ Eau Claire November League Meet (JBQ): November 2026",
           "2026-2027 JBQ Eau Claire December League Meet (JBQ): December 2026"
         ],
         "Rooms": null,
-        "TeamRankingLabel": "",
-        "TeamRankingAwardsLabel": "",
-        "QuizzerRankingLabel": null,
-        "QuizzerRankingAwardsLabel": null,
+        "TeamRankingLabel": "Ranked by win percentage. 2-way ties broken by head-to-head matches and 3+-way ties broken by points.",
+        "TeamRankingAwardsLabel": "Excellence",
+        "QuizzerRankingLabel": "Grouped by years in quiz (Ascending), then ranked by average points, then by total quiz outs.",
+        "QuizzerRankingAwardsLabel": "Years Quizzing & Excellence",
         "Matches": null,
         "HasRoomCompletionMismatch": false,
         "HasScoringCompleted": true,
@@ -316,7 +1051,7 @@
         "HasRoomCompletionMismatchForCombined": false,
         "HasScoringCompletedForCombined": false,
         "ScoringProgressMessageForCombined": null,
-        "ShowYearsQuizzing": false,
+        "ShowYearsQuizzing": true,
         "IsCombinedReport": true
       }
     ]
