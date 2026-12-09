@@ -39,7 +39,10 @@ export default function AuthButton({ type }: Props) {
                 onClick={() => {
                     authManager.login();
                 }}>
-                Sign In Again
+                {isHeader
+                    // Below 50rem the header has room only for "Sign in" beside Menu (ModernApps#2663).
+                    ? <><span className="max-[50rem]:hidden">Sign In Again</span><span className="min-[50rem]:hidden">Sign in</span></>
+                    : "Sign In Again"}
             </button>);
     }
     else if (authManager.popupType != PopupType.None || authManager.isRetrievingProfile) {
@@ -51,7 +54,8 @@ export default function AuthButton({ type }: Props) {
 
         buttonElement = (
             <>
-                <div className={`w-${isMobile ? "full" : "24 text-xs"} text-center`}>
+                {/* Narrower in the header below 50rem, so Menu stays on screen on 320px phones (ModernApps#2663). */}
+                <div className={`${isMobile ? "w-full" : `w-24 text-xs${isHeader ? " max-[50rem]:w-16" : ""}`} text-center`}>
                     <div>{busyLabel}</div>
                     <progress className="progress"></progress>
                     {type === AuthButtonType.ProtectedRoute && (
@@ -87,20 +91,32 @@ export default function AuthButton({ type }: Props) {
             (userProfile.churchPermissions && userProfile.churchPermissions.size > 0));
         const canManagePayouts = !authManager.isImpersonating && userProfile.isPayoutManager;
         // In the header the name is capped narrower at 76-85rem, where it shares the row with the Task links.
+        // Below 50rem, where the header also has Menu, it is an icon-only square so Menu stays on screen on phones
+        // (ModernApps#2663), and the name heads the dropdown instead.
         const buttonClassName = isHeader
-            ? `btn btn-sm h-10 m-0 max-w-40 md:max-w-60 min-[76rem]:max-w-40 min-[85rem]:max-w-60 ${authManager.isImpersonating ? "btn-error text-white" : "btn-ghost border border-white/40 text-white"}`
+            ? `btn btn-sm h-10 m-0 max-[50rem]:w-10 max-[50rem]:px-0 max-w-40 md:max-w-60 min-[76rem]:max-w-40 min-[85rem]:max-w-60 ${authManager.isImpersonating ? "btn-error text-white" : "btn-ghost border border-white/40 text-white"}`
             : authManager.isImpersonating ? "btn btn-error text-white m-1" : "btn btn-primary m-1";
         const buttonLabel = authManager.isImpersonating ? `Impersonating: ${displayName}` : displayName;
 
         buttonElement = (
-            <div className={`dropdown dropdown-${isMobile ? "start" : "end"}`}>
-                <div tabIndex={0} role="button" className={buttonClassName}>
-                    <FontAwesomeIcon icon={authManager.isImpersonating ? "fas faUserSecret" : "fas faUser"} />&nbsp;<span className="truncate">{buttonLabel}</span>
+            // Whole class names, so Tailwind generates both: with `dropdown-${...}` it generated neither, and the dropdown
+            // ran off the right edge under the icon-only header button.
+            <div className={`dropdown ${isMobile ? "dropdown-start" : "dropdown-end"}`}>
+                <div tabIndex={0} role="button" className={buttonClassName} aria-label={isHeader ? buttonLabel : undefined}>
+                    <FontAwesomeIcon icon={authManager.isImpersonating ? "fas faUserSecret" : "fas faUser"} />
+                    {isHeader
+                        ? <span className="truncate hidden min-[50rem]:inline">&nbsp;{buttonLabel}</span>
+                        : <>&nbsp;<span className="truncate">{buttonLabel}</span></>}
                 </div>
                 <ul
                     tabIndex={0}
                     className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
                 >
+                    {isHeader && (
+                        <li className="menu-title text-base-content min-[50rem]:hidden">
+                            <span className="truncate">{buttonLabel}</span>
+                        </li>
+                    )}
                     <li>
                         <a
                             href="/admin/profile"

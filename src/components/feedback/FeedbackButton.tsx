@@ -56,7 +56,8 @@ export default function FeedbackButton({ mobile = false }: Props) {
                 <FontAwesomeIcon icon="fas faCommentDots" />
                 <span>Give feedback</span>
             </button>
-            {dialog && <DialogCopy dialog={dialog} headerButton={button} onClick={open} />}
+            {/* Not in the Menu: it has its own Give feedback button, and the copy's corner is its Close button. */}
+            {dialog && dialog.id !== "bq-menu-dialog" && <DialogCopy dialog={dialog} headerButton={button} onClick={open} />}
             {/* On the body: the header's button is hidden on a phone, and a dialog in something hidden doesn't show even when it's modal. */}
             {sheetOpen && createPortal(<FeedbackSheet getBridge={() => bridge.current} onClose={() => setSheetOpen(false)} />, document.body)}
         </>

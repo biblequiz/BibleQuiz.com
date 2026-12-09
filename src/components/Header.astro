@@ -51,9 +51,9 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
         <span class="bq-header-auth">
             <AuthButton type={AuthButtonType.Header} client:only="react" />
         </span>
-        <button type="button" class="bq-menu-button" data-bq-open-menu aria-haspopup="dialog" aria-controls="bq-menu-dialog">
+        <button type="button" class="bq-menu-button" data-bq-open-menu aria-label="Menu" aria-haspopup="dialog" aria-controls="bq-menu-dialog">
             <FontAwesomeIcon icon="fas faBars" />
-            <span>Menu</span>
+            <span class="bq-menu-label">Menu</span>
         </button>
     </div>
 </div>
@@ -75,7 +75,7 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
             margin: -0.25rem;
             min-width: 0;
             flex: none;
-            margin-inline-end: 0.75rem;
+            margin-inline-end: 0;
         }
 
         .bq-task-links {
@@ -145,6 +145,24 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
         .bq-header-feedback,
         .bq-header-auth {
             flex: none;
+        }
+
+        /*
+         * Phones (ModernApps#2663): below 50rem the account button is an icon-only square (AuthButton), and below
+         * 24rem Menu shows only its icon and the logo's gap drops, so Sign in and Menu fit down to 320px.
+         */
+        .bq-menu-label {
+            display: none;
+        }
+
+        @media (min-width: 24rem) {
+            .title-wrapper {
+                margin-inline-end: 0.75rem;
+            }
+
+            .bq-menu-label {
+                display: inline;
+            }
         }
 
         .bq-header-auth {

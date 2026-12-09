@@ -69,7 +69,8 @@ const label = isWorkspace ? 'In this event' : `In this section${task ? `: ${task
 			position: fixed;
 			top: var(--sl-nav-height);
 			inset-inline: 0;
-			z-index: var(--sl-z-index-navbar);
+			/* Under the header, whose account dropdown opens over this bar (ModernApps#2663); above the sidebar pane. */
+			z-index: calc(var(--sl-z-index-navbar) - 1);
 			height: var(--bq-section-bar-height);
 			align-items: center;
 			gap: 0.5rem;
