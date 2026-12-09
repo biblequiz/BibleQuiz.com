@@ -1,0 +1,806 @@
+{
+  "EventName": "2026-27 Central ME JBQ League Meet 2",
+  "DatabaseNames": {
+    "bcae5d80-ad38-455b-8e0e-6ff3756bda4b": "CMJBQ 26-27 (Copy)"
+  },
+  "Report": {
+    "Meets": [
+      {
+        "DatabaseId": "bcae5d80-ad38-455b-8e0e-6ff3756bda4b",
+        "MeetId": 1,
+        "CombinedName": null,
+        "HasLinkedMeets": false,
+        "HasQuestionStats": false,
+        "Name": "Regular",
+        "LastUpdated": "12/5/26 5:16 PM",
+        "DatabaseLastUpdated": "2026-12-02T13:55:58.7803173+00:00",
+        "CompetitionType": "JBQ",
+        "IsIndividualCompetition": false,
+        "Teams": [
+          {
+            "CoachName": "kara c",
+            "Quizzers": [
+              3,
+              4,
+              7,
+              13
+            ],
+            "Id": "t_92ff298d282049f9bf96ae80255df116",
+            "Name": "Dear brothers & sisters",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "Wins": 1,
+              "Losses": 3,
+              "WinPercentage": 25,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 220,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 55.0,
+              "AverageCorrect": 5.0,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 80,
+              "Correct10s": 17,
+              "Correct20s": 2,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              null,
+              {
+                "Result": "W",
+                "Score": 95,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "J1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 45,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "J1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              null,
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "J1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 60,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "J1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "keira parks",
+            "Quizzers": [
+              0,
+              5,
+              11
+            ],
+            "Id": "t_7fad2aa589a142f599068b47f5cfb88d",
+            "Name": "I shall not want",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "Wins": 3,
+              "Losses": 1,
+              "WinPercentage": 75,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 395,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 98.8,
+              "AverageCorrect": 7.5,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 75,
+              "Correct10s": 19,
+              "Correct20s": 11,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 70,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "J1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 85,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "J1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              null,
+              {
+                "Result": "W",
+                "Score": 120,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "J1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 120,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "J1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              null
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Cindy Waller",
+            "Quizzers": [
+              1,
+              2,
+              6,
+              8,
+              9,
+              10,
+              12
+            ],
+            "Id": "t_7079b7b7d14749e4bd0eb351a0894386",
+            "Name": "KVAG Kids",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "Wins": 2,
+              "Losses": 2,
+              "WinPercentage": 50,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 200,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 50.0,
+              "AverageCorrect": 4.8,
+              "QuizOuts": 2,
+              "QuestionCorrectPercentage": 68,
+              "Correct10s": 14,
+              "Correct20s": 4,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "J1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              null,
+              {
+                "Result": "W",
+                "Score": 70,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "J1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 35,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "J1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              null,
+              {
+                "Result": "W",
+                "Score": 95,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "J1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedTeams": [
+          1,
+          2,
+          0
+        ],
+        "TeamFootnotes": [],
+        "Quizzers": [
+          {
+            "TeamName": "I shall not want",
+            "YearsQuizzing": null,
+            "Id": "q_a070a04da6b940049e5008df4ca99987",
+            "Name": "Caleb Shepherd",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 90,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 300,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 75.0,
+              "AverageCorrect": 4.5,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 95,
+              "Correct10s": 11,
+              "Correct20s": 7,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "KVAG Kids",
+            "YearsQuizzing": null,
+            "Id": "q_facde9ceecf046ea91ee08de2462bbf7",
+            "Name": "Calvin Gilbert",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 85,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 170,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 42.5,
+              "AverageCorrect": 3.0,
+              "QuizOuts": 2,
+              "QuestionCorrectPercentage": 80,
+              "Correct10s": 9,
+              "Correct20s": 2,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "KVAG Kids",
+            "YearsQuizzing": null,
+            "Id": "q_8bdcf9fa5ded4fe0e42608df2b2d51df",
+            "Name": "CiCi Dearman",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 8,
+              "IsTie": true,
+              "TotalPoints": 0,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Dear brothers & sisters",
+            "YearsQuizzing": null,
+            "Id": "q_5f391dba6b6f479e5b1408de4bdd2498",
+            "Name": "Dexter Churchill",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 8,
+              "IsTie": true,
+              "TotalPoints": 0,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Dear brothers & sisters",
+            "YearsQuizzing": null,
+            "Id": "q_89facbf48f5c4d10925108de2462bbf7",
+            "Name": "Ebonie Quimby",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 8,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.3,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 50,
+              "Correct10s": 1,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "I shall not want",
+            "YearsQuizzing": null,
+            "Id": "q_8efd0f0ffd3d4408922308de2462bbf7",
+            "Name": "Elijah Shepherd",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 25,
+              "Rank": 4,
+              "IsTie": true,
+              "TotalPoints": 80,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 20.0,
+              "AverageCorrect": 2.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 67,
+              "Correct10s": 5,
+              "Correct20s": 3,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "KVAG Kids",
+            "YearsQuizzing": null,
+            "Id": "q_3167a7642f984d8f91dc08de2462bbf7",
+            "Name": "Emma Dearman",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 8,
+              "IsTie": true,
+              "TotalPoints": 0,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Dear brothers & sisters",
+            "YearsQuizzing": null,
+            "Id": "q_514a7adbe7d1420fd67b08df21f76ae1",
+            "Name": "Emmalyn Perry",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 80,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 20.0,
+              "AverageCorrect": 2.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 8,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "KVAG Kids",
+            "YearsQuizzing": null,
+            "Id": "q_4dd0a2d5e940401391d608de2462bbf7",
+            "Name": "Emmy Booker",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 8,
+              "IsTie": true,
+              "TotalPoints": 0,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "KVAG Kids",
+            "YearsQuizzing": null,
+            "Id": "q_d94e5e9985734e4d91e808de2462bbf7",
+            "Name": "Jordan Gilbert",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 8,
+              "IsTie": true,
+              "TotalPoints": 0,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "KVAG Kids",
+            "YearsQuizzing": null,
+            "Id": "q_3a4998415d1249da9b7308df0e639fb7",
+            "Name": "Landon Booker",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 8,
+              "IsTie": true,
+              "TotalPoints": 0,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.5,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 50,
+              "Correct10s": 2,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "I shall not want",
+            "YearsQuizzing": null,
+            "Id": "q_612e8ce788c84884921d08de2462bbf7",
+            "Name": "Luke Shepherd",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 20,
+              "Rank": 7,
+              "IsTie": false,
+              "TotalPoints": 15,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 3.8,
+              "AverageCorrect": 1.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 44,
+              "Correct10s": 3,
+              "Correct20s": 1,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "KVAG Kids",
+            "YearsQuizzing": null,
+            "Id": "q_78a75a280cca459c91e208de2462bbf7",
+            "Name": "Micah Gilbert",
+            "ChurchId": "b07acaba-6fee-4623-bfdd-24ac8487a3cb",
+            "ChurchName": "Kennebec Valley Assembly of God",
+            "City": "Chelsea",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 30,
+              "Rank": 6,
+              "IsTie": false,
+              "TotalPoints": 30,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 7.5,
+              "AverageCorrect": 1.3,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 56,
+              "Correct10s": 3,
+              "Correct20s": 2,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Dear brothers & sisters",
+            "YearsQuizzing": null,
+            "Id": "q_26b46ace34cb4f4f924508de2462bbf7",
+            "Name": "Spencer Little",
+            "ChurchId": "0b40c909-2a0f-4929-5da3-08de251cd1e5",
+            "ChurchName": "Charleston Church",
+            "City": "Charleston",
+            "State": "ME",
+            "Scores": {
+              "MaxPoints": 75,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 140,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 35.0,
+              "AverageCorrect": 2.8,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 73,
+              "Correct10s": 8,
+              "Correct20s": 2,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedQuizzers": [
+          0,
+          1,
+          13,
+          7,
+          5,
+          12,
+          11,
+          4,
+          10,
+          2,
+          3,
+          6,
+          8,
+          9
+        ],
+        "QuizzerFootnotes": [
+          {
+            "Symbol": "*",
+            "Text": "Tie couldn't be broken by tie breaking rules."
+          }
+        ],
+        "MeetNames": null,
+        "Rooms": [
+          {
+            "RoomId": 1,
+            "Name": "J1",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              }
+            ]
+          }
+        ],
+        "TeamRankingLabel": "Ranked by win/loss record. 2-way ties broken by head-to-head matches and 3+-way ties broken by points.",
+        "TeamRankingAwardsLabel": "Excellence",
+        "QuizzerRankingLabel": "Ranked by average points, then by total quiz outs.",
+        "QuizzerRankingAwardsLabel": "Excellence",
+        "Matches": [
+          {
+            "Id": 1,
+            "MatchTime": "10:00 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 2,
+            "MatchTime": "10:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 3,
+            "MatchTime": "11:00 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 4,
+            "MatchTime": "11:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 5,
+            "MatchTime": "12:00 PM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 6,
+            "MatchTime": "12:30 PM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          }
+        ],
+        "HasRoomCompletionMismatch": false,
+        "HasScoringCompleted": true,
+        "ScoringProgressMessage": "All Room(s) Reported",
+        "HasRoomCompletionMismatchForCombined": false,
+        "HasScoringCompletedForCombined": false,
+        "ScoringProgressMessageForCombined": null,
+        "ShowYearsQuizzing": false,
+        "IsCombinedReport": false
+      }
+    ]
+  },
+  "MeetDisplay": [
+    {
+      "Teams": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      },
+      "Quizzers": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      }
+    }
+  ],
+  "Freshness": "2026-12-05T17:16:27.747176+00:00"
+}
