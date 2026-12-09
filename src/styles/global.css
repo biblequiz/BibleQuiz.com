@@ -15,9 +15,13 @@
     --color-primary-content: #ffffff;
 }
 
+/*
+ * No `prefersdark: true` here. Starlight always sets <html data-theme> from the footer's theme picker, and daisyUI 5 puts a prefersdark theme
+ * on a bare :root inside @media (prefers-color-scheme: dark). That rule comes after [data-theme="light"] with the same specificity, so a
+ * dark-mode computer would keep every daisyUI color dark when the picker says Light (ModernApps#2666).
+ */
 @plugin "daisyui/theme" {
     name: "dark";
-    prefersdark: true;
     --color-primary: #65b2b0;
     --color-primary-content: #001d1d;
 }
