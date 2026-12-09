@@ -1,18 +1,18 @@
 import { useEffect, useRef } from "react";
 
 /**
- * Last day the "new look" note is shown, after the site's redesign launched. The pages that show
- * it check this at build time, and `main` is rebuilt every few hours, so the note stops appearing
- * within hours of the date. Delete this component once it has passed.
+ * When the "new look" note stops, after the site's redesign launched: the end of Jan 17, 2027,
+ * US Pacific time. The pages that show it check this at build time, and `main` is rebuilt every few
+ * hours, so the note stops appearing within hours of it. Delete this component once it has passed.
  */
-const SHOW_THROUGH = new Date("2027-01-18T00:00:00Z");
+const SHOW_UNTIL = new Date("2027-01-18T00:00:00-08:00");
 
 /** Remembers that this browser dismissed the note, on every page that shows it. */
 const DISMISSED_STORAGE_KEY = "bq-new-look-dismissed";
 
 /** True while the note should still be shown (checked at build time by the pages that show it). */
 export function isNewLookDialogActive(now: Date = new Date()): boolean {
-    return now < SHOW_THROUGH;
+    return now < SHOW_UNTIL;
 }
 
 function isDismissed(): boolean {
@@ -68,6 +68,26 @@ export default function NewLookDialog({ page }: Props) {
         };
 
         // Another dialog opened later paints above this one; reopening moves this one back on top.
+        // Transitions are off while it does, so it doesn't fade out and back in.
+        const box = dialog.querySelector<HTMLElement>(".modal-box");
+        const reopen = () => {
+            dialog.style.transition = "none";
+            if (box) {
+                box.style.transition = "none";
+            }
+
+            dialog.close();
+            dialog.showModal();
+            // A timeout, not an animation frame: frames don't run in a background tab, which would
+            // leave transitions off.
+            setTimeout(() => {
+                dialog.style.transition = "";
+                if (box) {
+                    box.style.transition = "";
+                }
+            }, 100);
+        };
+
         const isModal = (d: HTMLDialogElement) => d.isConnected && d.matches(":modal");
         const observer = new MutationObserver(records => {
             for (const record of records) {
@@ -77,8 +97,7 @@ export default function NewLookDialog({ page }: Props) {
                     && isModal(other)
                     && !other.hasAttribute("data-feedback-sheet")
                     && !other.closest("site-search")) {
-                    dialog.close();
-                    dialog.showModal();
+                    reopen();
                     return;
                 }
             }
