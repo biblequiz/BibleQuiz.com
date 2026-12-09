@@ -209,10 +209,16 @@ const isOnHub = currentTask !== null && Astro.url.pathname === currentTask.href;
             border-radius: 0.5rem;
             background: var(--sl-color-accent-low);
             color: var(--sl-color-white);
+            font-weight: inherit;
         }
 
         .bq-menu-row[aria-current="page"] .bq-menu-label {
             color: var(--sl-color-text-accent);
+        }
+
+        /* The chip's own background is the same accent-low as the highlighted row. */
+        .bq-menu-row[aria-current="page"]:not(.bq-menu-row-admin) .bq-menu-chip {
+            background: var(--sl-color-bg);
         }
 
         .bq-menu-chip {
