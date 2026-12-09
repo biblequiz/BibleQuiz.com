@@ -17,9 +17,9 @@
     --color-primary-content: #ffffff;
 }
 
+/* No `prefersdark: true`, as in global.css: feedback.astro always sets data-theme, and a prefersdark theme would override its "light". */
 @plugin "daisyui/theme" {
     name: "dark";
-    prefersdark: true;
     --color-primary: #65b2b0;
     --color-primary-content: #001d1d;
 }
