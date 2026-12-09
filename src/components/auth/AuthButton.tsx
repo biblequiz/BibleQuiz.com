@@ -91,7 +91,7 @@ export default function AuthButton({ type }: Props) {
             (userProfile.churchPermissions && userProfile.churchPermissions.size > 0));
         const canManagePayouts = !authManager.isImpersonating && userProfile.isPayoutManager;
         // In the header the name is capped narrower at 76-85rem, where it shares the row with the Task links.
-        // Below 50rem, where the header also has Menu, it is an icon-only square so Menu stays on screen on phones
+        // Below 50rem, where search is also just an icon, it is an icon-only square so Menu stays on screen on phones
         // (ModernApps#2663), and the name heads the dropdown instead.
         const buttonClassName = isHeader
             ? `btn btn-sm h-10 m-0 max-[50rem]:w-10 max-[50rem]:px-0 max-w-40 md:max-w-60 min-[76rem]:max-w-40 min-[85rem]:max-w-60 ${authManager.isImpersonating ? "btn-error text-white" : "btn-ghost border border-white/40 text-white"}`

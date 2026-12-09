@@ -23,6 +23,7 @@ interface Props {
  * dialog, over the header button (in a corner when the header has none, as on a phone, or the dialog's box covers it). It is left out of screenshots,
  * like the sheet.
  * Starlight's search gets no copy: it closes on any click outside its box, and on a phone its Cancel is where the copy would go.
+ * Nor does the Menu: it has its own Give feedback button, and on a phone its Close is where the copy would go (ModernApps#2663).
  */
 export default function FeedbackButton({ mobile = false }: Props) {
     const auth = AuthManager.useNanoStore();
