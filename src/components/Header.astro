@@ -142,23 +142,15 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
             }
         }
 
-        .bq-header-feedback {
+        .bq-header-feedback,
+        .bq-header-auth {
             flex: none;
         }
 
         /*
-         * Phones (ModernApps#2663): below 50rem the account button gives way so Menu stays on screen. Measured on a
-         * 402px iPhone, at width W this group has W - 184px from 24rem and W - 172px below it (the logo's gap drops).
-         * Search (20px), Sign in (66px) and Menu (82px) need 184px with their gaps, so from 24rem a signed-in name
-         * truncates to fit; below 24rem only the icons of the account button and Menu show, which fits Sign in down
-         * to 320px. From 50rem the account button doesn't shrink again and search gives way instead, as #2986
-         * measured.
+         * Phones (ModernApps#2663): below 50rem the account button is an icon-only square (AuthButton), and below
+         * 24rem Menu shows only its icon and the logo's gap drops, so Sign in and Menu fit down to 320px.
          */
-        .bq-header-auth {
-            flex: 0 1 auto;
-            min-width: 0;
-        }
-
         .bq-menu-label {
             display: none;
         }
@@ -170,12 +162,6 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
 
             .bq-menu-label {
                 display: inline;
-            }
-        }
-
-        @media (min-width: 50rem) {
-            .bq-header-auth {
-                flex: none;
             }
         }
 
