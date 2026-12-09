@@ -39,7 +39,10 @@ export default function AuthButton({ type }: Props) {
                 onClick={() => {
                     authManager.login();
                 }}>
-                Sign In Again
+                {isHeader
+                    // Below 50rem the header has room only for "Sign in" beside Menu (ModernApps#2663).
+                    ? <><span className="max-[50rem]:hidden">Sign In Again</span><span className="min-[50rem]:hidden">Sign in</span></>
+                    : "Sign In Again"}
             </button>);
     }
     else if (authManager.popupType != PopupType.None || authManager.isRetrievingProfile) {
@@ -51,7 +54,8 @@ export default function AuthButton({ type }: Props) {
 
         buttonElement = (
             <>
-                <div className={`w-${isMobile ? "full" : "24 text-xs"} text-center`}>
+                {/* Narrower in the header below 50rem, so Menu stays on screen on 320px phones (ModernApps#2663). */}
+                <div className={`${isMobile ? "w-full" : `w-24 text-xs${isHeader ? " max-[50rem]:w-16" : ""}`} text-center`}>
                     <div>{busyLabel}</div>
                     <progress className="progress"></progress>
                     {type === AuthButtonType.ProtectedRoute && (
