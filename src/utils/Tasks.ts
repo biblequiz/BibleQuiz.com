@@ -63,9 +63,9 @@ export const TASKS: readonly TaskInfo[] = [
     },
     {
         id: "study",
-        label: "Study & practice",
-        shortLabel: "Study",
-        description: "Season material, questions, training",
+        label: "Study, practice, and compete",
+        shortLabel: "Study & compete",
+        description: "Season material, training & tournaments",
         href: "/study/",
         icon: "fas faBookOpen",
     },
@@ -116,16 +116,19 @@ const PATH_RULES: readonly [RegExp, TaskId][] = [
     [/^\/(downloads|apps)(\/|$)/, "downloads"],
     [/^\/(jbq|tbq)\/(rules|downloads)(\/|$)/i, "downloads"],
 
-    // A season's list of invitational tournaments and training events.
-    [/^\/(jbq|tbq)\/seasons\/\d{4}\/events(\/|$)/i, "events"],
+    // A season's list of invitational tournaments and training events (also linked from Live &
+    // upcoming events, but it belongs to Study, practice, and compete).
+    [/^\/(jbq|tbq)\/seasons\/\d{4}\/events(\/|$)/i, "study"],
 
-    // A season's Nationals pages are the event itself.
-    [/^\/(jbq|tbq)\/seasons\/\d{4}\/nationals(\/|$)/i, "scores"],
+    // A season's Nationals results are scores; its other Nationals pages (home, information,
+    // special events) are part of competing, with the season's tournaments.
+    [/^\/(jbq|tbq)\/seasons\/\d{4}\/nationals\/results(\/|$)/i, "scores"],
+    [/^\/(jbq|tbq)\/seasons\/\d{4}\/nationals(\/|$)/i, "study"],
 
     // Season results and event scores.
     [/^\/(jbq|tbq)\/seasons\/\d{4}\/results(\/|$)/i, "scores"],
     [/^\/(jbq|tbq)\/seasons\/\d{4}\/[^/]+\/[^/]+(\/|$)/i, "scores"],
-    [/^\/(scores|quizzer-search)(\/|$)/, "scores"],
+    [/^\/(scores|quizzer-search|seasons)(\/|$)/, "scores"],
     [/^\/tbq\/(history|season-awards)(\/|$)/i, "scores"],
 
     // A JBQ season's page is its results; a TBQ season's page is its study material.

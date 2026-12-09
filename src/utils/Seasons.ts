@@ -69,3 +69,46 @@ export async function getCurrentSeasonResultsUrl(
         }
     }
 }
+/**
+ * The Current Season: the one before the Next Season (the highest season folder).
+ *
+ * @param metaUrl URL for the current module.
+ */
+export async function getCurrentSeason(metaUrl: string): Promise<number> {
+    // Every page's title asks for this, and the season folders don't change during a build.
+    currentSeasonPromise ??= getSeasons(metaUrl).then(([nextSeason, currentSeason]) => currentSeason ?? nextSeason);
+    return currentSeasonPromise;
+}
+
+let currentSeasonPromise: Promise<number> | undefined;
+
+/**
+ * Finds the newest copy of a season-specific download in public/assets/<season>/, so pages link
+ * to this season's file without being edited each year. Seasons after the Current Season are
+ * skipped, and earlier seasons are used when the Current Season doesn't have the file yet.
+ *
+ * @param metaUrl URL for the current module.
+ * @param fileNamePattern Pattern the file's name must match, such as /_BQ-Essentials-Sheet\.pdf$/i.
+ * @returns The file's URL (such as "/assets/2027/26-27_BQ-Essentials-Sheet.pdf"), or null if no
+ *          season has it.
+ */
+export async function getLatestSeasonAssetUrl(
+    metaUrl: string,
+    fileNamePattern: RegExp,
+): Promise<string | null> {
+
+    const rootSourcePath = await getAstroRootSourcePath(metaUrl);
+    const assetsPath = `${rootSourcePath}/../public/assets`;
+    const currentSeason = await getCurrentSeason(metaUrl);
+
+    const files = await getFilesByWildcard(assetsPath, "[0-9][0-9][0-9][0-9]/*");
+    const matches = files
+        .map((file) => {
+            const parts = file.split("/");
+            return { season: parseInt(parts[parts.length - 2]), name: parts[parts.length - 1] };
+        })
+        .filter((f) => f.season <= currentSeason && fileNamePattern.test(f.name))
+        .sort((a, b) => b.season - a.season || b.name.localeCompare(a.name));
+
+    return matches.length > 0 ? `/assets/${matches[0].season}/${matches[0].name}` : null;
+}

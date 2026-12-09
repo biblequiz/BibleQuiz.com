@@ -25,6 +25,10 @@ export const collections = {
 						hidePageTitleOnPrint: z.boolean().optional(),
 						hideAdsOnPrint: z.boolean().optional(),
 						hideFooterOnPrint: z.boolean().optional(),
+
+						// The scripture a season covers (such as "Mark"), on its overview page, for the
+						// Previous seasons page. Older overviews name it in their title instead ("2016: Acts").
+						material: z.string().optional(),
 					}),
 			})
 		})

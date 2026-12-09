@@ -1,0 +1,40 @@
+---
+import { LinkButton } from "@astrojs/starlight/components";
+import { getDocPage } from "utils/DocPages";
+import { getCurrentSeason, getLatestSeasonAssetUrl } from "utils/Seasons";
+
+/**
+ * A Starlight LinkButton to this season's version of a page or download, so content pages need no
+ * yearly edits. Give either `page` or `asset`; renders nothing if neither is found.
+ *
+ * - page: path inside the Current Season's folder, such as "rules" (with `program`, default "tbq").
+ * - asset: pattern for a file in public/assets/<season>/, such as "_BQ-Essentials-Sheet\.pdf$";
+ *   the newest season up to the Current Season that has it is used.
+ */
+
+interface Props {
+    page?: string;
+    program?: "jbq" | "tbq";
+    asset?: string;
+    icon?: string;
+    iconPlacement?: "start" | "end";
+}
+
+const { page, program = "tbq", asset, icon, iconPlacement } = Astro.props as Props;
+
+let href: string | null = null;
+if (page) {
+    const season = await getCurrentSeason(import.meta.url);
+    href = (await getDocPage(`${program}/seasons/${season}/${page}`))?.href ?? null;
+} else if (asset) {
+    href = await getLatestSeasonAssetUrl(import.meta.url, new RegExp(asset, "i"));
+}
+---
+
+{
+    href && (
+        <LinkButton href={href} icon={icon as any} iconPlacement={iconPlacement}>
+            <slot />
+        </LinkButton>
+    )
+}

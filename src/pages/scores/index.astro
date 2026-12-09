@@ -92,7 +92,6 @@ const seasonAwards = await getDocPage("tbq/season-awards");
             {
                 programs.map((program) => {
                     const defaultSeason = getDefaultSeason(program.seasons);
-                    const otherSeasons = program.seasons.filter((s) => s !== defaultSeason);
                     return (
                         <div data-bq-program-content={program.id} hidden class="bq-hub">
                             {defaultSeason && (
@@ -104,16 +103,13 @@ const seasonAwards = await getDocPage("tbq/season-awards");
                                     </span>
                                 </a>
                             )}
-                            {otherSeasons.length > 0 && (
-                                <div>
-                                    <h3>Earlier seasons ({otherSeasons.length})</h3>
-                                    <div class="bq-jump">
-                                        {otherSeasons.map((s) => (
-                                            <a href={s.href}>{s.label}</a>
-                                        ))}
-                                    </div>
-                                </div>
-                            )}
+                            <a class="bq-card" href={`/seasons/#${program.id}`}>
+                                <span class="bq-chip"><FontAwesomeIcon icon="fas faClockRotateLeft" /></span>
+                                <span class="bq-card-text">
+                                    <span class="bq-card-title">Previous seasons</span>
+                                    <span class="bq-card-desc">Results, Nationals, material and rules from every past season</span>
+                                </span>
+                            </a>
                         </div>
                     );
                 })

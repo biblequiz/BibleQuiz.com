@@ -1,0 +1,11 @@
+---
+import { getCurrentSeason } from "utils/Seasons";
+
+/**
+ * The Current Season's years, such as "2026-2027", for content pages that name this season.
+ */
+
+const season = await getCurrentSeason(import.meta.url);
+---
+
+{season - 1}-{season}
