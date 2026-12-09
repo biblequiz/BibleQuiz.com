@@ -5,6 +5,7 @@ import type { StarlightPageFrontmatter } from "@astrojs/starlight/types";
 
 import FontAwesomeIcon from "components/FontAwesomeIcon";
 import HappeningNow from "components/apps/liveAndUpcoming/HappeningNow";
+import NewLookDialog, { isNewLookDialogActive } from "components/NewLookDialog";
 import { getLiveAndUpcomingData } from "utils/LiveEvents";
 import { TASKS, getTask } from "utils/Tasks";
 import { getDocPage } from "utils/DocPages";
@@ -92,4 +93,6 @@ const learnTask = getTask("learn");
             <FontAwesomeIcon icon="fas faChevronRight" />
         </a>
     </div>
+
+    {isNewLookDialogActive() && <NewLookDialog client:only="react" page="home" />}
 </StarlightPage>

@@ -5,6 +5,7 @@ import type { StarlightPageFrontmatter } from "@astrojs/starlight/types";
 
 import FontAwesomeIcon from "components/FontAwesomeIcon";
 import LiveAndUpcomingApp from "components/apps/liveAndUpcoming/LiveAndUpcomingApp.astro";
+import NewLookDialog, { isNewLookDialogActive } from "components/NewLookDialog";
 import { getDocPage } from "utils/DocPages";
 import { getAstroRootSourcePath, tryReadFileAsJson } from "utils/FileSystem";
 import { getNationalsPageHref } from "utils/SeasonPages";
@@ -64,4 +65,6 @@ const nationals = (
             <LiveAndUpcomingApp />
         </div>
     </div>
+
+    {isNewLookDialogActive() && <NewLookDialog client:only="react" page="events" />}
 </StarlightPage>
