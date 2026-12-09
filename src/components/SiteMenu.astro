@@ -202,6 +202,15 @@ const isOnHub = currentTask !== null && Astro.url.pathname === currentTask.href;
             text-decoration: none;
         }
 
+        /* The current Task's row. Set its own background and text color: the sidebar's global
+           [aria-current="page"] rule (sidebar-sublist.css) would otherwise paint the row in the
+           accent color, the same color as the label, in both themes. */
+        .bq-menu-row[aria-current="page"] {
+            border-radius: 0.5rem;
+            background: var(--sl-color-accent-low);
+            color: var(--sl-color-white);
+        }
+
         .bq-menu-row[aria-current="page"] .bq-menu-label {
             color: var(--sl-color-text-accent);
         }
