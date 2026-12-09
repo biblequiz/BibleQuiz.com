@@ -251,6 +251,60 @@
     font-weight: 700;
 }
 
+.bq-happening-now a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.bq-happening-now a:hover {
+    text-decoration: underline;
+}
+
+a.bq-happening-now:hover {
+    text-decoration: none;
+}
+
+.bq-happening-trophy {
+    flex: none;
+    color: #b7791f;
+}
+
+.bq-happening-details {
+    font-weight: 400;
+}
+
+.bq-happening-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    flex: none;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Upcoming Nationals sit at the right end of the line. */
+.bq-happening-push {
+    margin-inline-start: auto;
+}
+
+.bq-hn-short {
+    display: none;
+}
+
+@media (max-width: 40rem) {
+    .bq-hn-full {
+        display: none;
+    }
+
+    .bq-hn-short {
+        display: inline;
+    }
+
+    .bq-happening-now .bq-happening-link .bq-hn-short {
+        display: inline;
+    }
+}
+
 /* ---------- Task Hubs ---------- */
 
 .bq-hub {

@@ -7,6 +7,8 @@ import FontAwesomeIcon from "components/FontAwesomeIcon";
 import HappeningNow from "components/apps/liveAndUpcoming/HappeningNow";
 import { getLiveAndUpcomingData } from "utils/LiveEvents";
 import { TASKS, getTask } from "utils/Tasks";
+import { getDocPage } from "utils/DocPages";
+import { getSeasons } from "utils/Seasons";
 
 /**
  * The Task Chooser (D3): a short welcome, then asks what the visitor is trying to do. Everything
@@ -23,6 +25,18 @@ const frontmatter: StarlightPageFrontmatter = {
 };
 
 const { recentSeasonEvents, futureEvents } = await getLiveAndUpcomingData(import.meta.url);
+
+// Nationals Home pages (TBQ's Nationals folder) for the Current and Next Seasons, which Happening
+// Now links to before a Nationals starts.
+const nationalsHomes: Record<string, string> = {};
+for (const season of (await getSeasons(import.meta.url)).slice(0, 2)) {
+    for (const program of ["jbq", "tbq"]) {
+        const home = await getDocPage(`${program}/seasons/${season}/nationals`);
+        if (home) {
+            nationalsHomes[`${program}-${season}`] = home.href;
+        }
+    }
+}
 
 const publicTasks = TASKS.filter((t) => !t.isAdmin);
 const adminTask = TASKS.find((t) => t.isAdmin)!;
@@ -52,6 +66,7 @@ const learnTask = getTask("learn");
             client:only="react"
             futureEvents={futureEvents}
             recentSeasonEvents={recentSeasonEvents}
+            nationalsHomes={nationalsHomes}
         />
 
         <div class="bq-tiles">

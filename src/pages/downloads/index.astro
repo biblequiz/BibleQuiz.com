@@ -8,7 +8,7 @@ import AppQuickDownload from "components/AppQuickDownload.astro";
 import FontAwesomeIcon from "components/FontAwesomeIcon";
 import ProgramSwitch from "components/tasks/ProgramSwitch.astro";
 import { getDocPage, getDocPagesUnder } from "utils/DocPages";
-import { getSeasons } from "utils/Seasons";
+import { getLatestSeasonAssetUrl, getSeasons } from "utils/Seasons";
 
 /**
  * Apps, rules & downloads (Task 3, D22). Apps are shared by both Programs, so they come first,
@@ -38,9 +38,13 @@ const pastTbqRules = (
     )
 ).filter((r) => r.page);
 
-// The JBQ rules page is a sidebar link straight to the rulebook PDF.
+// The JBQ rulebook is a PDF per season (public/assets/<season>/<season>-jbq-rules.pdf); use the
+// newest one, falling back to the JBQ rules page's sidebar link (straight to a PDF).
 const jbqRulesEntry = (await getCollection("docs")).find((d) => d.id === "jbq/rules");
-const jbqRulesHref = (jbqRulesEntry?.data.sidebar?.attrs as Record<string, string> | undefined)?.href ?? "/jbq/rules/";
+const jbqRulesHref =
+    (await getLatestSeasonAssetUrl(import.meta.url, /^\d{4}-jbq-rules\.pdf$/i))
+    ?? (jbqRulesEntry?.data.sidebar?.attrs as Record<string, string> | undefined)?.href
+    ?? "/jbq/rules/";
 ---
 
 <StarlightPage frontmatter={frontmatter}>
@@ -153,6 +157,7 @@ const jbqRulesHref = (jbqRulesEntry?.data.sidebar?.attrs as Record<string, strin
                                 {pastTbqRules.map((r) => (
                                     <a href={r.page!.href}>{r.season - 1}–{String(r.season).slice(-2)}</a>
                                 ))}
+                                <a href="/seasons/#tbq">Previous seasons <FontAwesomeIcon icon="fas faArrowRight" /></a>
                             </div>
                         </div>
                     )

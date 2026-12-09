@@ -19,7 +19,10 @@ export const onRequest = defineRouteMiddleware((context) => {
     const pathname = normalizePath(context.url.pathname);
     const task = getTaskForPath(pathname);
 
-    const entries = task ? buildSectionNavigation(task.id, route.sidebar, pathname) : null;
+    const entries = buildNationalsNavigation(route.sidebar, pathname)
+        ?? (isPastSeasonPage(route.sidebar, pathname)
+            ? null
+            : task ? buildSectionNavigation(task.id, route.sidebar, pathname) : null);
     if (entries && entries.length > 0) {
         route.sidebar = entries;
     } else {
@@ -27,6 +30,42 @@ export const onRequest = defineRouteMiddleware((context) => {
         route.sidebar = [];
     }
 });
+
+/**
+ * A season's Nationals pages (home, information, special events, results) are a set worth listing
+ * when they live in their own folder, whichever Task the page belongs to.
+ */
+function buildNationalsNavigation(sidebar: SidebarEntry[], pathname: string): SidebarEntry[] | null {
+    const match = /^\/(jbq|tbq)\/seasons\/(\d{4})\/nationals\//.exec(pathname);
+    if (!match) {
+        return null;
+    }
+
+    const program = findGroup(sidebar, match[1] === "jbq" ? "Junior Bible Quiz (JBQ)" : "Teen Bible Quiz (TBQ)");
+    const seasons = program ? findGroup(program.entries, "Seasons") : null;
+    const season = seasons ? findGroup(seasons.entries, match[2]) : null;
+    const nationals = season ? findGroupIgnoreCase(season.entries, "Nationals") : null;
+    if (!nationals) {
+        return null;
+    }
+
+    return [group(`${match[2]} Nationals`, nationals.entries.map(cloneEntry))];
+}
+
+/**
+ * A past season's pages have no Section Navigation: their breadcrumb leads to that season on the
+ * Previous seasons page, and a Task's navigation lists only the Current Season's pages.
+ */
+function isPastSeasonPage(sidebar: SidebarEntry[], pathname: string): boolean {
+    const match = /^\/(jbq|tbq)\/seasons\/(\d{4})\//.exec(pathname);
+    if (!match) {
+        return false;
+    }
+
+    const program = findGroup(sidebar, match[1] === "jbq" ? "Junior Bible Quiz (JBQ)" : "Teen Bible Quiz (TBQ)");
+    const [, current] = getNextAndCurrentSeasons(program ? findGroup(program.entries, "Seasons") : null);
+    return current !== null && parseInt(match[2]) < parseInt(current.label);
+}
 
 function normalizePath(pathname: string): string {
     const lower = pathname.toLowerCase();
@@ -57,10 +96,17 @@ function buildSectionNavigation(
             const [tbqNext, tbqCurrent] = getNextAndCurrentSeasons(tbqSeasons);
 
             const tbqEntries: SidebarEntry[] = [];
+            let tbqSeasonEvents: SidebarEntry | null = null;
             if (tbqCurrent) {
                 for (const entry of flattenLinks(tbqCurrent.entries)) {
-                    // Results and events belong to other Tasks; rules belong to Apps, rules & downloads.
-                    if (/\/(results|events|rules)\//i.test(entry.href)) {
+                    // The season's tournaments and training events get their own place below.
+                    if (/\/seasons\/\d{4}\/events\/?$/i.test(entry.href)) {
+                        tbqSeasonEvents = entry;
+                        continue;
+                    }
+
+                    // Results and Nationals belong to Past scores & history; rules belong to Apps, rules & downloads.
+                    if (/\/(results|events|rules|nationals)\//i.test(entry.href)) {
                         continue;
                     }
 
@@ -71,8 +117,14 @@ function buildSectionNavigation(
                 }
             }
 
+            tbqEntries.push(link("Rules & downloads", "/downloads/#rules", pathname));
+
             if (tbqNext) {
                 tbqEntries.push(link(`Next season (${tbqNext.label})`, `/tbq/seasons/${tbqNext.label}/`, pathname));
+            }
+
+            if (tbqSeasonEvents) {
+                tbqEntries.push(link("Tournaments & training", tbqSeasonEvents.href, pathname));
             }
 
             tbqEntries.push(link("Practice questions", "/tbq/questions/", pathname));
@@ -92,15 +144,15 @@ function buildSectionNavigation(
             ];
 
             return [
-                link("Study & practice", "/study/", pathname, "fas faBookOpen"),
+                link("Study, practice, and compete", "/study/", pathname, "fas faBookOpen"),
                 group("Teen Bible Quiz (TBQ)", tbqEntries),
                 group("Junior Bible Quiz (JBQ)", jbqEntries),
             ];
         }
 
         case "scores": {
-            // Only the history pages are a set worth listing; season results and event scores
-            // are reached from the Past scores & history hub.
+            // Only the history pages are a set worth listing; season results and event scores are
+            // reached from the Past scores & history hub.
             if (!pathname.startsWith("/tbq/history/")) {
                 return null;
             }
@@ -124,6 +176,11 @@ function buildSectionNavigation(
 
 function findGroup(entries: SidebarEntry[], label: string): SidebarEntry | null {
     return entries.find(e => e.type === "group" && e.label === label) ?? null;
+}
+
+function findGroupIgnoreCase(entries: SidebarEntry[], label: string): SidebarEntry | null {
+    const lower = label.toLowerCase();
+    return entries.find(e => e.type === "group" && e.label.toLowerCase() === lower) ?? null;
 }
 
 /**
