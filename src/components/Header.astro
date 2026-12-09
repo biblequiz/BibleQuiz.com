@@ -51,9 +51,9 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
         <span class="bq-header-auth">
             <AuthButton type={AuthButtonType.Header} client:only="react" />
         </span>
-        <button type="button" class="bq-menu-button" data-bq-open-menu aria-haspopup="dialog" aria-controls="bq-menu-dialog">
+        <button type="button" class="bq-menu-button" data-bq-open-menu aria-label="Menu" aria-haspopup="dialog" aria-controls="bq-menu-dialog">
             <FontAwesomeIcon icon="fas faBars" />
-            <span>Menu</span>
+            <span class="bq-menu-label">Menu</span>
         </button>
     </div>
 </div>
@@ -75,7 +75,7 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
             margin: -0.25rem;
             min-width: 0;
             flex: none;
-            margin-inline-end: 0.75rem;
+            margin-inline-end: 0;
         }
 
         .bq-task-links {
@@ -142,9 +142,41 @@ const headerTasks = TASKS.filter((t) => !t.isAdmin);
             }
         }
 
-        .bq-header-feedback,
-        .bq-header-auth {
+        .bq-header-feedback {
             flex: none;
+        }
+
+        /*
+         * Phones (ModernApps#2663): below 50rem the account button gives way so Menu stays on screen. Measured on a
+         * 402px iPhone, at width W this group has W - 184px from 24rem and W - 172px below it (the logo's gap drops).
+         * Search (20px), Sign in (66px) and Menu (82px) need 184px with their gaps, so from 24rem a signed-in name
+         * truncates to fit; below 24rem only the icons of the account button and Menu show, which fits Sign in down
+         * to 320px. From 50rem the account button doesn't shrink again and search gives way instead, as #2986
+         * measured.
+         */
+        .bq-header-auth {
+            flex: 0 1 auto;
+            min-width: 0;
+        }
+
+        .bq-menu-label {
+            display: none;
+        }
+
+        @media (min-width: 24rem) {
+            .title-wrapper {
+                margin-inline-end: 0.75rem;
+            }
+
+            .bq-menu-label {
+                display: inline;
+            }
+        }
+
+        @media (min-width: 50rem) {
+            .bq-header-auth {
+                flex: none;
+            }
         }
 
         .bq-header-auth {

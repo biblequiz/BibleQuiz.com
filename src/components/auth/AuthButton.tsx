@@ -87,15 +87,21 @@ export default function AuthButton({ type }: Props) {
             (userProfile.churchPermissions && userProfile.churchPermissions.size > 0));
         const canManagePayouts = !authManager.isImpersonating && userProfile.isPayoutManager;
         // In the header the name is capped narrower at 76-85rem, where it shares the row with the Task links.
+        // Below 50rem it also truncates to whatever room Menu leaves it, and below 24rem only the icon shows, so Menu
+        // stays on screen on phones (ModernApps#2663; Header.astro has the widths). That needs the dropdown to be a
+        // flex box and the button to shrink: daisyUI's .btn sets flex-shrink: 0.
         const buttonClassName = isHeader
-            ? `btn btn-sm h-10 m-0 max-w-40 md:max-w-60 min-[76rem]:max-w-40 min-[85rem]:max-w-60 ${authManager.isImpersonating ? "btn-error text-white" : "btn-ghost border border-white/40 text-white"}`
+            ? `btn btn-sm h-10 m-0 shrink min-w-0 max-w-40 md:max-w-60 min-[76rem]:max-w-40 min-[85rem]:max-w-60 ${authManager.isImpersonating ? "btn-error text-white" : "btn-ghost border border-white/40 text-white"}`
             : authManager.isImpersonating ? "btn btn-error text-white m-1" : "btn btn-primary m-1";
         const buttonLabel = authManager.isImpersonating ? `Impersonating: ${displayName}` : displayName;
 
         buttonElement = (
-            <div className={`dropdown dropdown-${isMobile ? "start" : "end"}`}>
-                <div tabIndex={0} role="button" className={buttonClassName}>
-                    <FontAwesomeIcon icon={authManager.isImpersonating ? "fas faUserSecret" : "fas faUser"} />&nbsp;<span className="truncate">{buttonLabel}</span>
+            <div className={`dropdown dropdown-${isMobile ? "start" : "end"}${isHeader ? " flex min-w-0" : ""}`}>
+                <div tabIndex={0} role="button" className={buttonClassName} aria-label={isHeader ? buttonLabel : undefined}>
+                    <FontAwesomeIcon icon={authManager.isImpersonating ? "fas faUserSecret" : "fas faUser"} />
+                    {isHeader
+                        ? <span className="truncate hidden min-[24rem]:inline">&nbsp;{buttonLabel}</span>
+                        : <>&nbsp;<span className="truncate">{buttonLabel}</span></>}
                 </div>
                 <ul
                     tabIndex={0}
