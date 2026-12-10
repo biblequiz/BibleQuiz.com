@@ -394,7 +394,11 @@ export default function RegistrationGeneralPage({ }: Props) {
                                 "Fills in the location's name and address from the church you select."}
                             onSelect={(_selected, info) => {
                                 setLocationName(info.Name);
-                                setEventLocation(info.PhysicalAddress ? { ...info.PhysicalAddress } : null);
+                                // A church with no address keeps the one already entered, rather than erasing it.
+                                if (info.PhysicalAddress) {
+                                    setEventLocation({ ...info.PhysicalAddress });
+                                }
+
                                 setLocationVersion(v => v + 1);
                                 setShowChurchSearch(false);
                                 sharedDirtyWindowState.set(true);

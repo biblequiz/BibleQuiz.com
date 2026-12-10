@@ -69,6 +69,7 @@ export async function getCurrentSeasonResultsUrl(
         }
     }
 }
+
 /**
  * The Current Season: the one before the Next Season (the highest season folder).
  *
@@ -76,7 +77,13 @@ export async function getCurrentSeasonResultsUrl(
  */
 export async function getCurrentSeason(metaUrl: string): Promise<number> {
     // Every page's title asks for this, and the season folders don't change during a build.
-    currentSeasonPromise ??= getSeasons(metaUrl).then(([nextSeason, currentSeason]) => currentSeason ?? nextSeason);
+    currentSeasonPromise ??= getSeasons(metaUrl)
+        .then(([nextSeason, currentSeason]) => currentSeason ?? nextSeason)
+        .catch((error) => {
+            // A failed lookup isn't kept, so the next page can try again.
+            currentSeasonPromise = undefined;
+            throw error;
+        });
     return currentSeasonPromise;
 }
 
