@@ -1,0 +1,1213 @@
+/*
+ * Styles for the Task Chooser, Task Hubs and site header (docs/task-navigation-plan.md).
+ * Hub content sits inside `.not-content` so Starlight's Markdown spacing doesn't apply.
+ */
+
+/* Pages with data or many choices use the full width (D10). Reading pages keep Starlight's width. */
+:root:has(.bq-wide) {
+    --sl-content-width: 76rem;
+}
+
+/* The header uses the brand color in both themes (D17). */
+.header {
+    background-color: #005958;
+    border-bottom-color: #004141;
+}
+
+/* ---------- Task Chooser ---------- */
+
+.bq-home {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+@media (min-width: 50rem) {
+    .bq-home {
+        gap: 1.25rem;
+    }
+}
+
+/* A Task Hub's title (a page containing .bq-hub) shares this heading, not the older page title's small italic description. */
+.bq-home h1,
+:root:has(.bq-hub) h1.page-title {
+    margin: 0;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: var(--sl-color-white);
+}
+
+/* On the Task Chooser the welcome leads, so the question is a smaller heading above the tiles. */
+.bq-home h1 {
+    font-size: clamp(1.125rem, 2.5vw, 1.5rem);
+    font-weight: 700;
+    letter-spacing: normal;
+}
+
+/* The welcome above the Task Chooser: what Bible Quiz is, with a link to Learn for new visitors. */
+.bq-welcome {
+    padding: 0.875rem 1rem;
+    border-radius: 0.75rem;
+    background: var(--sl-color-accent-low);
+    color: var(--sl-color-white);
+}
+
+.bq-welcome p {
+    margin: 0;
+    line-height: 1.45;
+}
+
+.bq-welcome a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: var(--sl-color-text-accent);
+    text-decoration: none;
+}
+
+.bq-welcome a:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 50rem) {
+    .bq-welcome {
+        padding: 1.25rem 1.5rem;
+        font-size: var(--sl-text-lg);
+    }
+}
+
+:root:has(.bq-hub) h1.page-title .event-title-text > p {
+    margin: 0.25rem 0 0;
+    color: var(--sl-color-gray-3);
+}
+
+.bq-tiles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+@media (min-width: 50rem) {
+    .bq-tiles {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+    }
+}
+
+.bq-tile {
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+    padding: 0.75rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 1rem;
+    background: var(--bq-surface);
+    color: var(--sl-color-white);
+    text-decoration: none;
+    box-shadow: var(--sl-shadow-sm);
+}
+
+.bq-tile:hover {
+    border-color: var(--sl-color-accent);
+    color: var(--sl-color-white);
+}
+
+@media (min-width: 50rem) {
+    .bq-tile {
+        padding: 1.25rem;
+        gap: 0.625rem;
+    }
+}
+
+.bq-chip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.75rem;
+    background: var(--sl-color-accent-low);
+    color: var(--sl-color-text-accent);
+    font-size: 1.125rem;
+}
+
+.bq-tile .bq-chip {
+    width: 2.25rem;
+    height: 2.25rem;
+    font-size: 1rem;
+}
+
+.bq-tile-label {
+    font-size: 1.0625rem;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.bq-tile-desc {
+    font-size: 0.8125rem;
+    line-height: 1.35;
+    color: var(--sl-color-gray-3);
+}
+
+@media (min-width: 50rem) {
+    .bq-tile .bq-chip {
+        width: 2.75rem;
+        height: 2.75rem;
+        font-size: 1.25rem;
+    }
+
+    .bq-tile-label {
+        font-size: 1.1875rem;
+    }
+
+    .bq-tile-desc {
+        font-size: 0.875rem;
+    }
+}
+
+.bq-admin-row {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+    padding: 0.625rem 1rem;
+    border: 1px dashed var(--sl-color-gray-4);
+    border-radius: 0.875rem;
+    color: var(--sl-color-white);
+    text-decoration: none;
+}
+
+.bq-admin-row:hover {
+    color: var(--sl-color-white);
+    border-color: var(--sl-color-accent);
+}
+
+.bq-admin-row .bq-tile-label {
+    font-size: 0.9375rem;
+}
+
+/* ---------- Happening Now ---------- */
+
+.bq-happening-now {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 0.625rem;
+    min-height: 3rem;
+    padding: 0.5rem 0.875rem;
+    border: 1px solid #f6c9a8;
+    border-radius: 0.875rem;
+    background: #fff1e7;
+    color: #7a2e06;
+    text-decoration: none;
+    font-size: 0.9375rem;
+}
+
+.bq-happening-now:hover {
+    color: #7a2e06;
+    border-color: #d9480f;
+}
+
+.bq-happening-dot {
+    flex: none;
+    width: 0.625rem;
+    height: 0.625rem;
+    border-radius: 50%;
+    background: #d9480f;
+    box-shadow: 0 0 0 4px rgba(217, 72, 15, 0.18);
+}
+
+.bq-happening-text {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 700;
+}
+
+.bq-happening-filter {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    flex: none;
+    padding: 0.125rem 0.5rem;
+    border: 1px solid #f6c9a8;
+    border-radius: 999px;
+    background: #fff;
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+
+.bq-happening-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    flex: none;
+    margin-inline-start: auto;
+    font-weight: 700;
+}
+
+.bq-happening-now a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.bq-happening-now a:hover {
+    text-decoration: underline;
+}
+
+a.bq-happening-now:hover {
+    text-decoration: none;
+}
+
+.bq-happening-trophy {
+    flex: none;
+    color: #b7791f;
+}
+
+.bq-happening-details {
+    font-weight: 400;
+}
+
+.bq-happening-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    flex: none;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Upcoming Nationals sit at the right end of the line. */
+.bq-happening-push {
+    margin-inline-start: auto;
+}
+
+.bq-hn-short {
+    display: none;
+}
+
+@media (max-width: 40rem) {
+    .bq-hn-full {
+        display: none;
+    }
+
+    .bq-hn-short {
+        display: inline;
+    }
+
+    .bq-happening-now .bq-happening-link .bq-hn-short {
+        display: inline;
+    }
+}
+
+/* ---------- Task Hubs ---------- */
+
+.bq-hub {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.bq-hub-intro {
+    margin: 0;
+    color: var(--sl-color-gray-3);
+}
+
+/* The rest of the hub subtitle's reset from the page title's description (shared rules are above). */
+:root:has(.bq-hub) h1.page-title .event-title-text > p {
+    font-size: var(--sl-text-base);
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: normal;
+}
+
+.bq-hub h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--sl-color-white);
+}
+
+.bq-hub h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--sl-color-white);
+}
+
+.bq-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+    gap: 0.75rem;
+}
+
+.bq-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 1rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.875rem;
+    background: var(--bq-surface);
+    color: var(--sl-color-white);
+    text-decoration: none;
+}
+
+a.bq-card:hover {
+    border-color: var(--sl-color-accent);
+    color: var(--sl-color-white);
+}
+
+.bq-card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    min-width: 0;
+}
+
+.bq-card-title {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.bq-card-desc {
+    font-size: 0.875rem;
+    color: var(--sl-color-gray-3);
+}
+
+/* The On this page row of jump buttons (D30). */
+.bq-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.bq-jump a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    min-height: 2.5rem;
+    padding: 0 0.875rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 999px;
+    color: var(--sl-color-white);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.bq-jump a:hover {
+    border-color: var(--sl-color-accent);
+}
+
+/* ---------- Program switch (D14) ---------- */
+
+.bq-switch {
+    display: inline-flex;
+    padding: 0.1875rem;
+    border-radius: 0.75rem;
+    background: var(--sl-color-gray-6);
+}
+
+.bq-switch button {
+    min-height: 2.5rem;
+    padding: 0 1.125rem;
+    border: 0;
+    border-radius: 0.5625rem;
+    background: transparent;
+    color: var(--sl-color-gray-2);
+    font: inherit;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+/* The acronyms until the script finds room for the full names (ProgramSwitch.astro). */
+.bq-switch:not([data-full]) .bq-switch-full,
+.bq-switch[data-full] .bq-switch-short {
+    display: none;
+}
+
+.bq-switch button[aria-pressed="true"] {
+    background: var(--sl-color-black);
+    color: var(--sl-color-white);
+    font-weight: 700;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+/* A line standing in for content one Program doesn't have, with a button that switches to the other. */
+.bq-program-pointer {
+    margin: 0;
+    color: var(--sl-color-gray-3);
+}
+
+.bq-program-pointer button {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--sl-color-text-accent);
+    font: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* Content for the Program that isn't chosen. */
+[data-bq-program-content][hidden] {
+    display: none !important;
+}
+
+:root {
+    --bq-surface: var(--sl-color-gray-6);
+}
+
+:root[data-theme="light"] {
+    --bq-surface: #ffffff;
+}
+
+/* ---------- Event List cards and sections (D18) ---------- */
+
+.bq-event-jump {
+    margin-top: 1rem;
+}
+
+.bq-event-section {
+    margin-top: 1.5rem;
+    scroll-margin-top: calc(var(--sl-nav-height) + 1rem);
+}
+
+.bq-event-section h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0 0 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--sl-color-white);
+}
+
+.bq-event-section .bq-count {
+    font-weight: 500;
+    color: var(--sl-color-gray-3);
+}
+
+.bq-event-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+}
+
+@media (min-width: 40rem) {
+    .bq-event-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 64rem) {
+    .bq-event-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+    }
+}
+
+.bq-event {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.875rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.75rem;
+    background: var(--bq-surface);
+    box-shadow: var(--sl-shadow-sm);
+}
+
+.bq-event-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.bq-event-logo {
+    width: 2.5rem;
+    height: 2.5rem;
+    flex-shrink: 0;
+}
+
+.bq-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.25rem 0.625rem;
+    border-radius: 999px;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.bq-status--live {
+    background: #b91c1c;
+    color: #fff;
+}
+
+.bq-status--open {
+    background: #005958;
+    color: #fff;
+}
+
+.bq-status--closing {
+    background: #fde68a;
+    color: #5c3d00;
+}
+
+.bq-status--upcoming,
+.bq-status--finished {
+    border: 1px solid var(--sl-color-gray-4);
+    color: var(--sl-color-white);
+}
+
+.bq-event-body {
+    flex: 1;
+}
+
+.bq-event-body p,
+.bq-event-body h3 {
+    margin: 0;
+}
+
+.bq-event-scope {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--sl-color-gray-3);
+}
+
+.bq-event-name {
+    font-size: 1.0625rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--sl-color-white);
+}
+
+.bq-event-meta {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-top: 0.25rem !important;
+    font-size: 0.875rem;
+    color: var(--sl-color-gray-2);
+}
+
+.bq-event-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.bq-event-actions .btn {
+    flex: 1 1 auto;
+    min-height: 2.5rem;
+    text-decoration: none;
+}
+
+.bq-event-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+    font-weight: 600;
+}
+
+/* ---------- Section Navigation: event workspace and collapse to icons (D28) ---------- */
+
+.bq-nav-heading {
+    margin: 0 0 0.25rem;
+    padding-inline: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--sl-color-gray-3);
+}
+
+/* The workspace's own list starts at the left edge rather than indented under a group. */
+.bq-workspace-nav > astro-island > ul > li {
+    margin-inline-start: 0 !important;
+    border-inline-start: 0 !important;
+    padding-inline-start: 0 !important;
+}
+
+.bq-nav-collapse {
+    display: none;
+}
+
+@media (min-width: 64rem) {
+    .bq-nav-collapse {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.375rem;
+        align-self: flex-start;
+        padding: 0.25rem 0.5rem;
+        border: 1px solid var(--sl-color-gray-5);
+        border-radius: 0.5rem;
+        background: transparent;
+        color: var(--sl-color-gray-2);
+        font: inherit;
+        font-size: var(--sl-text-xs);
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .bq-nav-collapse:hover {
+        border-color: var(--sl-color-accent);
+        color: var(--sl-color-white);
+    }
+
+    :root[data-bq-nav-collapsed] {
+        --sl-sidebar-width: 4rem;
+    }
+
+    :root[data-bq-nav-collapsed] .bq-nav-collapse {
+        align-self: center;
+    }
+
+    :root[data-bq-nav-collapsed] .bq-nav-collapse svg {
+        transform: rotate(180deg);
+    }
+
+    /* Labels stay in the accessibility tree; each item's title shows its name on hover. */
+    :root[data-bq-nav-collapsed] #starlight__sidebar a > span:not(:has(svg)),
+    :root[data-bq-nav-collapsed] #starlight__sidebar summary .group-label > span:not(:has(svg)),
+    :root[data-bq-nav-collapsed] .bq-nav-collapse > span,
+    :root[data-bq-nav-collapsed] .bq-nav-heading {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+    }
+
+    :root[data-bq-nav-collapsed] #starlight__sidebar .badge,
+    :root[data-bq-nav-collapsed] #starlight__sidebar summary .caret {
+        display: none;
+    }
+
+    :root[data-bq-nav-collapsed] .sidebar-content {
+        padding-inline: 0.5rem;
+    }
+
+    /* Items inside a group keep a slim rule on their left, so they read as part of it. */
+    :root[data-bq-nav-collapsed] #starlight__sidebar ul ul li {
+        margin-inline-start: 0.25rem;
+        border-inline-start: 2px solid var(--sl-color-gray-5);
+        padding-inline-start: 0.125rem;
+    }
+
+    :root[data-bq-nav-collapsed] #starlight__sidebar a,
+    :root[data-bq-nav-collapsed] #starlight__sidebar summary {
+        justify-content: center;
+    }
+}
+
+/* Top-level workspace links match the size of the group headings beside them. */
+.bq-workspace-nav .large,
+.bq-workspace-nav > astro-island > ul > li > div > a {
+    font-size: var(--sl-text-base);
+    font-weight: 600;
+    color: var(--sl-color-white);
+}
+
+.bq-workspace-nav > astro-island > ul > li > div > a[aria-current="page"] {
+    color: var(--sl-color-text-invert);
+}
+
+/* Breadcrumb inside the event workspace, which hides Starlight's page title (D28). */
+.bq-crumb-row {
+    margin-bottom: 0.25rem;
+    font-size: var(--sl-text-sm);
+    font-weight: 600;
+    color: var(--sl-color-gray-3);
+}
+
+.bq-crumb-row .bq-crumb {
+    color: var(--sl-color-text-accent);
+    text-decoration: none;
+}
+
+.bq-crumb-row .bq-crumb:hover {
+    text-decoration: underline;
+}
+
+/* ---------- My registrations (D29) ---------- */
+
+.bq-my-registrations section + section {
+    margin-top: 2rem;
+}
+
+.bq-my-registrations h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--sl-color-white);
+}
+
+.bq-my-registrations .bq-count {
+    font-weight: 500;
+    color: var(--sl-color-gray-3);
+}
+
+.bq-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.25rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.75rem;
+    background: var(--bq-surface);
+}
+
+.bq-empty p {
+    margin: 0;
+}
+
+.bq-my-registrations-note {
+    margin: 1rem 0 0;
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-3);
+}
+
+/* ---------- Registration: guided steps, summary and church choice (Phase 2, R1, R2, R4) ---------- */
+
+.bq-reg-for {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0.625rem 0.875rem;
+    border-radius: 0.75rem;
+    background: var(--sl-color-accent-low);
+    color: var(--sl-color-white);
+}
+
+.bq-reg-for a {
+    margin-inline-start: auto;
+    font-weight: 600;
+}
+
+.bq-reg-step,
+.bq-reg-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.bq-reg-progress-label {
+    margin: 0 0 0.375rem;
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-2);
+}
+
+.bq-reg-progress ol {
+    display: flex;
+    gap: 0.25rem;
+    margin: 0;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.bq-reg-progress li {
+    flex: 1;
+    margin: 0 !important;
+    padding: 0;
+    list-style: none;
+}
+
+.bq-reg-progress li::marker {
+    content: none;
+}
+
+/* Each segment is a step; it's tall enough to tap. */
+.bq-reg-progress a {
+    display: block;
+    height: 1.5rem;
+    border-radius: 0.375rem;
+    background: linear-gradient(var(--sl-color-gray-5), var(--sl-color-gray-5)) center / 100% 0.5rem no-repeat;
+}
+
+.bq-reg-progress a.is-before,
+.bq-reg-progress a[aria-current="step"] {
+    background-image: linear-gradient(var(--sl-color-accent), var(--sl-color-accent));
+}
+
+.bq-reg-progress a[aria-current="step"] {
+    background-size: 100% 0.75rem;
+}
+
+.bq-reg-step-title,
+.bq-reg-summary h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--sl-color-white);
+}
+
+.bq-reg-lead {
+    margin: 0;
+}
+
+.bq-reg-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--sl-color-gray-5);
+}
+
+.bq-reg-nav .btn {
+    flex: 1 1 0;
+    max-width: 20rem;
+    height: auto;
+    min-height: 3.25rem;
+    padding-block: 0.5rem;
+    line-height: 1.25;
+    white-space: normal;
+    text-decoration: none;
+}
+
+/* Church choices (R2). */
+.bq-reg-churches {
+    display: grid;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+@media (min-width: 40rem) {
+    .bq-reg-churches {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.bq-reg-church {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 3.5rem;
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--sl-color-gray-5);
+    border-radius: 0.75rem;
+    background: var(--bq-surface);
+    color: var(--sl-color-white);
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+}
+
+.bq-reg-church:hover,
+.bq-reg-church.is-selected {
+    border-color: var(--sl-color-accent);
+}
+
+.bq-reg-church-text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.bq-reg-church-name {
+    font-weight: 700;
+}
+
+.bq-reg-church-location {
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-3);
+}
+
+.bq-reg-church-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: var(--sl-text-xs);
+    font-weight: 700;
+    color: var(--sl-color-text-accent);
+    white-space: nowrap;
+}
+
+/* Summary cards (R1) and the review recap (R4). */
+.bq-reg-cards {
+    display: grid;
+    gap: 0.5rem;
+}
+
+@media (min-width: 40rem) {
+    .bq-reg-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.bq-reg-card {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.875rem 1rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.75rem;
+    background: var(--bq-surface);
+    color: var(--sl-color-white);
+    text-decoration: none;
+}
+
+.bq-reg-card:hover {
+    border-color: var(--sl-color-accent);
+    color: var(--sl-color-white);
+}
+
+.bq-reg-card-icon {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    flex-shrink: 0;
+    border-radius: 0.625rem;
+    background: var(--sl-color-accent-low);
+    color: var(--sl-color-text-accent);
+}
+
+.bq-reg-card-text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.bq-reg-card-title {
+    font-weight: 700;
+}
+
+.bq-reg-card-status {
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-2);
+}
+
+.bq-reg-card-status.is-warning {
+    color: #b45309;
+}
+
+:root:not([data-theme="light"]) .bq-reg-card-status.is-warning {
+    color: #fbbf24;
+}
+
+.bq-reg-card-action {
+    font-size: var(--sl-text-sm);
+    font-weight: 700;
+    color: var(--sl-color-text-accent);
+}
+
+.bq-reg-payment h3 {
+    margin: 0.5rem 0;
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--sl-color-white);
+}
+
+/* Forms checklist (R4). */
+.bq-reg-forms {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.bq-reg-form-person h3 {
+    margin: 0 0 0.375rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--sl-color-white);
+}
+
+.bq-reg-form-person ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.bq-reg-form-person li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    margin: 0 !important;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--sl-color-gray-5);
+}
+
+.bq-reg-form-name {
+    flex: 1 1 12rem;
+}
+
+.bq-reg-form-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: var(--sl-text-sm);
+    font-weight: 600;
+    color: var(--sl-color-gray-2);
+}
+
+.bq-reg-form-status.is-done {
+    color: var(--sl-color-text-accent);
+}
+
+/* Signed-out Register (R2). */
+.bq-reg-signin {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 40rem;
+}
+
+.bq-reg-signin-body h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0 0 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--sl-color-white);
+}
+
+.bq-reg-signin-body p {
+    margin: 0 0 1rem;
+}
+
+/* ---------- Registration: people and teams (Phase 2, R3) ---------- */
+
+.bq-people-add {
+    align-self: flex-start;
+    min-height: 3rem;
+    font-size: 1rem;
+}
+
+@media (max-width: 39.99rem) {
+    .bq-people-add {
+        width: 100%;
+    }
+}
+
+.bq-people {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+}
+
+@media (min-width: 40rem) {
+    .bq-people {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 64rem) {
+    .bq-people {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.bq-person {
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+    padding: 0.875rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.75rem;
+    background: var(--bq-surface);
+}
+
+.bq-person-name {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--sl-color-white);
+}
+
+.bq-person-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: auto;
+    padding-top: 0.375rem;
+}
+
+.bq-person-actions .btn {
+    min-height: 2.5rem;
+}
+
+.bq-people-empty {
+    margin: 0.75rem 0 0;
+    color: var(--sl-color-gray-3);
+    font-style: italic;
+}
+
+/* On phones, registration dialogs are full-screen sheets with Done and Cancel always in reach (R3). */
+@media (max-width: 39.99rem) {
+    .modal-box.bq-sheet {
+        width: 100vw;
+        max-width: 100vw;
+        height: 100dvh;
+        max-height: 100dvh;
+        border-radius: 0;
+        display: flex;
+        flex-direction: column;
+        overflow-y: auto;
+    }
+
+    /* The person dialog's footer sits inside its form, so the form fills the sheet. */
+    .modal-box.bq-sheet > form {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+    }
+
+    .modal-box.bq-sheet .bq-sheet-footer {
+        position: sticky;
+        bottom: calc(-1 * var(--modal-box-padding, 1.5rem));
+        margin-top: auto;
+        padding-block: 0.75rem;
+        background: inherit;
+        border-top: 1px solid var(--sl-color-gray-5);
+    }
+
+    .modal-box.bq-sheet .bq-sheet-footer .btn {
+        flex: 1 1 auto;
+        min-height: 3rem;
+    }
+}
+
+.bq-person ul {
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.bq-person li {
+    margin: 0 !important;
+}
+
+.bq-person li::marker {
+    content: none;
+}

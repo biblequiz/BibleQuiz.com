@@ -8,3 +8,18 @@
 @import "tailwindcss";
 
 @plugin "daisyui";
+
+/* The site's teal primary color, as in global.css. */
+@plugin "daisyui/theme" {
+    name: "light";
+    default: true;
+    --color-primary: #005958;
+    --color-primary-content: #ffffff;
+}
+
+/* No `prefersdark: true`, as in global.css: feedback.astro always sets data-theme, and a prefersdark theme would override its "light". */
+@plugin "daisyui/theme" {
+    name: "dark";
+    --color-primary: #65b2b0;
+    --color-primary-content: #001d1d;
+}

@@ -1,0 +1,70 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+// @ts-ignore
+import type { StarlightPageFrontmatter } from "@astrojs/starlight/types";
+
+import FontAwesomeIcon from "components/FontAwesomeIcon";
+import LiveAndUpcomingApp from "components/apps/liveAndUpcoming/LiveAndUpcomingApp.astro";
+import NewLookDialog, { isNewLookDialogActive } from "components/NewLookDialog";
+import { getDocPage } from "utils/DocPages";
+import { getAstroRootSourcePath, tryReadFileAsJson } from "utils/FileSystem";
+import { getNationalsPageHref } from "utils/SeasonPages";
+import { getSeasons } from "utils/Seasons";
+import type { EventTypeList } from "types/EventTypes";
+
+/**
+ * Live & upcoming events (Task 1): today's scores, schedules and registration. The Event List
+ * itself is unchanged in Phase 1; it moved here from the home page (D3).
+ */
+
+const frontmatter: StarlightPageFrontmatter = {
+    title: "Live & upcoming events",
+    description: "Scores for events happening today, schedules, and registration for upcoming JBQ and TBQ events.",
+    template: "doc",
+    tableOfContents: false,
+};
+
+// The current season's list of TBQ invitational tournaments and training events, which the
+// left sidebar used to link to. Only TBQ has one.
+const [, currentSeason] = await getSeasons(import.meta.url);
+const tbqSeasonEvents = await getDocPage(`tbq/seasons/${currentSeason}/events`);
+
+// This season's Nationals, for each Program whose Nationals page exists yet, named as its event is
+// once the event has been created.
+const seasonEventData = await tryReadFileAsJson<EventTypeList>(
+    `${await getAstroRootSourcePath(import.meta.url)}/data/generated/seasons/${currentSeason}/events.json`);
+const nationals = (
+    await Promise.all(
+        ([["jbq", "JBQ National Festival"], ["tbq", "TBQ National Finals"]] as const).map(async ([program, fallbackName]) => {
+            const href = await getNationalsPageHref(program, currentSeason);
+            const eventName = seasonEventData?.[program]?.["nationals/results/"]?.name;
+            return href ? { href, name: eventName ?? fallbackName } : null;
+        }),
+    )
+).filter((n) => n !== null);
+---
+
+<StarlightPage frontmatter={frontmatter}>
+    <div class="not-content bq-wide bq-hub">
+        <div class="bq-jump">
+            <a href="/quizzer-search/"><FontAwesomeIcon icon="fas faMagnifyingGlass" /> Find a quizzer</a>
+            <a href="/scores/"><FontAwesomeIcon icon="fas faTrophy" /> Past scores</a>
+            {
+                nationals.map((n) => (
+                    <a href={n.href}><FontAwesomeIcon icon="fas faTrophy" /> {n.name}</a>
+                ))
+            }
+            {
+                tbqSeasonEvents && (
+                    <a href={tbqSeasonEvents.href}><FontAwesomeIcon icon="fas faShuttleVan" /> TBQ tournaments &amp; training</a>
+                )
+            }
+        </div>
+
+        <div id="live">
+            <LiveAndUpcomingApp />
+        </div>
+    </div>
+
+    {isNewLookDialogActive() && <NewLookDialog client:only="react" page="events" />}
+</StarlightPage>

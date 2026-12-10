@@ -23,6 +23,7 @@ interface Props {
  * dialog, over the header button (in a corner when the header has none, as on a phone, or the dialog's box covers it). It is left out of screenshots,
  * like the sheet.
  * Starlight's search gets no copy: it closes on any click outside its box, and on a phone its Cancel is where the copy would go.
+ * Nor does the Menu: it has its own Give feedback button, and on a phone its Close is where the copy would go (ModernApps#2663).
  */
 export default function FeedbackButton({ mobile = false }: Props) {
     const auth = AuthManager.useNanoStore();
@@ -38,8 +39,9 @@ export default function FeedbackButton({ mobile = false }: Props) {
 
     const open = () => {
         if (prefersSheet() || !openFeedbackWindow()) {
-            // The phone menu, where this button is, closes first: a screenshot is of the page, not the menu.
+            // The phone menu or the Menu, where this button is, closes first: a screenshot is of the page, not the menu.
             document.querySelector<HTMLButtonElement>('starlight-menu-button[aria-expanded="true"] button')?.click();
+            document.querySelector<HTMLDialogElement>("#bq-menu-dialog[open]")?.close();
             setSheetOpen(true);
         }
     };
@@ -55,7 +57,8 @@ export default function FeedbackButton({ mobile = false }: Props) {
                 <FontAwesomeIcon icon="fas faCommentDots" />
                 <span>Give feedback</span>
             </button>
-            {dialog && <DialogCopy dialog={dialog} headerButton={button} onClick={open} />}
+            {/* Not in the Menu: it has its own Give feedback button, and the copy's corner is its Close button. */}
+            {dialog && dialog.id !== "bq-menu-dialog" && <DialogCopy dialog={dialog} headerButton={button} onClick={open} />}
             {/* On the body: the header's button is hidden on a phone, and a dialog in something hidden doesn't show even when it's modal. */}
             {sheetOpen && createPortal(<FeedbackSheet getBridge={() => bridge.current} onClose={() => setSheetOpen(false)} />, document.body)}
         </>

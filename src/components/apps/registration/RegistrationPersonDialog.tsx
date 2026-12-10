@@ -363,7 +363,7 @@ export default function RegistrationPersonDialog({
     return (
         <>
             <dialog ref={dialogRef} className="modal">
-                <div className="modal-box w-11/12 max-w-full md:w-3/4 lg:w-1/2">
+                <div className="modal-box bq-sheet w-11/12 max-w-full md:w-3/4 lg:w-1/2">
                     <h3 className="font-bold text-lg flex items-center gap-2">
                         <FontAwesomeIcon icon="fas faUser" />
                         <span>{title}</span>
@@ -528,7 +528,7 @@ export default function RegistrationPersonDialog({
                             disabled={readOnly}
                         />
 
-                        <div className="mt-4 flex flex-wrap gap-2 justify-end">
+                        <div className="bq-sheet-footer mt-4 flex flex-wrap gap-2 justify-end">
                             {existingPerson && !readOnly && (
                                 <button
                                     type="button"
@@ -545,11 +545,11 @@ export default function RegistrationPersonDialog({
                                 {isSaving
                                     ? <span className="loading loading-spinner loading-xs"></span>
                                     : <FontAwesomeIcon icon="fas faCheck" />}
-                                Save
+                                Done
                             </button>
                             <button
                                 type="button"
-                                className="btn btn-warning mt-0"
+                                className="btn btn-outline mt-0"
                                 disabled={isSaving}
                                 onClick={() => onClose(null)}>
                                 Cancel

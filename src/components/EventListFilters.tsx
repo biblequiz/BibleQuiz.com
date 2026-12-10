@@ -15,7 +15,7 @@ interface Props {
   allowTypeFilter?: boolean;
 }
 
-const FILTERS_STORAGE_KEY = "event-list-filters--";
+export const FILTERS_STORAGE_KEY = "event-list-filters--";
 
 const setSharedStateAndPersist = (newFilters: EventFilterConfiguration) => {
   $eventFilters.set(newFilters);
@@ -119,6 +119,7 @@ export default function EventListFilters({
   const [typeFilterOverride, setTypeFilterOverride] = useState<string | undefined>(currentEventFilters?.typeFilterOverride);
   const [urlPrefix, setUrlPrefix] = useState<string | undefined>(currentEventFilters?.urlPrefix);
   const [season, setSeason] = useState<number | undefined>(seasons ? (currentEventFilters?.season ?? seasons[1]) : undefined);
+  // Asks for a default location (state, then district) on every visit until one is saved (D30's exception).
   const [showDefaultDialog, setShowDefaultDialog] = useState<boolean>(() => !getDefaultRegionAndDistrict());
 
   useEffect(() => {
@@ -376,17 +377,16 @@ export default function EventListFilters({
             <option value="other/">Local</option>
             <option value="reports/">Reports</option>
           </select>
-          {!hasFilters && (
-            <div className="mt-0">
-              <button
-                type="button"
-                className="btn btn-sm btn-outline mt-0"
-                onClick={() => setShowDefaultDialog(true)}>
-                <FontAwesomeIcon icon={`fas faHouse`} />
-                Set Default Location
-              </button>
-            </div>
-          )}
+          {/* Always shown: it's the only way to open the dialog, including after picking a filter. */}
+          <div className="mt-0">
+            <button
+              type="button"
+              className="btn btn-sm btn-outline mt-0"
+              onClick={() => setShowDefaultDialog(true)}>
+              <FontAwesomeIcon icon={`fas faHouse`} />
+              Set Default Location
+            </button>
+          </div>
           {hasFilters && (
             <div className="mt-0">
               <button

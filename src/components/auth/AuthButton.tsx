@@ -7,7 +7,10 @@ import { sharedGlobalStatusToast } from "utils/SharedState";
 export enum AuthButtonType {
     Desktop,
     Mobile,
-    ProtectedRoute
+    ProtectedRoute,
+
+    /** The site header's account menu, shown at every screen size (D29). */
+    Header
 }
 
 interface Props {
@@ -18,9 +21,11 @@ export default function AuthButton({ type }: Props) {
 
     const authManager = AuthManager.useNanoStore();
 
-    const isMobile = type !== AuthButtonType.Desktop;
+    const isHeader = type === AuthButtonType.Header;
+    const isMobile = type !== AuthButtonType.Desktop && !isHeader;
     const isActiveViewportForType =
         type === AuthButtonType.ProtectedRoute ||
+        isHeader ||
         (typeof window !== "undefined" &&
             window.matchMedia(type === AuthButtonType.Desktop ? "(min-width: 1024px)" : "(max-width: 1023px)").matches);
 
@@ -29,11 +34,15 @@ export default function AuthButton({ type }: Props) {
     if (authManager.popupType === PopupType.LoginRequired) {
         buttonElement = (
             <button
-                className="btn btn-primary mt-0 mb-0"
+                // In the header, outlined like its other buttons: the header is the primary color itself.
+                className={isHeader ? "btn btn-sm h-10 m-0 btn-ghost border border-white/40 text-white" : "btn btn-primary mt-0 mb-0"}
                 onClick={() => {
                     authManager.login();
                 }}>
-                Sign In Again
+                {isHeader
+                    // Below 50rem the header has room only for "Sign in" beside Menu (ModernApps#2663).
+                    ? <><span className="max-[50rem]:hidden">Sign In Again</span><span className="min-[50rem]:hidden">Sign in</span></>
+                    : "Sign In Again"}
             </button>);
     }
     else if (authManager.popupType != PopupType.None || authManager.isRetrievingProfile) {
@@ -45,7 +54,8 @@ export default function AuthButton({ type }: Props) {
 
         buttonElement = (
             <>
-                <div className={`w-${isMobile ? "full" : "24 text-xs"} text-center`}>
+                {/* Narrower in the header below 50rem, so Menu stays on screen on 320px phones (ModernApps#2663). */}
+                <div className={`${isMobile ? "w-full" : `w-24 text-xs${isHeader ? " max-[50rem]:w-16" : ""}`} text-center`}>
                     <div>{busyLabel}</div>
                     <progress className="progress"></progress>
                     {type === AuthButtonType.ProtectedRoute && (
@@ -80,18 +90,33 @@ export default function AuthButton({ type }: Props) {
             (userProfile.districtPermissions && Object.keys(userProfile.districtPermissions).length > 0) ||
             (userProfile.churchPermissions && userProfile.churchPermissions.size > 0));
         const canManagePayouts = !authManager.isImpersonating && userProfile.isPayoutManager;
-        const buttonClassName = authManager.isImpersonating ? "btn btn-error text-white m-1" : "btn btn-primary m-1";
+        // In the header the name is capped narrower at 76-85rem, where it shares the row with the Task links.
+        // Below 50rem, where search is also just an icon, it is an icon-only square so Menu stays on screen on phones
+        // (ModernApps#2663), and the name heads the dropdown instead.
+        const buttonClassName = isHeader
+            ? `btn btn-sm h-10 m-0 max-[50rem]:w-10 max-[50rem]:px-0 max-w-40 md:max-w-60 min-[76rem]:max-w-40 min-[85rem]:max-w-60 ${authManager.isImpersonating ? "btn-error text-white" : "btn-ghost border border-white/40 text-white"}`
+            : authManager.isImpersonating ? "btn btn-error text-white m-1" : "btn btn-primary m-1";
         const buttonLabel = authManager.isImpersonating ? `Impersonating: ${displayName}` : displayName;
 
         buttonElement = (
-            <div className={`dropdown dropdown-${isMobile ? "start" : "end"}`}>
-                <div tabIndex={0} role="button" className={buttonClassName}>
-                    <FontAwesomeIcon icon={authManager.isImpersonating ? "fas faUserSecret" : "fas faUser"} />&nbsp;{buttonLabel}
+            // Whole class names, so Tailwind generates both: with `dropdown-${...}` it generated neither, and the dropdown
+            // ran off the right edge under the icon-only header button.
+            <div className={`dropdown ${isMobile ? "dropdown-start" : "dropdown-end"}`}>
+                <div tabIndex={0} role="button" className={buttonClassName} aria-label={isHeader ? buttonLabel : undefined}>
+                    <FontAwesomeIcon icon={authManager.isImpersonating ? "fas faUserSecret" : "fas faUser"} />
+                    {isHeader
+                        ? <span className="truncate hidden min-[50rem]:inline">&nbsp;{buttonLabel}</span>
+                        : <>&nbsp;<span className="truncate">{buttonLabel}</span></>}
                 </div>
                 <ul
                     tabIndex={0}
                     className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
                 >
+                    {isHeader && (
+                        <li className="menu-title text-base-content min-[50rem]:hidden">
+                            <span className="truncate">{buttonLabel}</span>
+                        </li>
+                    )}
                     <li>
                         <a
                             href="/admin/profile"
@@ -100,6 +125,16 @@ export default function AuthButton({ type }: Props) {
                             My Profile
                         </a>
                     </li>
+                    {isHeader && (
+                        <li>
+                            <a
+                                href="/my-registrations/"
+                                className="text-base-content">
+                                <FontAwesomeIcon icon="fas faClipboardList" />
+                                My registrations
+                            </a>
+                        </li>
+                    )}
                     {authManager.isImpersonating && (
                         <li className="text-base-content">
                             <a
@@ -121,7 +156,17 @@ export default function AuthButton({ type }: Props) {
                             </a>
                         </li>
                     )}
-                    {hasPermissions && (
+                    {isHeader && (hasPermissions || canManagePayouts) && (
+                        <li>
+                            <a
+                                href="/manage/"
+                                className="text-base-content">
+                                <FontAwesomeIcon icon="fas faLock" />
+                                Manage events, people &amp; more
+                            </a>
+                        </li>
+                    )}
+                    {!isHeader && hasPermissions && (
                         <li>
                             <a
                                 href="/admin/permissions"
@@ -131,7 +176,7 @@ export default function AuthButton({ type }: Props) {
                             </a>
                         </li>
                     )}
-                    {canManagePayouts && (
+                    {!isHeader && canManagePayouts && (
                         <li>
                             <a
                                 href="/admin/payouts"
@@ -166,29 +211,51 @@ export default function AuthButton({ type }: Props) {
             : isMobile ? "flex flex-col gap-2 w-full" : "flex gap-2";
 
         buttonElement = (
-            <div className={layoutClassName}>
-                <button
-                    className="btn btn-primary mt-0 mb-0"
-                    disabled={isBusy}
-                    onClick={() => {
-                        authManager.login();
-                    }}>
-                    Sign In
-                </button>
-                <button
-                    className="btn btn-outline btn-primary mt-0 mb-0"
-                    disabled={isBusy}
-                    onClick={() => {
-                        authManager.login(true);
-                    }}>
-                    {isProtectedRoute ? "New here? Create an account" : "Create Account"}
-                </button>
-                {isProtectedRoute && (
-                    <p className="text-sm text-base-content/70 max-w-xs m-0">
-                        Students: on the next screen choose <strong>Sign up with Google</strong> if you have
-                        a Gmail account.
-                    </p>)}
-            </div>);
+            isHeader
+                ? (
+                    // "Create account" joins "Sign in" only from 80rem: below that it doesn't fit beside the Task links (76rem and up).
+                    <div className="flex gap-2">
+                        <button
+                            className="btn btn-sm h-10 m-0 btn-ghost border border-white/40 text-white"
+                            disabled={isBusy}
+                            onClick={() => {
+                                authManager.login();
+                            }}>
+                            Sign in
+                        </button>
+                        <button
+                            className="btn btn-sm h-10 m-0 btn-ghost text-white hidden min-[80rem]:inline-flex"
+                            disabled={isBusy}
+                            onClick={() => {
+                                authManager.login(true);
+                            }}>
+                            Create account
+                        </button>
+                    </div>)
+                : (
+                    <div className={layoutClassName}>
+                        <button
+                            className="btn btn-primary mt-0 mb-0"
+                            disabled={isBusy}
+                            onClick={() => {
+                                authManager.login();
+                            }}>
+                            Sign In
+                        </button>
+                        <button
+                            className="btn btn-outline btn-primary mt-0 mb-0"
+                            disabled={isBusy}
+                            onClick={() => {
+                                authManager.login(true);
+                            }}>
+                            {isProtectedRoute ? "New here? Create an account" : "Create Account"}
+                        </button>
+                        {isProtectedRoute && (
+                            <p className="text-sm text-base-content/70 max-w-xs m-0">
+                                Students: on the next screen choose <strong>Sign up with Google</strong> if you have
+                                a Gmail account.
+                            </p>)}
+                    </div>));
     }
 
     if (isMobile) {

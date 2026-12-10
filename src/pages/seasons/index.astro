@@ -1,0 +1,158 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+// @ts-ignore
+import type { StarlightPageFrontmatter } from "@astrojs/starlight/types";
+
+import ProgramSwitch from "components/tasks/ProgramSwitch.astro";
+import { getSeasonSummaries, type Program, type SeasonSummary } from "utils/SeasonPages";
+import { getCurrentSeason } from "utils/Seasons";
+
+/**
+ * Previous seasons: every season before the Current Season, newest first, each with links to the
+ * pages its folder holds (overview, results, Nationals, writers' tips, rules and so on). Study &
+ * practice and Past scores & history cover the Current Season and link here for the rest.
+ *
+ * Everything is read from the content folders, so a season moves here on its own when the next
+ * season's folder is added. Pages link to their season's block as /seasons/#<program>-<season>.
+ */
+
+const frontmatter: StarlightPageFrontmatter = {
+    title: "Previous seasons",
+    description: "Results, Nationals, study material and rules from every past JBQ and TBQ season.",
+    template: "doc",
+    tableOfContents: false,
+};
+
+const currentSeason = await getCurrentSeason(import.meta.url);
+
+const programs: { id: Program; seasons: SeasonSummary[] }[] = [
+    { id: "jbq", seasons: await getSeasonSummaries("jbq", currentSeason) },
+    { id: "tbq", seasons: await getSeasonSummaries("tbq", currentSeason) },
+];
+
+/** Groups seasons by decade for the jump links (the 2020s, the 2010s, ...). */
+function decadesOf(seasons: SeasonSummary[]): number[] {
+    return [...new Set(seasons.map((s) => Math.floor(s.season / 10) * 10))];
+}
+---
+
+<StarlightPage frontmatter={frontmatter}>
+    <div class="not-content bq-wide bq-hub">
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem;">
+            <ProgramSwitch />
+        </div>
+
+        {
+            programs.map((program) => (
+                <div data-bq-program-content={program.id} hidden class="bq-hub">
+                    {program.seasons.length === 0 && <p>No previous seasons yet.</p>}
+                    {decadesOf(program.seasons).length > 1 && (
+                        <div class="bq-jump" aria-label="Jump to a decade">
+                            {decadesOf(program.seasons).map((decade) => (
+                                <a href={`#${program.id}-${decade}s`}>{decade}s</a>
+                            ))}
+                        </div>
+                    )}
+                    <div class="bq-seasons">
+                        {program.seasons.map((s, i) => {
+                            const decade = Math.floor(s.season / 10) * 10;
+                            const startsDecade = i === 0 || Math.floor(program.seasons[i - 1].season / 10) * 10 !== decade;
+                            return (
+                                <section class="bq-season" id={`${program.id}-${s.season}`}>
+                                    {startsDecade && <span id={`${program.id}-${decade}s`} class="bq-season-anchor" />}
+                                    <h2 class="bq-season-title">
+                                        {s.label}
+                                        {s.material && <span class="bq-season-material"> · {s.material}</span>}
+                                    </h2>
+                                    <div class="bq-season-links">
+                                        {s.links.map((link) => <a href={link.href}>{link.label}</a>)}
+                                    </div>
+                                </section>
+                            );
+                        })}
+                    </div>
+                </div>
+            ))
+        }
+    </div>
+</StarlightPage>
+
+<style>
+    .bq-seasons {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .bq-season {
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0.25rem 1rem;
+        padding: 0.625rem 0;
+        border-bottom: 1px solid var(--sl-color-gray-6);
+        scroll-margin-top: calc(var(--sl-nav-height, 4rem) + 1rem);
+    }
+
+    .bq-season:target {
+        background: var(--sl-color-accent-low);
+    }
+
+    .bq-season-anchor {
+        position: absolute;
+        top: 0;
+        left: 0;
+        scroll-margin-top: calc(var(--sl-nav-height, 4rem) + 1rem);
+    }
+
+    .bq-season-title {
+        flex: 0 0 auto;
+        min-width: 7rem;
+        margin: 0;
+        font-size: var(--sl-text-base);
+        font-weight: 700;
+    }
+
+    .bq-season-material {
+        font-weight: 400;
+        color: var(--sl-color-gray-2);
+    }
+
+    .bq-season-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 0.875rem;
+        font-size: var(--sl-text-sm);
+    }
+
+    .bq-season-links a {
+        font-weight: 600;
+        color: var(--sl-color-text-accent);
+        text-decoration: none;
+    }
+
+    .bq-season-links a:hover {
+        text-decoration: underline;
+    }
+</style>
+
+<script>
+    // A link to one season (/seasons/#tbq-2025) or Program (/seasons/#tbq) shows that Program first, since its block is hidden
+    // while the other Program is chosen.
+    function showLinkedSeason() {
+        const match = /^#(jbq|tbq)(-|$)/.exec(window.location.hash);
+        if (!match) {
+            return;
+        }
+
+        const button = document.querySelector<HTMLButtonElement>(`bq-program-switch button[data-program="${match[1]}"]`);
+        if (button && button.getAttribute("aria-pressed") !== "true") {
+            button.click();
+        }
+
+        document.getElementById(decodeURIComponent(window.location.hash.slice(1)))?.scrollIntoView();
+    }
+
+    window.addEventListener("hashchange", showLinkedSeason);
+    customElements.whenDefined("bq-program-switch").then(showLinkedSeason);
+</script>

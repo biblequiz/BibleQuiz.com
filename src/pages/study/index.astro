@@ -1,0 +1,207 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+// @ts-ignore
+import type { StarlightPageFrontmatter } from "@astrojs/starlight/types";
+
+import FontAwesomeIcon from "components/FontAwesomeIcon";
+import ProgramSwitch from "components/tasks/ProgramSwitch.astro";
+import { getDocPage, getDocPagesUnder } from "utils/DocPages";
+import { getSeasons } from "utils/Seasons";
+import { getNationalsPageHref } from "utils/SeasonPages";
+
+/**
+ * Study, practice, and compete (Task 4, D21): this season's material, practice questions, training,
+ * and the season's tournaments and training events.
+ */
+
+const frontmatter: StarlightPageFrontmatter = {
+    title: "Study, practice, and compete",
+    description: "This season's material, practice questions, training, tournaments and study tools for JBQ and TBQ.",
+    template: "doc",
+    tableOfContents: false,
+};
+
+const [nextSeason, currentSeason] = await getSeasons(import.meta.url);
+const seasonLabel = (season: number) => `${season - 1}–${String(season).slice(-2)}`;
+
+const tbqSeason = await getDocPage(`tbq/seasons/${currentSeason}`);
+const tbqSeasonPages = (await getDocPagesUnder(`tbq/seasons/${currentSeason}/`, /\/(results|events|rules|nationals)(\/|$)/))
+    .filter((p) => p.href !== tbqSeason?.href);
+const tbqNextSeason = await getDocPage(`tbq/seasons/${nextSeason}`);
+const training = await getDocPagesUnder("tbq/training/");
+
+// Compete: the current season's invitational tournaments and training events, and its Nationals.
+const tbqSeasonEvents = await getDocPage(`tbq/seasons/${currentSeason}/events`);
+const tbqNationals = await getNationalsPageHref("tbq", currentSeason);
+const jbqNationals = await getNationalsPageHref("jbq", currentSeason);
+---
+
+<StarlightPage frontmatter={frontmatter}>
+    <div class="not-content bq-wide bq-hub">
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem;">
+            <ProgramSwitch />
+        </div>
+
+        <div data-bq-program-content="tbq" hidden class="bq-hub">
+            <section>
+                <h2>This season: {seasonLabel(currentSeason)}</h2>
+                <div class="bq-cards">
+                    {
+                        tbqSeason && (
+                            <a class="bq-card" href={tbqSeason.href}>
+                                <span class="bq-chip"><FontAwesomeIcon icon="fas faBookBible" /></span>
+                                <span class="bq-card-text">
+                                    <span class="bq-card-title">Season overview &amp; material</span>
+                                    <span class="bq-card-desc">What to study, material breakdown and scripture updates</span>
+                                </span>
+                            </a>
+                        )
+                    }
+                    {
+                        tbqSeasonPages.map((page) => (
+                            <a class="bq-card" href={page.href}>
+                                <span class="bq-card-text"><span class="bq-card-title">{page.title}</span></span>
+                            </a>
+                        ))
+                    }
+                    <a class="bq-card" href="/downloads/#rules">
+                        <span class="bq-chip"><FontAwesomeIcon icon="fas faBook" /></span>
+                        <span class="bq-card-text">
+                            <span class="bq-card-title">Rules &amp; downloads</span>
+                            <span class="bq-card-desc">This season's rules, Just the Essentials, scoresheets and forms</span>
+                        </span>
+                    </a>
+                    <a class="bq-card" href="/seasons/#tbq">
+                        <span class="bq-chip"><FontAwesomeIcon icon="fas faClockRotateLeft" /></span>
+                        <span class="bq-card-text">
+                            <span class="bq-card-title">Previous seasons</span>
+                            <span class="bq-card-desc">Material, Nationals, results and rules from past seasons</span>
+                        </span>
+                    </a>
+                    {
+                        tbqNextSeason && (
+                            <a class="bq-card" href={tbqNextSeason.href}>
+                                <span class="bq-card-text">
+                                    <span class="bq-card-title">Next season ({seasonLabel(nextSeason)}) →</span>
+                                    <span class="bq-card-desc">Get a head start on next year's material</span>
+                                </span>
+                            </a>
+                        )
+                    }
+                </div>
+            </section>
+
+            {
+                (tbqSeasonEvents || tbqNationals) && (
+                    <section>
+                        <h2>Compete</h2>
+                        <div class="bq-cards">
+                            {
+                                tbqSeasonEvents && (
+                                    <a class="bq-card" href={tbqSeasonEvents.href}>
+                                        <span class="bq-chip"><FontAwesomeIcon icon="fas faShuttleVan" /></span>
+                                        <span class="bq-card-text">
+                                            <span class="bq-card-title">Tournaments &amp; training events ({seasonLabel(currentSeason)})</span>
+                                            <span class="bq-card-desc">Invitational tournaments and training conferences this season</span>
+                                        </span>
+                                    </a>
+                                )
+                            }
+                            {
+                                tbqNationals && (
+                                    <a class="bq-card" href={tbqNationals}>
+                                        <span class="bq-chip"><FontAwesomeIcon icon="fas faTrophy" /></span>
+                                        <span class="bq-card-text">
+                                            <span class="bq-card-title">Nationals ({seasonLabel(currentSeason)})</span>
+                                            <span class="bq-card-desc">The National Finals: information, special events and results</span>
+                                        </span>
+                                    </a>
+                                )
+                            }
+                        </div>
+                    </section>
+                )
+            }
+
+            <section>
+                <h2>Practice</h2>
+                <div class="bq-cards">
+                    <a class="bq-card" href="/tbq/questions/">
+                        <span class="bq-chip"><FontAwesomeIcon icon="fas faCircleQuestion" /></span>
+                        <span class="bq-card-text">
+                            <span class="bq-card-title">Practice questions</span>
+                            <span class="bq-card-desc">Free Application Questions and practice sets to buy</span>
+                        </span>
+                    </a>
+                    <a class="bq-card" href="/study-hub-sign-up/">
+                        <span class="bq-chip"><FontAwesomeIcon icon="fas faUsers" /></span>
+                        <span class="bq-card-text">
+                            <span class="bq-card-title">Join Study Hub</span>
+                            <span class="bq-card-desc">Study together online</span>
+                        </span>
+                    </a>
+                </div>
+            </section>
+
+            <section>
+                <h2>Training</h2>
+                <div class="bq-cards">
+                    {
+                        training.map((page) => (
+                            <a class="bq-card" href={page.href}>
+                                <span class="bq-chip"><FontAwesomeIcon icon="fas faChalkboardUser" /></span>
+                                <span class="bq-card-text"><span class="bq-card-title">{page.title}</span></span>
+                            </a>
+                        ))
+                    }
+                </div>
+            </section>
+        </div>
+
+        <div data-bq-program-content="jbq" hidden class="bq-hub">
+            {
+                jbqNationals && (
+                    <section>
+                        <h2>Compete</h2>
+                        <div class="bq-cards">
+                            <a class="bq-card" href={jbqNationals}>
+                                <span class="bq-chip"><FontAwesomeIcon icon="fas faTrophy" /></span>
+                                <span class="bq-card-text">
+                                    <span class="bq-card-title">National Festival ({seasonLabel(currentSeason)})</span>
+                                    <span class="bq-card-desc">The JBQ National Festival: schedule and results</span>
+                                </span>
+                            </a>
+                        </div>
+                    </section>
+                )
+            }
+
+            <section>
+                <h2>Practice</h2>
+                <div class="bq-cards">
+                    <a class="bq-card" href="/jbq/question-generator/">
+                        <span class="bq-chip"><FontAwesomeIcon icon="fas faShuffle" /></span>
+                        <span class="bq-card-text">
+                            <span class="bq-card-title">Question Generator</span>
+                            <span class="bq-card-desc">Make custom question sets for practices and tournaments, free</span>
+                        </span>
+                    </a>
+                    <a class="bq-card" href="https://myhealthychurch.com/store/startcat.cfm?cat=iBFACTPAK">
+                        <span class="bq-chip"><FontAwesomeIcon icon="fas faCartShopping" /></span>
+                        <span class="bq-card-text">
+                            <span class="bq-card-title">Bible Fact-Pak</span>
+                            <span class="bq-card-desc">The 576 questions JBQ is based on</span>
+                        </span>
+                    </a>
+                    <a class="bq-card" href="/seasons/#jbq">
+                        <span class="bq-chip"><FontAwesomeIcon icon="fas faClockRotateLeft" /></span>
+                        <span class="bq-card-text">
+                            <span class="bq-card-title">Previous seasons</span>
+                            <span class="bq-card-desc">Results and Nationals from past seasons</span>
+                        </span>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </div>
+</StarlightPage>
