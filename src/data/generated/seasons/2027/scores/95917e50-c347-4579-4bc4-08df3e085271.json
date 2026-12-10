@@ -1,0 +1,5991 @@
+{
+  "EventName": "17th Annual Snow Bowl Invitational - 2026",
+  "DatabaseNames": {
+    "424d1ab0-1c53-4df1-be09-b2a109386de2": "SnowBowl-SnowBall-Invitational-2026"
+  },
+  "Report": {
+    "Meets": [
+      {
+        "DatabaseId": "424d1ab0-1c53-4df1-be09-b2a109386de2",
+        "MeetId": 3,
+        "CombinedName": null,
+        "HasLinkedMeets": false,
+        "HasQuestionStats": false,
+        "Name": "SnowBowl-Invitational-2026-Intermediate",
+        "LastUpdated": "12/5/26 9:51 PM",
+        "DatabaseLastUpdated": "2026-12-05T14:50:28.7391185+00:00",
+        "CompetitionType": "JBQ",
+        "IsIndividualCompetition": false,
+        "Teams": [
+          {
+            "CoachName": "Linda Sullivan",
+            "Quizzers": [
+              3,
+              17,
+              34,
+              38
+            ],
+            "Id": "t_206108f4ebd44a4082da322179a09006",
+            "Name": "Angels from God",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "Wins": 0,
+              "Losses": 9,
+              "WinPercentage": 0,
+              "Rank": 10,
+              "IsTie": false,
+              "TotalPoints": 285,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 31.7,
+              "AverageCorrect": 3.6,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 68,
+              "Correct10s": 26,
+              "Correct20s": 5,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 40,
+                "OtherTeam": 5,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 9,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 70,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 1,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": -5,
+                "OtherTeam": 7,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 25,
+                "OtherTeam": 6,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 5,
+                "OtherTeam": 8,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Dayna Woskie",
+            "Quizzers": [
+              7,
+              23,
+              28,
+              36
+            ],
+            "Id": "t_424d1ab01c534df1be09b2a109386de2_25",
+            "Name": "Bethlehem Buzzers",
+            "ChurchId": null,
+            "ChurchName": "House of Grace",
+            "City": null,
+            "State": null,
+            "Scores": {
+              "Wins": 6,
+              "Losses": 3,
+              "WinPercentage": 67,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 1030,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 114.4,
+              "AverageCorrect": 7.9,
+              "QuizOuts": 9,
+              "QuestionCorrectPercentage": 91,
+              "Correct10s": 47,
+              "Correct20s": 20,
+              "Correct30s": 4,
+              "FootnoteIndex": 0
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 160,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 5,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 75,
+                "OtherTeam": 7,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 155,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 120,
+                "OtherTeam": 9,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 8,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 150,
+                "OtherTeam": 4,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 75,
+                "OtherTeam": 6,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 115,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Lindsey Wildman",
+            "Quizzers": [
+              2,
+              13,
+              26,
+              39
+            ],
+            "Id": "t_edd0064f21264f75b807c5e53f3e2e54",
+            "Name": "Chain Breakers",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": {
+              "Wins": 2,
+              "Losses": 7,
+              "WinPercentage": 22,
+              "Rank": 8,
+              "IsTie": false,
+              "TotalPoints": 370,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 41.1,
+              "AverageCorrect": 3.1,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 88,
+              "Correct10s": 18,
+              "Correct20s": 9,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 30,
+                "OtherTeam": 8,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 30,
+                "OtherTeam": 5,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 100,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 120,
+                "OtherTeam": 4,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 9,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 30,
+                "OtherTeam": 7,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 0,
+                "OtherTeam": 6,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Heather Valverde",
+            "Quizzers": [
+              15,
+              31,
+              32,
+              33,
+              41
+            ],
+            "Id": "t_424d1ab01c534df1be09b2a109386de2_26",
+            "Name": "Christmas Longhorns",
+            "ChurchId": null,
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hill",
+            "State": "TX",
+            "Scores": {
+              "Wins": 7,
+              "Losses": 2,
+              "WinPercentage": 78,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 1190,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 132.2,
+              "AverageCorrect": 10.6,
+              "QuizOuts": 7,
+              "QuestionCorrectPercentage": 80,
+              "Correct10s": 59,
+              "Correct20s": 36,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 220,
+                "OtherTeam": 4,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 140,
+                "OtherTeam": 2,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 130,
+                "OtherTeam": 9,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 125,
+                "OtherTeam": 7,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 110,
+                "OtherTeam": 5,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 125,
+                "OtherTeam": 6,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 8,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 140,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 110,
+                "OtherTeam": 1,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Tony Block",
+            "Quizzers": [
+              5,
+              21,
+              22,
+              35
+            ],
+            "Id": "t_7665e56c986e4a1995e0b51884254148",
+            "Name": "David's Frosty Minions",
+            "ChurchId": "e4253224-afcd-47f8-04ba-08d74435a407",
+            "ChurchName": "Bethesda AG",
+            "City": "Waxahachie",
+            "State": "TX",
+            "Scores": {
+              "Wins": 1,
+              "Losses": 8,
+              "WinPercentage": 11,
+              "Rank": 9,
+              "IsTie": false,
+              "TotalPoints": 355,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 39.4,
+              "AverageCorrect": 3.1,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 88,
+              "Correct10s": 17,
+              "Correct20s": 11,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 10,
+                "OtherTeam": 3,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 30,
+                "OtherTeam": 6,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 110,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 40,
+                "OtherTeam": 8,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 7,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 30,
+                "OtherTeam": 2,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 45,
+                "OtherTeam": 1,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 9,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 5,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Michelle Spear-Weisse",
+            "Quizzers": [
+              8,
+              12,
+              20
+            ],
+            "Id": "t_5df31a42686a481a940e2a760f8cb9de",
+            "Name": "Encounter Church (Fate) #1 - Warrior of the Word",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": {
+              "Wins": 6,
+              "Losses": 3,
+              "WinPercentage": 67,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 1010,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 112.2,
+              "AverageCorrect": 8.3,
+              "QuizOuts": 5,
+              "QuestionCorrectPercentage": 91,
+              "Correct10s": 51,
+              "Correct20s": 22,
+              "Correct30s": 2,
+              "FootnoteIndex": 0
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 130,
+                "OtherTeam": 0,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 110,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 140,
+                "OtherTeam": 6,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 130,
+                "OtherTeam": 2,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 100,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 120,
+                "OtherTeam": 9,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 80,
+                "OtherTeam": 7,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 15,
+                "OtherTeam": 8,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 185,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Embet Haile",
+            "Quizzers": [
+              14,
+              19,
+              27,
+              29,
+              30
+            ],
+            "Id": "t_4d66c33fcc8a458b820919084d1c92b5",
+            "Name": "Faith Army",
+            "ChurchId": "dd742893-6d50-4ba6-a28c-361f3033fd32",
+            "ChurchName": "Ethiopian Evangelical Baptist Church",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "Wins": 3,
+              "Losses": 6,
+              "WinPercentage": 33,
+              "Rank": 7,
+              "IsTie": false,
+              "TotalPoints": 795,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 88.3,
+              "AverageCorrect": 8.7,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 73,
+              "Correct10s": 52,
+              "Correct20s": 25,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 75,
+                "OtherTeam": 7,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 65,
+                "OtherTeam": 4,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 65,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 55,
+                "OtherTeam": 9,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 8,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 55,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 180,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 40,
+                "OtherTeam": 1,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 210,
+                "OtherTeam": 2,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Phillip Davis",
+            "Quizzers": [
+              16,
+              18,
+              24,
+              25
+            ],
+            "Id": "t_822a660e201341098bb8137f82f7c3e9",
+            "Name": "Flaming Marshmallows",
+            "ChurchId": "18b60c26-bf30-4efd-0be7-08de91479ff7",
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hills",
+            "State": "TX",
+            "Scores": {
+              "Wins": 6,
+              "Losses": 3,
+              "WinPercentage": 67,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 1270,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 141.1,
+              "AverageCorrect": 9.8,
+              "QuizOuts": 6,
+              "QuestionCorrectPercentage": 96,
+              "Correct10s": 58,
+              "Correct20s": 25,
+              "Correct30s": 5,
+              "FootnoteIndex": 0
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 140,
+                "OtherTeam": 6,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 45,
+                "OtherTeam": 8,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 170,
+                "OtherTeam": 1,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 80,
+                "OtherTeam": 3,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 155,
+                "OtherTeam": 4,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 220,
+                "OtherTeam": 0,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 150,
+                "OtherTeam": 5,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 220,
+                "OtherTeam": 2,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 9,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Sarah Klongpayabal",
+            "Quizzers": [
+              0,
+              4,
+              6,
+              10,
+              11
+            ],
+            "Id": "t_ff0370dc7a134807af2ab4fd82196d78",
+            "Name": "Pillar of Fire (Freedom)",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": {
+              "Wins": 9,
+              "Losses": 0,
+              "WinPercentage": 100,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 1945,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 216.1,
+              "AverageCorrect": 13.2,
+              "QuizOuts": 9,
+              "QuestionCorrectPercentage": 90,
+              "Correct10s": 57,
+              "Correct20s": 47,
+              "Correct30s": 15,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 220,
+                "OtherTeam": 9,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 195,
+                "OtherTeam": 7,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 235,
+                "OtherTeam": 2,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 230,
+                "OtherTeam": 4,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 180,
+                "OtherTeam": 6,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 170,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 220,
+                "OtherTeam": 3,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 240,
+                "OtherTeam": 5,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 255,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Chad Moss",
+            "Quizzers": [
+              1,
+              9,
+              37,
+              40
+            ],
+            "Id": "t_0eb6d6d8f56544dcb61b919e2b295c60",
+            "Name": "Rising Lion",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": {
+              "Wins": 5,
+              "Losses": 4,
+              "WinPercentage": 56,
+              "Rank": 6,
+              "IsTie": false,
+              "TotalPoints": 900,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 100.0,
+              "AverageCorrect": 8.0,
+              "QuizOuts": 2,
+              "QuestionCorrectPercentage": 77,
+              "Correct10s": 44,
+              "Correct20s": 25,
+              "Correct30s": 3,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 55,
+                "OtherTeam": 8,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 60,
+                "OtherTeam": 0,
+                "RoomId": 5,
+                "Room": "5",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 105,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 80,
+                "OtherTeam": 6,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 100,
+                "OtherTeam": 1,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 70,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "I3",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 140,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "I2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 155,
+                "OtherTeam": 4,
+                "RoomId": 1,
+                "Room": "I1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 135,
+                "OtherTeam": 7,
+                "RoomId": 4,
+                "Room": "I4",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedTeams": [
+          8,
+          3,
+          7,
+          1,
+          5,
+          9,
+          6,
+          2,
+          4,
+          0
+        ],
+        "TeamFootnotes": [
+          {
+            "Symbol": "*",
+            "Text": "Tie broken by comparing total points of each team."
+          }
+        ],
+        "Quizzers": [
+          {
+            "TeamName": "Pillar of Fire (Freedom)",
+            "YearsQuizzing": null,
+            "Id": "q_bb8be3ea7e3f4077173a08df1a4c4c50",
+            "Name": "Alaina Koleber",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 10,
+              "IsTie": false,
+              "TotalPoints": 335,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 37.2,
+              "AverageCorrect": 3.6,
+              "QuizOuts": 2,
+              "QuestionCorrectPercentage": 97,
+              "Correct10s": 32,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Rising Lion",
+            "YearsQuizzing": null,
+            "Id": "q_2d5f8482c44542a3c7c608ddfeee20fa",
+            "Name": "Alicia Gonzales",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 36,
+              "IsTie": false,
+              "TotalPoints": 20,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 2.2,
+              "AverageCorrect": 0.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 2,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Chain Breakers",
+            "YearsQuizzing": null,
+            "Id": "q_fc89cdb4fdb94830c78a08ddfeee20fa",
+            "Name": "Alton Ates III",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 60,
+              "Rank": 29,
+              "IsTie": false,
+              "TotalPoints": 70,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 7.8,
+              "AverageCorrect": 0.6,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 3,
+              "Correct20s": 2,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Angels from God",
+            "YearsQuizzing": null,
+            "Id": "q_771fd625e42d458f1fd408df1a4c4c50",
+            "Name": "Angel Nwaro",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 22,
+              "IsTie": false,
+              "TotalPoints": 115,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 12.8,
+              "AverageCorrect": 1.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 92,
+              "Correct10s": 10,
+              "Correct20s": 1,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Pillar of Fire (Freedom)",
+            "YearsQuizzing": null,
+            "Id": "q_4aaf75fc333748beb40a08dbe3208b6b",
+            "Name": "AnnaMarie Whiston",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 20,
+              "Rank": 30,
+              "IsTie": false,
+              "TotalPoints": 60,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 6.7,
+              "AverageCorrect": 0.8,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 70,
+              "Correct10s": 6,
+              "Correct20s": 1,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "David's Frosty Minions",
+            "YearsQuizzing": null,
+            "Id": "q_9bcfeb8c1907498c0f6808dce09cedfe",
+            "Name": "Aryanna Kavanaugh",
+            "ChurchId": "e4253224-afcd-47f8-04ba-08d74435a407",
+            "ChurchName": "Bethesda AG",
+            "City": "Waxahachie",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 100,
+              "Rank": 15,
+              "IsTie": false,
+              "TotalPoints": 190,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 21.1,
+              "AverageCorrect": 1.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 79,
+              "Correct10s": 0,
+              "Correct20s": 11,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Pillar of Fire (Freedom)",
+            "YearsQuizzing": null,
+            "Id": "q_cbf0302700cf49323d1e08ddf5f7cb28",
+            "Name": "Ashlyn Thomas",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 110,
+              "Rank": 7,
+              "IsTie": false,
+              "TotalPoints": 420,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 46.7,
+              "AverageCorrect": 2.3,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 91,
+              "Correct10s": 2,
+              "Correct20s": 15,
+              "Correct30s": 4,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Bethlehem Buzzers",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_221",
+            "Name": "Autumn Schell",
+            "ChurchId": null,
+            "ChurchName": "House of Grace",
+            "City": null,
+            "State": null,
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 38,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.1,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 33,
+              "Correct10s": 1,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Encounter Church (Fate) #1 - Warrior of the Word",
+            "YearsQuizzing": null,
+            "Id": "q_c2d7a9a7a57248b5fc9608dd4fb5bfff",
+            "Name": "Benjamin Iwuchukwu",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 110,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 640,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 71.1,
+              "AverageCorrect": 5.0,
+              "QuizOuts": 4,
+              "QuestionCorrectPercentage": 98,
+              "Correct10s": 31,
+              "Correct20s": 12,
+              "Correct30s": 2,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Rising Lion",
+            "YearsQuizzing": null,
+            "Id": "q_1a5ef81c0c16439f7d8908dbb0cb2340",
+            "Name": "Caleb Moss",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 110,
+              "Rank": 6,
+              "IsTie": false,
+              "TotalPoints": 570,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 63.3,
+              "AverageCorrect": 4.3,
+              "QuizOuts": 2,
+              "QuestionCorrectPercentage": 85,
+              "Correct10s": 21,
+              "Correct20s": 15,
+              "Correct30s": 3,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Pillar of Fire (Freedom)",
+            "YearsQuizzing": null,
+            "Id": "q_10e47e50b67141d61b7d08dc25f7bba1",
+            "Name": "Callie Liss",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 160,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 1045,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 116.1,
+              "AverageCorrect": 5.3,
+              "QuizOuts": 7,
+              "QuestionCorrectPercentage": 92,
+              "Correct10s": 6,
+              "Correct20s": 31,
+              "Correct30s": 11,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Pillar of Fire (Freedom)",
+            "YearsQuizzing": null,
+            "Id": "q_a1eff1c1e4e14914b41c08dbe3208b6b",
+            "Name": "Callowaye Burrow",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 50,
+              "Rank": 26,
+              "IsTie": true,
+              "TotalPoints": 85,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 9.4,
+              "AverageCorrect": 1.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 79,
+              "Correct10s": 11,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Encounter Church (Fate) #1 - Warrior of the Word",
+            "YearsQuizzing": null,
+            "Id": "q_691313abc6594317d2a108dce3c3a8b7",
+            "Name": "Evan Longstreet",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 30,
+              "Rank": 26,
+              "IsTie": false,
+              "TotalPoints": 85,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 9.4,
+              "AverageCorrect": 0.7,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 86,
+              "Correct10s": 3,
+              "Correct20s": 3,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Chain Breakers",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_178",
+            "Name": "Extra-3",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 42,
+              "IsTie": false,
+              "TotalPoints": -10,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": -1.1,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Faith Army",
+            "YearsQuizzing": null,
+            "Id": "q_3f21dcc99952491c0a3f08df1a4c4c50",
+            "Name": "Eyosias Tameru",
+            "ChurchId": "dd742893-6d50-4ba6-a28c-361f3033fd32",
+            "ChurchName": "Ethiopian Evangelical Baptist Church",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 90,
+              "Rank": 14,
+              "IsTie": false,
+              "TotalPoints": 245,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 27.2,
+              "AverageCorrect": 3.4,
+              "QuizOuts": 2,
+              "QuestionCorrectPercentage": 66,
+              "Correct10s": 22,
+              "Correct20s": 8,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Christmas Longhorns",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_229",
+            "Name": "Ezra Picazo",
+            "ChurchId": null,
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hill",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 24,
+              "IsTie": false,
+              "TotalPoints": 95,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 10.6,
+              "AverageCorrect": 0.9,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 80,
+              "Correct10s": 4,
+              "Correct20s": 4,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Flaming Marshmallows",
+            "YearsQuizzing": null,
+            "Id": "q_89e4889bb0884a4a950108df4ca99987",
+            "Name": "Howard cleveland",
+            "ChurchId": "18b60c26-bf30-4efd-0be7-08de91479ff7",
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hills",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 20,
+              "Rank": 31,
+              "IsTie": false,
+              "TotalPoints": 40,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 4.4,
+              "AverageCorrect": 0.4,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 4,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Angels from God",
+            "YearsQuizzing": null,
+            "Id": "q_456d4018929b4b9e1f5d08df1a4c4c50",
+            "Name": "Ike Udemba",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 30,
+              "Rank": 33,
+              "IsTie": true,
+              "TotalPoints": 35,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 3.9,
+              "AverageCorrect": 0.4,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 57,
+              "Correct10s": 3,
+              "Correct20s": 1,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Flaming Marshmallows",
+            "YearsQuizzing": null,
+            "Id": "q_f12b685380ea43a0950608df4ca99987",
+            "Name": "Ilia Ramirez",
+            "ChurchId": "18b60c26-bf30-4efd-0be7-08de91479ff7",
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hills",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 50,
+              "Rank": 16,
+              "IsTie": false,
+              "TotalPoints": 170,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 18.9,
+              "AverageCorrect": 1.4,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 9,
+              "Correct20s": 4,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Faith Army",
+            "YearsQuizzing": null,
+            "Id": "q_2679f493b51249d10a6308df1a4c4c50",
+            "Name": "Jerrod Traylor",
+            "ChurchId": "dd742893-6d50-4ba6-a28c-361f3033fd32",
+            "ChurchName": "Ethiopian Evangelical Baptist Church",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 5,
+              "Rank": 37,
+              "IsTie": false,
+              "TotalPoints": 5,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.6,
+              "AverageCorrect": 0.1,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 50,
+              "Correct10s": 1,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Encounter Church (Fate) #1 - Warrior of the Word",
+            "YearsQuizzing": null,
+            "Id": "q_f6ce65b0f2244744fc9c08dd4fb5bfff",
+            "Name": "Judah Gaglione",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 75,
+              "Rank": 12,
+              "IsTie": false,
+              "TotalPoints": 285,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 31.7,
+              "AverageCorrect": 2.7,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 83,
+              "Correct10s": 17,
+              "Correct20s": 7,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "David's Frosty Minions",
+            "YearsQuizzing": null,
+            "Id": "q_de6d3b26e0a241244f7e08dbee1d74f3",
+            "Name": "Judah Saenz",
+            "ChurchId": "e4253224-afcd-47f8-04ba-08d74435a407",
+            "ChurchName": "Bethesda AG",
+            "City": "Waxahachie",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 30,
+              "Rank": 20,
+              "IsTie": false,
+              "TotalPoints": 135,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 15.0,
+              "AverageCorrect": 1.6,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 93,
+              "Correct10s": 14,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "David's Frosty Minions",
+            "YearsQuizzing": null,
+            "Id": "q_5fbf317cb6a643f04fa508dbee1d74f3",
+            "Name": "Juliet Mora",
+            "ChurchId": "e4253224-afcd-47f8-04ba-08d74435a407",
+            "ChurchName": "Bethesda AG",
+            "City": "Waxahachie",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 38,
+              "IsTie": true,
+              "TotalPoints": 0,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Bethlehem Buzzers",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_220",
+            "Name": "Lauryn Woskie",
+            "ChurchId": null,
+            "ChurchName": "House of Grace",
+            "City": null,
+            "State": null,
+            "Scores": {
+              "MaxPoints": 130,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 860,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 95.6,
+              "AverageCorrect": 6.0,
+              "QuizOuts": 9,
+              "QuestionCorrectPercentage": 96,
+              "Correct10s": 32,
+              "Correct20s": 19,
+              "Correct30s": 3,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Flaming Marshmallows",
+            "YearsQuizzing": null,
+            "Id": "q_8e1cd413c3bb4a9294f308df4ca99987",
+            "Name": "Layton Davis",
+            "ChurchId": "18b60c26-bf30-4efd-0be7-08de91479ff7",
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hills",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 115,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 655,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 72.8,
+              "AverageCorrect": 3.7,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 97,
+              "Correct10s": 8,
+              "Correct20s": 20,
+              "Correct30s": 5,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Flaming Marshmallows",
+            "YearsQuizzing": null,
+            "Id": "q_30fdf6014440438894f808df4ca99987",
+            "Name": "Lila Davis",
+            "ChurchId": "18b60c26-bf30-4efd-0be7-08de91479ff7",
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hills",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 75,
+              "Rank": 8,
+              "IsTie": false,
+              "TotalPoints": 405,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 45.0,
+              "AverageCorrect": 4.2,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 93,
+              "Correct10s": 37,
+              "Correct20s": 1,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Chain Breakers",
+            "YearsQuizzing": null,
+            "Id": "q_2ecdfbf220ab4a41650608dbe37b4974",
+            "Name": "Lincoln Wildman",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 90,
+              "Rank": 13,
+              "IsTie": false,
+              "TotalPoints": 270,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 30.0,
+              "AverageCorrect": 2.2,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 95,
+              "Correct10s": 14,
+              "Correct20s": 5,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Faith Army",
+            "YearsQuizzing": null,
+            "Id": "q_3eb54580f4124346c0ea08ddfc475f45",
+            "Name": "Matthew Endale",
+            "ChurchId": "dd742893-6d50-4ba6-a28c-361f3033fd32",
+            "ChurchName": "Ethiopian Evangelical Baptist Church",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 80,
+              "Rank": 9,
+              "IsTie": false,
+              "TotalPoints": 355,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 39.4,
+              "AverageCorrect": 3.4,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 82,
+              "Correct10s": 21,
+              "Correct20s": 10,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Bethlehem Buzzers",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_219",
+            "Name": "Milo Gilson",
+            "ChurchId": null,
+            "ChurchName": "House of Grace",
+            "City": null,
+            "State": null,
+            "Scores": {
+              "MaxPoints": 15,
+              "Rank": 33,
+              "IsTie": false,
+              "TotalPoints": 35,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 3.9,
+              "AverageCorrect": 0.4,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 80,
+              "Correct10s": 4,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Faith Army",
+            "YearsQuizzing": null,
+            "Id": "q_259f5f4ac7a94944c10108ddfc475f45",
+            "Name": "Nathan Kibret",
+            "ChurchId": "dd742893-6d50-4ba6-a28c-361f3033fd32",
+            "ChurchName": "Ethiopian Evangelical Baptist Church",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 23,
+              "IsTie": false,
+              "TotalPoints": 100,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 11.1,
+              "AverageCorrect": 0.7,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 86,
+              "Correct10s": 1,
+              "Correct20s": 5,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Faith Army",
+            "YearsQuizzing": null,
+            "Id": "q_8040325e4ee541b3c0fb08ddfc475f45",
+            "Name": "Nathan Yebio",
+            "ChurchId": "dd742893-6d50-4ba6-a28c-361f3033fd32",
+            "ChurchName": "Ethiopian Evangelical Baptist Church",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 25,
+              "IsTie": false,
+              "TotalPoints": 90,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 10.0,
+              "AverageCorrect": 1.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 69,
+              "Correct10s": 7,
+              "Correct20s": 2,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Christmas Longhorns",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_227",
+            "Name": "Nico Valverde",
+            "ChurchId": null,
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hill",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 60,
+              "Rank": 28,
+              "IsTie": false,
+              "TotalPoints": 75,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 8.3,
+              "AverageCorrect": 0.7,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 67,
+              "Correct10s": 2,
+              "Correct20s": 4,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Christmas Longhorns",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_231",
+            "Name": "Noah Carvhalo",
+            "ChurchId": null,
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hill",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 90,
+              "Rank": 11,
+              "IsTie": false,
+              "TotalPoints": 320,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 35.6,
+              "AverageCorrect": 3.6,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 74,
+              "Correct10s": 24,
+              "Correct20s": 8,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Christmas Longhorns",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_228",
+            "Name": "Nola Sullivan",
+            "ChurchId": null,
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hill",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 90,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 700,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 77.8,
+              "AverageCorrect": 5.4,
+              "QuizOuts": 6,
+              "QuestionCorrectPercentage": 86,
+              "Correct10s": 29,
+              "Correct20s": 20,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Angels from God",
+            "YearsQuizzing": null,
+            "Id": "q_48293a702564487066f608dbe37b4974",
+            "Name": "Norbert Azubuike",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 19,
+              "IsTie": false,
+              "TotalPoints": 140,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 15.6,
+              "AverageCorrect": 1.8,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 64,
+              "Correct10s": 12,
+              "Correct20s": 3,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "David's Frosty Minions",
+            "YearsQuizzing": null,
+            "Id": "q_e2e943f971f24cc9b91708dd4fb36e44",
+            "Name": "Romeo Mora-Palmer",
+            "ChurchId": "e4253224-afcd-47f8-04ba-08d74435a407",
+            "ChurchName": "Bethesda AG",
+            "City": "Waxahachie",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 35,
+              "IsTie": false,
+              "TotalPoints": 30,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 3.3,
+              "AverageCorrect": 0.3,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 3,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Bethlehem Buzzers",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_218",
+            "Name": "Seth Gilson",
+            "ChurchId": null,
+            "ChurchName": "House of Grace",
+            "City": null,
+            "State": null,
+            "Scores": {
+              "MaxPoints": 60,
+              "Rank": 20,
+              "IsTie": true,
+              "TotalPoints": 135,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 15.0,
+              "AverageCorrect": 1.3,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 86,
+              "Correct10s": 10,
+              "Correct20s": 1,
+              "Correct30s": 1,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Rising Lion",
+            "YearsQuizzing": null,
+            "Id": "q_1d8f273f7a2e4247facd08d97f98c6a0",
+            "Name": "Skylar Sparger",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 50,
+              "Rank": 17,
+              "IsTie": false,
+              "TotalPoints": 155,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 17.2,
+              "AverageCorrect": 1.6,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 82,
+              "Correct10s": 10,
+              "Correct20s": 4,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Angels from God",
+            "YearsQuizzing": null,
+            "Id": "q_1711d1c81eb144d31f5708df1a4c4c50",
+            "Name": "Stephanie Nwaro",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 41,
+              "IsTie": false,
+              "TotalPoints": -5,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": -0.6,
+              "AverageCorrect": 0.1,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 33,
+              "Correct10s": 1,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Chain Breakers",
+            "YearsQuizzing": null,
+            "Id": "q_7db15316dff643c27ed908de754d89f3",
+            "Name": "Veronica Ferry",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 20,
+              "Rank": 31,
+              "IsTie": true,
+              "TotalPoints": 40,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 4.4,
+              "AverageCorrect": 0.3,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 60,
+              "Correct10s": 1,
+              "Correct20s": 2,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Rising Lion",
+            "YearsQuizzing": null,
+            "Id": "q_e50f2e35b0d34ce862b708dcdb653303",
+            "Name": "Wyatt Navarro",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 65,
+              "Rank": 17,
+              "IsTie": true,
+              "TotalPoints": 155,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 17.2,
+              "AverageCorrect": 1.9,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 59,
+              "Correct10s": 11,
+              "Correct20s": 6,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Christmas Longhorns",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_230",
+            "Name": "Zoar Ramirez",
+            "ChurchId": null,
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hill",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 38,
+              "IsTie": true,
+              "TotalPoints": 0,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedQuizzers": [
+          10,
+          23,
+          33,
+          24,
+          8,
+          9,
+          6,
+          25,
+          27,
+          0,
+          32,
+          20,
+          26,
+          14,
+          5,
+          18,
+          37,
+          40,
+          34,
+          21,
+          36,
+          3,
+          29,
+          15,
+          30,
+          12,
+          11,
+          31,
+          2,
+          4,
+          16,
+          39,
+          28,
+          17,
+          35,
+          1,
+          19,
+          7,
+          22,
+          41,
+          38,
+          13
+        ],
+        "QuizzerFootnotes": [
+          {
+            "Symbol": "*",
+            "Text": "Tie couldn't be broken by tie breaking rules."
+          }
+        ],
+        "MeetNames": null,
+        "Rooms": [
+          {
+            "RoomId": 5,
+            "Name": "5",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 9,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 7,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 5,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 8,
+                "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 7,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 8,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 6,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              }
+            ]
+          },
+          {
+            "RoomId": 1,
+            "Name": "I1",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 7,
+                "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 9,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 8,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 7,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 9,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 8,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              }
+            ]
+          },
+          {
+            "RoomId": 2,
+            "Name": "I2",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 8,
+                "Team2": 7,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 4,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 9,
+                "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 8,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 9,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 5,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              }
+            ]
+          },
+          {
+            "RoomId": 3,
+            "Name": "I3",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 8,
+                "Team2": 9,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 5,
+                "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 7,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 5,
+                "Team2": 9,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 6,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 7,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              }
+            ]
+          },
+          {
+            "RoomId": 4,
+            "Name": "I4",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 5,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 6,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 8,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 7,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 9,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 8,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 6,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 7,
+                "Team2": 9,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              }
+            ]
+          }
+        ],
+        "TeamRankingLabel": "Ranked by win/loss record. 2-way ties broken by head-to-head matches and 3+-way ties broken by points.",
+        "TeamRankingAwardsLabel": "Excellence",
+        "QuizzerRankingLabel": "Ranked by average points, then by total quiz outs.",
+        "QuizzerRankingAwardsLabel": "Excellence",
+        "Matches": [
+          {
+            "Id": 1,
+            "MatchTime": "09:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 2,
+            "MatchTime": "10:00 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 3,
+            "MatchTime": "10:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 4,
+            "MatchTime": "11:00 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 5,
+            "MatchTime": "11:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 6,
+            "MatchTime": "12:00 PM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 7,
+            "MatchTime": "12:30 PM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 8,
+            "MatchTime": "01:00 PM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 9,
+            "MatchTime": "01:30 PM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          }
+        ],
+        "HasRoomCompletionMismatch": false,
+        "HasScoringCompleted": true,
+        "ScoringProgressMessage": "All Room(s) Reported",
+        "HasRoomCompletionMismatchForCombined": false,
+        "HasScoringCompletedForCombined": false,
+        "ScoringProgressMessageForCombined": null,
+        "ShowYearsQuizzing": false,
+        "IsCombinedReport": false
+      },
+      {
+        "DatabaseId": "424d1ab0-1c53-4df1-be09-b2a109386de2",
+        "MeetId": 4,
+        "CombinedName": null,
+        "HasLinkedMeets": false,
+        "HasQuestionStats": false,
+        "Name": "SnowBowl-Invitational-2026-Advanced",
+        "LastUpdated": "12/5/26 9:51 PM",
+        "DatabaseLastUpdated": "2026-12-05T14:50:28.7391185+00:00",
+        "CompetitionType": "JBQ",
+        "IsIndividualCompetition": false,
+        "Teams": [
+          {
+            "CoachName": "Ramesh Antony Raj",
+            "Quizzers": [
+              2,
+              3,
+              7,
+              13
+            ],
+            "Id": "t_bad1de1179ba4d8ea1c4b26e9af7b73c",
+            "Name": "Keepers of the Command-First at Firewheel (Garland)",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "Wins": 8,
+              "Losses": 1,
+              "WinPercentage": 89,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 1875,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 208.3,
+              "AverageCorrect": 13.4,
+              "QuizOuts": 10,
+              "QuestionCorrectPercentage": 79,
+              "Correct10s": 55,
+              "Correct20s": 46,
+              "Correct30s": 20,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 245,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 170,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 160,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 265,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 255,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 60,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 265,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 240,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 215,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Micah Van Gorp",
+            "Quizzers": [
+              0,
+              1,
+              6,
+              9
+            ],
+            "Id": "t_f692b771da6a4952a9378a7305fdffff",
+            "Name": "Merry Little Snow Cookies",
+            "ChurchId": "e4253224-afcd-47f8-04ba-08d74435a407",
+            "ChurchName": "Bethesda AG",
+            "City": "Waxahachie",
+            "State": "TX",
+            "Scores": {
+              "Wins": 0,
+              "Losses": 9,
+              "WinPercentage": 0,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 480,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 53.3,
+              "AverageCorrect": 4.9,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 67,
+              "Correct10s": 24,
+              "Correct20s": 18,
+              "Correct30s": 2,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 15,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 50,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 40,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 115,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 80,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 40,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 15,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 75,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Hana Desta",
+            "Quizzers": [
+              5,
+              8,
+              10
+            ],
+            "Id": "t_d06b849bd42f4720b75e49a4adb0eb30",
+            "Name": "Scripture Seekers",
+            "ChurchId": "dd742893-6d50-4ba6-a28c-361f3033fd32",
+            "ChurchName": "Ethiopian Evangelical Baptist Church",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "Wins": 7,
+              "Losses": 2,
+              "WinPercentage": 78,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 1705,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 189.4,
+              "AverageCorrect": 12.3,
+              "QuizOuts": 11,
+              "QuestionCorrectPercentage": 83,
+              "Correct10s": 57,
+              "Correct20s": 38,
+              "Correct30s": 16,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "W",
+                "Score": 150,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 325,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 85,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 260,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 140,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 185,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 185,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 285,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Richie Nelson",
+            "Quizzers": [
+              4,
+              11,
+              12
+            ],
+            "Id": "t_5fc017b296d04069b58b7f00c8b44b17",
+            "Name": "Trinity Church (Cedar Hills) #1",
+            "ChurchId": "18b60c26-bf30-4efd-0be7-08de91479ff7",
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hills",
+            "State": "TX",
+            "Scores": {
+              "Wins": 3,
+              "Losses": 6,
+              "WinPercentage": 33,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 865,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 96.1,
+              "AverageCorrect": 7.9,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 68,
+              "Correct10s": 40,
+              "Correct20s": 19,
+              "Correct30s": 12,
+              "FootnoteIndex": null
+            },
+            "Matches": [
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 100,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 85,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 35,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 20,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 180,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "A1",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 90,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "L",
+                "Score": 45,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": "W",
+                "Score": 220,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "A2",
+                "State": "Completed",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedTeams": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "TeamFootnotes": [],
+        "Quizzers": [
+          {
+            "TeamName": "Merry Little Snow Cookies",
+            "YearsQuizzing": null,
+            "Id": "q_5de3a183a60a4810e79208d7b04c08be",
+            "Name": "Autumn Block",
+            "ChurchId": "e4253224-afcd-47f8-04ba-08d74435a407",
+            "ChurchName": "Bethesda AG",
+            "City": "Waxahachie",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 14,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Merry Little Snow Cookies",
+            "YearsQuizzing": null,
+            "Id": "q_aff902fe24eb426e0f4c08dce09cedfe",
+            "Name": "Charlotte Van Gorp",
+            "ChurchId": "e4253224-afcd-47f8-04ba-08d74435a407",
+            "ChurchName": "Bethesda AG",
+            "City": "Waxahachie",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 50,
+              "Rank": 9,
+              "IsTie": false,
+              "TotalPoints": 220,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 24.4,
+              "AverageCorrect": 2.1,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 76,
+              "Correct10s": 12,
+              "Correct20s": 6,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Keepers of the Command-First at Firewheel (Garland)",
+            "YearsQuizzing": null,
+            "Id": "q_b83184ce351244a3f37908ddff6180fc",
+            "Name": "David Sekpe",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 140,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 855,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 95.0,
+              "AverageCorrect": 4.8,
+              "QuizOuts": 5,
+              "QuestionCorrectPercentage": 83,
+              "Correct10s": 15,
+              "Correct20s": 11,
+              "Correct30s": 17,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Keepers of the Command-First at Firewheel (Garland)",
+            "YearsQuizzing": null,
+            "Id": "q_844e8c56db0c45b9006308ddfee5ce2f",
+            "Name": "Elijah Olumesi",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 65,
+              "Rank": 12,
+              "IsTie": false,
+              "TotalPoints": 150,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 16.7,
+              "AverageCorrect": 1.9,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 77,
+              "Correct10s": 17,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Trinity Church (Cedar Hills) #1",
+            "YearsQuizzing": null,
+            "Id": "q_3c2f879e520f447923ea08df4caa0439",
+            "Name": "Ethan Ayodele",
+            "ChurchId": "18b60c26-bf30-4efd-0be7-08de91479ff7",
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hills",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 150,
+              "Rank": 7,
+              "IsTie": false,
+              "TotalPoints": 325,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 36.1,
+              "AverageCorrect": 2.7,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 55,
+              "Correct10s": 2,
+              "Correct20s": 14,
+              "Correct30s": 8,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Scripture Seekers",
+            "YearsQuizzing": null,
+            "Id": "q_a8ab1f51e8cf440ca01908dcde30b60d",
+            "Name": "Fares Gugssa",
+            "ChurchId": "dd742893-6d50-4ba6-a28c-361f3033fd32",
+            "ChurchName": "Ethiopian Evangelical Baptist Church",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 95,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 600,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 66.7,
+              "AverageCorrect": 5.3,
+              "QuizOuts": 7,
+              "QuestionCorrectPercentage": 81,
+              "Correct10s": 34,
+              "Correct20s": 14,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Merry Little Snow Cookies",
+            "YearsQuizzing": null,
+            "Id": "q_7fb63b056a8a471d0f5708dce09cedfe",
+            "Name": "Izykiel Cadena",
+            "ChurchId": "e4253224-afcd-47f8-04ba-08d74435a407",
+            "ChurchName": "Bethesda AG",
+            "City": "Waxahachie",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 13,
+              "IsTie": false,
+              "TotalPoints": 10,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 1.1,
+              "AverageCorrect": 0.1,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 1,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Keepers of the Command-First at Firewheel (Garland)",
+            "YearsQuizzing": null,
+            "Id": "q_d7ca00c791a74b9bf37f08ddff6180fc",
+            "Name": "Jack Sekpe",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 10,
+              "IsTie": false,
+              "TotalPoints": 200,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 22.2,
+              "AverageCorrect": 2.3,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 88,
+              "Correct10s": 21,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Scripture Seekers",
+            "YearsQuizzing": null,
+            "Id": "q_b451560b7f0a41e1653f08dbafc02107",
+            "Name": "Luke Desalegn",
+            "ChurchId": "dd742893-6d50-4ba6-a28c-361f3033fd32",
+            "ChurchName": "Ethiopian Evangelical Baptist Church",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 100,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 455,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 50.6,
+              "AverageCorrect": 2.9,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 81,
+              "Correct10s": 8,
+              "Correct20s": 10,
+              "Correct30s": 8,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Merry Little Snow Cookies",
+            "YearsQuizzing": null,
+            "Id": "q_5969aab710fe42400f2e08dce09cedfe",
+            "Name": "Nathanael Van Gorp",
+            "ChurchId": "e4253224-afcd-47f8-04ba-08d74435a407",
+            "ChurchName": "Bethesda AG",
+            "City": "Waxahachie",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 100,
+              "Rank": 8,
+              "IsTie": false,
+              "TotalPoints": 250,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 27.8,
+              "AverageCorrect": 2.7,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 60,
+              "Correct10s": 11,
+              "Correct20s": 12,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Scripture Seekers",
+            "YearsQuizzing": null,
+            "Id": "q_8789d62b7adf4aada02b08dcde30b60d",
+            "Name": "Sadok Baza",
+            "ChurchId": "dd742893-6d50-4ba6-a28c-361f3033fd32",
+            "ChurchName": "Ethiopian Evangelical Baptist Church",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 135,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 650,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 72.2,
+              "AverageCorrect": 4.1,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 86,
+              "Correct10s": 15,
+              "Correct20s": 14,
+              "Correct30s": 8,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Trinity Church (Cedar Hills) #1",
+            "YearsQuizzing": null,
+            "Id": "q_f695d4cf7bed40e523e508df4caa0439",
+            "Name": "Sage Nelson",
+            "ChurchId": "18b60c26-bf30-4efd-0be7-08de91479ff7",
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hills",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 110,
+              "Rank": 6,
+              "IsTie": false,
+              "TotalPoints": 375,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 41.7,
+              "AverageCorrect": 3.9,
+              "QuizOuts": 2,
+              "QuestionCorrectPercentage": 73,
+              "Correct10s": 31,
+              "Correct20s": 0,
+              "Correct30s": 4,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Trinity Church (Cedar Hills) #1",
+            "YearsQuizzing": null,
+            "Id": "q_479bc05d053a40ac23e108df4caa0439",
+            "Name": "Theo Bernal",
+            "ChurchId": "18b60c26-bf30-4efd-0be7-08de91479ff7",
+            "ChurchName": "Trinity Church",
+            "City": "Cedar Hills",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 60,
+              "Rank": 11,
+              "IsTie": false,
+              "TotalPoints": 165,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 18.3,
+              "AverageCorrect": 1.3,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 92,
+              "Correct10s": 7,
+              "Correct20s": 5,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Keepers of the Command-First at Firewheel (Garland)",
+            "YearsQuizzing": null,
+            "Id": "q_1ee4f0f442b146a9f39108ddff6180fc",
+            "Name": "Wesley Sekpe",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": {
+              "MaxPoints": 125,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 670,
+              "Rounds": 9,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 74.4,
+              "AverageCorrect": 4.4,
+              "QuizOuts": 3,
+              "QuestionCorrectPercentage": 73,
+              "Correct10s": 2,
+              "Correct20s": 35,
+              "Correct30s": 3,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedQuizzers": [
+          2,
+          13,
+          10,
+          5,
+          8,
+          11,
+          4,
+          9,
+          1,
+          7,
+          12,
+          3,
+          6,
+          0
+        ],
+        "QuizzerFootnotes": [],
+        "MeetNames": null,
+        "Rooms": [
+          {
+            "RoomId": 1,
+            "Name": "A1",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              }
+            ]
+          },
+          {
+            "RoomId": 2,
+            "Name": "A2",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "Completed",
+                "Blockers": null
+              }
+            ]
+          }
+        ],
+        "TeamRankingLabel": "Ranked by win/loss record. 2-way ties broken by head-to-head matches and 3+-way ties broken by points.",
+        "TeamRankingAwardsLabel": "Excellence",
+        "QuizzerRankingLabel": "Ranked by average points, then by total quiz outs.",
+        "QuizzerRankingAwardsLabel": "Excellence",
+        "Matches": [
+          {
+            "Id": 1,
+            "MatchTime": "09:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 2,
+            "MatchTime": "10:00 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 3,
+            "MatchTime": "10:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 4,
+            "MatchTime": "11:00 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 5,
+            "MatchTime": "11:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 6,
+            "MatchTime": "12:00 PM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 7,
+            "MatchTime": "12:30 PM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 8,
+            "MatchTime": "01:00 PM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 9,
+            "MatchTime": "01:30 PM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          }
+        ],
+        "HasRoomCompletionMismatch": false,
+        "HasScoringCompleted": true,
+        "ScoringProgressMessage": "All Room(s) Reported",
+        "HasRoomCompletionMismatchForCombined": false,
+        "HasScoringCompletedForCombined": false,
+        "ScoringProgressMessageForCombined": null,
+        "ShowYearsQuizzing": false,
+        "IsCombinedReport": false
+      },
+      {
+        "DatabaseId": "424d1ab0-1c53-4df1-be09-b2a109386de2",
+        "MeetId": 1,
+        "CombinedName": null,
+        "HasLinkedMeets": false,
+        "HasQuestionStats": false,
+        "Name": "SnowBall-Invitational-2026-PeeWee",
+        "LastUpdated": "12/5/26 9:51 PM",
+        "DatabaseLastUpdated": "2026-12-05T14:50:28.7391185+00:00",
+        "CompetitionType": "JBQ",
+        "IsIndividualCompetition": false,
+        "Teams": [
+          {
+            "CoachName": "Matthew Gaglione",
+            "Quizzers": [
+              0,
+              4,
+              8,
+              12,
+              21
+            ],
+            "Id": "t_26b5454e91114968b3e0ae4a005a1fd4",
+            "Name": "Encounter Church (Fate) #1 - Carriers of the Sword",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": null,
+            "Matches": [
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 4,
+                "RoomId": 1,
+                "Room": "P1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 1,
+                "RoomId": 3,
+                "Room": "P3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "P2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 5,
+                "RoomId": 1,
+                "Room": "P1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "P2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Jessica Wright",
+            "Quizzers": [
+              1,
+              7,
+              14,
+              18
+            ],
+            "Id": "t_c6dfd3e71f784d9cbec0ab003dba693b",
+            "Name": "God Praisers",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": [
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "P2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "P3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 5,
+                "RoomId": 1,
+                "Room": "P1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "P2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 4,
+                "RoomId": 1,
+                "Room": "P1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Alisha Hillman",
+            "Quizzers": [
+              3,
+              11,
+              19
+            ],
+            "Id": "t_e9ed22d93c9d4814a398a41af6be4552",
+            "Name": "God`s Warriors",
+            "ChurchId": "5b98dff1-0fe0-4c31-3436-08d7372aff76",
+            "ChurchName": "Mountain Creek Church",
+            "City": "Dallas",
+            "State": "TX",
+            "Scores": null,
+            "Matches": [
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "P3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "P1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 4,
+                "RoomId": 3,
+                "Room": "P3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "P2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "P2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Cassie Payton",
+            "Quizzers": [
+              6,
+              15,
+              20
+            ],
+            "Id": "t_8b1a3e7a62744caf86c45cf4bc67c8a8",
+            "Name": "Heavenly Treasures",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": null,
+            "Matches": [
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "P2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "P1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "P2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 4,
+                "RoomId": 3,
+                "Room": "P3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "P3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Kendra Liss",
+            "Quizzers": [
+              2,
+              13,
+              16,
+              17
+            ],
+            "Id": "t_9132495dbea44689875c0eb33dcb90c8",
+            "Name": "River Flows",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": [
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "P1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 5,
+                "RoomId": 2,
+                "Room": "P2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 2,
+                "RoomId": 3,
+                "Room": "P3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "P3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "P1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Coach Al Mighty",
+            "Quizzers": [
+              5,
+              9,
+              10
+            ],
+            "Id": "t_424d1ab01c534df1be09b2a109386de2_24",
+            "Name": "The Minor Prophets",
+            "ChurchId": null,
+            "ChurchName": "Church of the Holy Nappers",
+            "City": null,
+            "State": null,
+            "Scores": null,
+            "Matches": [
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 2,
+                "RoomId": 3,
+                "Room": "P3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "P2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "P1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "P1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "P3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedTeams": null,
+        "TeamFootnotes": null,
+        "Quizzers": [
+          {
+            "TeamName": "Encounter Church (Fate) #1 - Carriers of the Sword",
+            "YearsQuizzing": null,
+            "Id": "q_b15700917f2d47c61f1208dbee83da9f",
+            "Name": "Brian Braddy",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "God Praisers",
+            "YearsQuizzing": null,
+            "Id": "q_9b58356aa2d04a4d74c208de2c3f75fd",
+            "Name": "Caleb Thomas",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "River Flows",
+            "YearsQuizzing": null,
+            "Id": "q_0dbff447c69c4efb62c708df481d0246",
+            "Name": "Carter Crowdis",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "God`s Warriors",
+            "YearsQuizzing": null,
+            "Id": "q_947bceac105740fc9cbd08df4ca99987",
+            "Name": "Daniel Frickle",
+            "ChurchId": "5b98dff1-0fe0-4c31-3436-08d7372aff76",
+            "ChurchName": "Mountain Creek Church",
+            "City": "Dallas",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Encounter Church (Fate) #1 - Carriers of the Sword",
+            "YearsQuizzing": null,
+            "Id": "q_76eed447ecba4d6863a508df481d0246",
+            "Name": "Daniel McDonald",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "The Minor Prophets",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_211",
+            "Name": "David Pebbles",
+            "ChurchId": null,
+            "ChurchName": "Church of the Holy Nappers",
+            "City": null,
+            "State": null,
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Heavenly Treasures",
+            "YearsQuizzing": null,
+            "Id": "q_e623597c392b4bc17ec708de754d89f3",
+            "Name": "David Wildman",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "God Praisers",
+            "YearsQuizzing": null,
+            "Id": "q_8efae0be539745ac632508df481d0246",
+            "Name": "Elza Thomas",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Encounter Church (Fate) #1 - Carriers of the Sword",
+            "YearsQuizzing": null,
+            "Id": "q_cc244f192c3e4e35639f08df481d0246",
+            "Name": "Gabriel Iwuchukwu",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "The Minor Prophets",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_209",
+            "Name": "Isaac Giggles",
+            "ChurchId": null,
+            "ChurchName": "Church of the Holy Nappers",
+            "City": null,
+            "State": null,
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "The Minor Prophets",
+            "YearsQuizzing": null,
+            "Id": "q_424d1ab01c534df1be09b2a109386de2_210",
+            "Name": "Joanh Splash",
+            "ChurchId": null,
+            "ChurchName": "Church of the Holy Nappers",
+            "City": null,
+            "State": null,
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "God`s Warriors",
+            "YearsQuizzing": null,
+            "Id": "q_479bcf087038423d9cc908df4ca99987",
+            "Name": "Joseph Guevera",
+            "ChurchId": "5b98dff1-0fe0-4c31-3436-08d7372aff76",
+            "ChurchName": "Mountain Creek Church",
+            "City": "Dallas",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Encounter Church (Fate) #1 - Carriers of the Sword",
+            "YearsQuizzing": null,
+            "Id": "q_2c9024ad76fa4e7663ab08df481d0246",
+            "Name": "Joseph McDonald",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "River Flows",
+            "YearsQuizzing": null,
+            "Id": "q_c78aa7a4900c440174e108de2c3f75fd",
+            "Name": "Joseph Wright",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "God Praisers",
+            "YearsQuizzing": null,
+            "Id": "q_3384d584ef574b9e633b08df481d0246",
+            "Name": "Josiah Koleber",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Heavenly Treasures",
+            "YearsQuizzing": null,
+            "Id": "q_7078c96629974c687ed308de754d89f3",
+            "Name": "Judah Payton",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "River Flows",
+            "YearsQuizzing": null,
+            "Id": "q_c00ba9c3d3e74cd062b608df481d0246",
+            "Name": "Jude Martinez",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "River Flows",
+            "YearsQuizzing": null,
+            "Id": "q_667b6913f0d9476474e708de2c3f75fd",
+            "Name": "Kennedi Liss",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "God Praisers",
+            "YearsQuizzing": null,
+            "Id": "q_83ba98deaa08400862f508df481d0246",
+            "Name": "Koenn Burrow",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "God`s Warriors",
+            "YearsQuizzing": null,
+            "Id": "q_aed1d79cf96440009cc308df4ca99987",
+            "Name": "Leila Robledo",
+            "ChurchId": "5b98dff1-0fe0-4c31-3436-08d7372aff76",
+            "ChurchName": "Mountain Creek Church",
+            "City": "Dallas",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Heavenly Treasures",
+            "YearsQuizzing": null,
+            "Id": "q_617ce95be57f40633a8108df4b4044d3",
+            "Name": "Luna Canary Sprunck",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Encounter Church (Fate) #1 - Carriers of the Sword",
+            "YearsQuizzing": null,
+            "Id": "q_270e9dcf03e545af1c5008de2c21fed1",
+            "Name": "Micah Gaglione",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedQuizzers": null,
+        "QuizzerFootnotes": null,
+        "MeetNames": null,
+        "Rooms": [
+          {
+            "RoomId": 1,
+            "Name": "P1",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 5,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 5,
+                "Team2": 0,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              }
+            ]
+          },
+          {
+            "RoomId": 2,
+            "Name": "P2",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 5,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              }
+            ]
+          },
+          {
+            "RoomId": 3,
+            "Name": "P3",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 5,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 5,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              }
+            ]
+          }
+        ],
+        "TeamRankingLabel": null,
+        "TeamRankingAwardsLabel": null,
+        "QuizzerRankingLabel": null,
+        "QuizzerRankingAwardsLabel": null,
+        "Matches": [
+          {
+            "Id": 1,
+            "MatchTime": "09:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 2,
+            "MatchTime": "10:00 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 3,
+            "MatchTime": "10:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 4,
+            "MatchTime": "11:00 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 5,
+            "MatchTime": "11:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          }
+        ],
+        "HasRoomCompletionMismatch": false,
+        "HasScoringCompleted": false,
+        "ScoringProgressMessage": "",
+        "HasRoomCompletionMismatchForCombined": false,
+        "HasScoringCompletedForCombined": false,
+        "ScoringProgressMessageForCombined": null,
+        "ShowYearsQuizzing": false,
+        "IsCombinedReport": false
+      },
+      {
+        "DatabaseId": "424d1ab0-1c53-4df1-be09-b2a109386de2",
+        "MeetId": 2,
+        "CombinedName": null,
+        "HasLinkedMeets": false,
+        "HasQuestionStats": false,
+        "Name": "SnowBall-Invitational-2026-Beginner",
+        "LastUpdated": "12/5/26 9:51 PM",
+        "DatabaseLastUpdated": "2026-12-05T14:50:28.7391185+00:00",
+        "CompetitionType": "JBQ",
+        "IsIndividualCompetition": false,
+        "Teams": [
+          {
+            "CoachName": "Karin Beckham",
+            "Quizzers": [
+              3,
+              18
+            ],
+            "Id": "t_80eb2a1cbd02470c9004836bb61e7ec1",
+            "Name": "Bible Warriors (Freedom Church)",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": [
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "B3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 5,
+                "RoomId": 2,
+                "Room": "B2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "B1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "B1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 4,
+                "RoomId": 3,
+                "Room": "B3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Aaron Navarro",
+            "Quizzers": [
+              8,
+              16,
+              17
+            ],
+            "Id": "t_7328c559d0e44a5182a61072a6463670",
+            "Name": "Biblelorians",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": null,
+            "Matches": [
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 5,
+                "RoomId": 1,
+                "Room": "B1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 2,
+                "RoomId": 3,
+                "Room": "B3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "B2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "B1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "B2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Cassandra Gaglione",
+            "Quizzers": [
+              1,
+              4
+            ],
+            "Id": "t_39a40bdde3314c50ba0c017f1080502c",
+            "Name": "Encounter Church (Fate) #1 Seekers of the Word",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": null,
+            "Matches": [
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 4,
+                "RoomId": 2,
+                "Room": "B2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 1,
+                "RoomId": 3,
+                "Room": "B3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 0,
+                "RoomId": 1,
+                "Room": "B1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 3,
+                "RoomId": 2,
+                "Room": "B2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 5,
+                "RoomId": 1,
+                "Room": "B1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Katie Sekpe",
+            "Quizzers": [
+              0,
+              6,
+              7,
+              11,
+              12,
+              15
+            ],
+            "Id": "t_baa94a2873ce4ea283b855e64a67efd6",
+            "Name": "G JAM - First at Firewheel (Garland)",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": null,
+            "Matches": [
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "B3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 4,
+                "RoomId": 1,
+                "Room": "B1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "B3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "B2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "B2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Sam Frickle",
+            "Quizzers": [
+              5,
+              10,
+              14
+            ],
+            "Id": "t_d3582d25333a48bf9b5f578620df68f8",
+            "Name": "God`s Warriors",
+            "ChurchId": "5b98dff1-0fe0-4c31-3436-08d7372aff76",
+            "ChurchName": "Mountain Creek Church",
+            "City": "Dallas",
+            "State": "TX",
+            "Scores": null,
+            "Matches": [
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 2,
+                "RoomId": 2,
+                "Room": "B2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 3,
+                "RoomId": 1,
+                "Room": "B1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 1,
+                "RoomId": 2,
+                "Room": "B2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 5,
+                "RoomId": 3,
+                "Room": "B3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 0,
+                "RoomId": 3,
+                "Room": "B3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          },
+          {
+            "CoachName": "Jordan McKnight",
+            "Quizzers": [
+              2,
+              9,
+              13,
+              19
+            ],
+            "Id": "t_82653b4ea8b14a67af695d899c873f47",
+            "Name": "The Hot Tamales",
+            "ChurchId": "44c47af6-9b07-4e2d-9e5c-a1af7c52c3ac",
+            "ChurchName": "Mission Church",
+            "City": "Little Elm",
+            "State": "TX",
+            "Scores": null,
+            "Matches": [
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 1,
+                "RoomId": 1,
+                "Room": "B1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 0,
+                "RoomId": 2,
+                "Room": "B2",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 3,
+                "RoomId": 3,
+                "Room": "B3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 4,
+                "RoomId": 3,
+                "Room": "B3",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              },
+              {
+                "Result": null,
+                "Score": null,
+                "OtherTeam": 2,
+                "RoomId": 1,
+                "Room": "B1",
+                "State": "NotStarted",
+                "CurrentQuestion": null
+              }
+            ],
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedTeams": null,
+        "TeamFootnotes": null,
+        "Quizzers": [
+          {
+            "TeamName": "G JAM - First at Firewheel (Garland)",
+            "YearsQuizzing": null,
+            "Id": "q_d5db6e167b3c41b91b2a08de2c21fed1",
+            "Name": "Abigail Olumesi",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Encounter Church (Fate) #1 Seekers of the Word",
+            "YearsQuizzing": null,
+            "Id": "q_db3091ff5a3241aefcb308dd4fb5bfff",
+            "Name": "Avery Longstreet",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "The Hot Tamales",
+            "YearsQuizzing": null,
+            "Id": "q_4b79094cac9345736e3a08de02c64997",
+            "Name": "Bennett Stewart",
+            "ChurchId": "44c47af6-9b07-4e2d-9e5c-a1af7c52c3ac",
+            "ChurchName": "Mission Church",
+            "City": "Little Elm",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Bible Warriors (Freedom Church)",
+            "YearsQuizzing": null,
+            "Id": "q_a4c089bf9e0e41a5642908dd4982b962",
+            "Name": "Cayson Liss",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Encounter Church (Fate) #1 Seekers of the Word",
+            "YearsQuizzing": null,
+            "Id": "q_b5f129985773426bfca208dd4fb5bfff",
+            "Name": "Colette Gaglione",
+            "ChurchId": "2a4b86ca-a19f-4a80-bc79-08d8e9a9a78d",
+            "ChurchName": "Encounter Church",
+            "City": "Fate",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "God`s Warriors",
+            "YearsQuizzing": null,
+            "Id": "q_272cc705bc854bc0143808df1a4c4c50",
+            "Name": "Ethan Guevara",
+            "ChurchId": "5b98dff1-0fe0-4c31-3436-08d7372aff76",
+            "ChurchName": "Mountain Creek Church",
+            "City": "Dallas",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "G JAM - First at Firewheel (Garland)",
+            "YearsQuizzing": null,
+            "Id": "q_6650413575b84ab01b3b08de2c21fed1",
+            "Name": "Gabriel Sekpe",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "G JAM - First at Firewheel (Garland)",
+            "YearsQuizzing": null,
+            "Id": "q_df5b8f4678c948aa1b4108de2c21fed1",
+            "Name": "Gideon Sekpe",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Biblelorians",
+            "YearsQuizzing": null,
+            "Id": "q_9c5a4efe191542db7ecd08de754d89f3",
+            "Name": "Harper Navarro",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "The Hot Tamales",
+            "YearsQuizzing": null,
+            "Id": "q_8a2b2c1bdd5b4ec688f808df206b4ca3",
+            "Name": "Iolona Poke",
+            "ChurchId": "44c47af6-9b07-4e2d-9e5c-a1af7c52c3ac",
+            "ChurchName": "Mission Church",
+            "City": "Little Elm",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "God`s Warriors",
+            "YearsQuizzing": null,
+            "Id": "q_4dd4d3fa81f540a0144708df1a4c4c50",
+            "Name": "Isaiah Ssebanankitta",
+            "ChurchId": "5b98dff1-0fe0-4c31-3436-08d7372aff76",
+            "ChurchName": "Mountain Creek Church",
+            "City": "Dallas",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "G JAM - First at Firewheel (Garland)",
+            "YearsQuizzing": null,
+            "Id": "q_7f63630a707c4d0e204608df1a4c4c50",
+            "Name": "Jesse Nwaro",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "G JAM - First at Firewheel (Garland)",
+            "YearsQuizzing": null,
+            "Id": "q_c17a8858049d4159204008df1a4c4c50",
+            "Name": "Joshua Udemba",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "The Hot Tamales",
+            "YearsQuizzing": null,
+            "Id": "q_cb007278d9e54063890d08df206b4ca3",
+            "Name": "Kaleb Jenkins",
+            "ChurchId": "44c47af6-9b07-4e2d-9e5c-a1af7c52c3ac",
+            "ChurchName": "Mission Church",
+            "City": "Little Elm",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "God`s Warriors",
+            "YearsQuizzing": null,
+            "Id": "q_81f70f9c42584d2c302f08ddfaa89b9a",
+            "Name": "Koe Guevara",
+            "ChurchId": "5b98dff1-0fe0-4c31-3436-08d7372aff76",
+            "ChurchName": "Mountain Creek Church",
+            "City": "Dallas",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "G JAM - First at Firewheel (Garland)",
+            "YearsQuizzing": null,
+            "Id": "q_43bad29ec6614ae01b3008de2c21fed1",
+            "Name": "Malakai Sekpe",
+            "ChurchId": "48f81326-1d31-4c9a-8bf0-95f55b768b0f",
+            "ChurchName": "First at Firewheel",
+            "City": "Garland",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Biblelorians",
+            "YearsQuizzing": null,
+            "Id": "q_360c189141494d8bc77e08ddfeee20fa",
+            "Name": "Matthew Moss",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Biblelorians",
+            "YearsQuizzing": null,
+            "Id": "q_119359f890794c75c75908ddfeee20fa",
+            "Name": "Mia Navarro",
+            "ChurchId": "70cd48b4-fd70-4b0c-9cdf-9fcf7b0738aa",
+            "ChurchName": "Oaks Church",
+            "City": "Red Oak",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Bible Warriors (Freedom Church)",
+            "YearsQuizzing": null,
+            "Id": "q_ac539cb635a04da517cd08df1a4c4c50",
+            "Name": "Selah Martinez",
+            "ChurchId": "a9969347-a564-4e26-a281-69ee1e8361d0",
+            "ChurchName": "Freedom Church",
+            "City": "Carrollton",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "The Hot Tamales",
+            "YearsQuizzing": null,
+            "Id": "q_6771ac85fcc64f576e3408de02c64997",
+            "Name": "Tripp Driver",
+            "ChurchId": "44c47af6-9b07-4e2d-9e5c-a1af7c52c3ac",
+            "ChurchName": "Mission Church",
+            "City": "Little Elm",
+            "State": "TX",
+            "Scores": null,
+            "Matches": null,
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedQuizzers": null,
+        "QuizzerFootnotes": null,
+        "MeetNames": null,
+        "Rooms": [
+          {
+            "RoomId": 1,
+            "Name": "B1",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 1,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              }
+            ]
+          },
+          {
+            "RoomId": 2,
+            "Name": "B2",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 2,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              }
+            ]
+          },
+          {
+            "RoomId": 3,
+            "Name": "B3",
+            "Matches": [
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 3,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 1,
+                "Team2": 2,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 3,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 4,
+                "Team2": 5,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              },
+              {
+                "CurrentQuestion": null,
+                "LinkedMeet": null,
+                "Team1": 0,
+                "Team2": 4,
+                "Quizzers": null,
+                "RankedTeamsOrQuizzers": null,
+                "State": "NotStarted",
+                "Blockers": null
+              }
+            ]
+          }
+        ],
+        "TeamRankingLabel": null,
+        "TeamRankingAwardsLabel": null,
+        "QuizzerRankingLabel": null,
+        "QuizzerRankingAwardsLabel": null,
+        "Matches": [
+          {
+            "Id": 1,
+            "MatchTime": "09:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 2,
+            "MatchTime": "10:00 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 3,
+            "MatchTime": "10:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 4,
+            "MatchTime": "11:00 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          },
+          {
+            "Id": 5,
+            "MatchTime": "11:30 AM",
+            "PlayoffIndex": null,
+            "RegularQuestionStats": null
+          }
+        ],
+        "HasRoomCompletionMismatch": false,
+        "HasScoringCompleted": false,
+        "ScoringProgressMessage": "",
+        "HasRoomCompletionMismatchForCombined": false,
+        "HasScoringCompletedForCombined": false,
+        "ScoringProgressMessageForCombined": null,
+        "ShowYearsQuizzing": false,
+        "IsCombinedReport": false
+      }
+    ]
+  },
+  "MeetDisplay": [
+    {
+      "Teams": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      },
+      "Quizzers": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      }
+    },
+    {
+      "Teams": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      },
+      "Quizzers": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      }
+    },
+    {
+      "Teams": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      },
+      "Quizzers": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      }
+    },
+    {
+      "Teams": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      },
+      "Quizzers": {
+        "ShowAverageCorrect": false,
+        "Show10s": true,
+        "Show20s": true,
+        "Show30s": true
+      }
+    }
+  ],
+  "Freshness": "2026-12-10T05:55:34.2277849+00:00"
+}
