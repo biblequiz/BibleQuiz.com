@@ -5,7 +5,8 @@ import { getAstroRootSourcePath, tryReadFileAsJson } from "./FileSystem";
 import { getCurrentSeasonResultsUrl, getSeasons } from "./Seasons";
 
 export interface LiveAndUpcomingData {
-    currentSeason: number;
+    /** The season of the events listed (the Next Season once it has events, otherwise the Current Season). */
+    eventsSeason: number;
     currentSeasonLinks: Record<string, string | undefined>;
     recentSeasonEvents: EventTypeList | null;
     futureEvents: EventTypeList;
@@ -32,7 +33,7 @@ export async function getLiveAndUpcomingData(metaUrl: string): Promise<LiveAndUp
     const maxSeasonEvents = await tryReadFileAsJson<EventTypeList>(maxSeasonPath);
 
     return {
-        currentSeason: maxSeasonEvents ? seasons[0] : seasons[1],
+        eventsSeason: maxSeasonEvents ? seasons[0] : seasons[1],
         currentSeasonLinks: {
             jbq: await getCurrentSeasonResultsUrl(metaUrl, "jbq"),
             tbq: await getCurrentSeasonResultsUrl(metaUrl, "tbq"),

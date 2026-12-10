@@ -6,7 +6,7 @@ import districts from "data/districts.json";
 
 import { getLiveAndUpcomingData } from "utils/LiveEvents";
 
-const { currentSeason, currentSeasonLinks, recentSeasonEvents, futureEvents } =
+const { eventsSeason, currentSeasonLinks, recentSeasonEvents, futureEvents } =
     await getLiveAndUpcomingData(import.meta.url);
 ---
 
@@ -19,7 +19,7 @@ const { currentSeason, currentSeasonLinks, recentSeasonEvents, futureEvents } =
     regions={regions}
     districts={districts}
     recentSeasonEvents={recentSeasonEvents}
-    currentSeason={currentSeason}
+    eventsSeason={eventsSeason}
     currentSeasonLinks={currentSeasonLinks}
     futureEvents={futureEvents}
     loadingElementId="generator-fallback"

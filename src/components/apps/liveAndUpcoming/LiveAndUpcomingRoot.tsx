@@ -11,7 +11,8 @@ import { useStore } from "@nanostores/react";
 interface Props {
     regions: RegionInfo[];
     districts: DistrictInfo[];
-    currentSeason: number;
+    /** The season of the events listed (the Next Season once it has events, otherwise the Current Season). */
+    eventsSeason: number;
     currentSeasonLinks: Record<string, string | undefined>;
     recentSeasonEvents: EventTypeList | null;
     futureEvents: EventTypeList | null;
@@ -67,7 +68,7 @@ function renderEventSection(section: EventSection, today: Date) {
 export default function LiveAndUpcomingRoot({
     regions,
     districts,
-    currentSeason,
+    eventsSeason,
     currentSeasonLinks,
     recentSeasonEvents,
     futureEvents,
@@ -258,7 +259,7 @@ export default function LiveAndUpcomingRoot({
                 <p className="mt-4">There are no live or upcoming events right now. Check back soon.</p>)}
             {seasonLink && (
                 <a className="bq-event-more" href={seasonLink}>
-                    All {urlType?.toUpperCase()} events from the {currentSeason} season
+                    All {urlType?.toUpperCase()} events from the {eventsSeason} season
                     <FontAwesomeIcon icon="fas faArrowRight" classNames={["rtl:flip"]} />
                 </a>)}
         </div>);

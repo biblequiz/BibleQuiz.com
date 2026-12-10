@@ -21,6 +21,9 @@ import EventPaymentsEntryDialog from "components/apps/event/EventPaymentsEntryDi
 import ConfirmationDialog from "components/ConfirmationDialog";
 import { getRegistrationSteps, getStepPath, type RegistrationStep } from "./RegistrationSteps";
 
+/** How many churches are checked for an existing registration at once. */
+const REGISTERED_LOOKUP_BATCH_SIZE = 5;
+
 export default function RegistrationPage() {
     const context = useOutletContext<RegistrationProviderContext>();
     const {
@@ -103,21 +106,29 @@ export default function RegistrationPage() {
         }
 
         let isCancelled = false;
-        Promise.allSettled(userChurches.map(c =>
-            RegistrationService.getRegistrations(auth, 1, 0, eventId, c.Id!)))
-            .then(results => {
+        const loadRegisteredChurches = async () => {
+            // A few churches at a time, so someone who administers many doesn't send them all at once. The mark is
+            // only a hint: a church whose lookup fails just isn't marked, and choosing it still works.
+            const ids = new Set<string>();
+            for (let start = 0; start < userChurches.length; start += REGISTERED_LOOKUP_BATCH_SIZE) {
+                const batch = userChurches.slice(start, start + REGISTERED_LOOKUP_BATCH_SIZE);
+                const results = await Promise.allSettled(batch.map(c =>
+                    RegistrationService.getRegistrations(auth, 1, 0, eventId, c.Id!)));
                 if (isCancelled) {
                     return;
                 }
 
-                const ids = new Set<string>();
                 results.forEach((result, index) => {
                     if (result.status === "fulfilled" && result.value.Items.length > 0) {
-                        ids.add(userChurches[index].Id!);
+                        ids.add(batch[index].Id!);
                     }
                 });
-                setRegisteredChurchIds(ids);
-            });
+            }
+
+            setRegisteredChurchIds(ids);
+        };
+
+        loadRegisteredChurches();
 
         return () => { isCancelled = true; };
     }, [userChurches, eventId, church, isChoosingChurch]);
