@@ -12,8 +12,8 @@
         "HasLinkedMeets": false,
         "HasQuestionStats": false,
         "Name": "OH Meet #2 DEC 26 XP",
-        "LastUpdated": "12/5/26 6:54 PM",
-        "DatabaseLastUpdated": "2026-12-05T18:05:48.9295877+00:00",
+        "LastUpdated": "12/13/26 9:01 PM",
+        "DatabaseLastUpdated": "2026-12-13T19:50:40.0924061+00:00",
         "CompetitionType": "TBQ",
         "IsIndividualCompetition": false,
         "Teams": [
@@ -21,7 +21,7 @@
             "CoachName": "Siga George Abraham",
             "Quizzers": [
               0,
-              5,
+              6,
               9,
               10
             ],
@@ -95,7 +95,7 @@
             "CoachName": "Lee Nijakowski",
             "Quizzers": [
               1,
-              4,
+              5,
               8
             ],
             "Id": "t_f77f332966134990b680134bee06714b_3",
@@ -169,7 +169,7 @@
             "Quizzers": [
               2,
               3,
-              6,
+              4,
               7
             ],
             "Id": "t_f77f332966134990b680134bee06714b_5",
@@ -338,6 +338,34 @@
           {
             "TeamName": "Sword Seekers",
             "YearsQuizzing": null,
+            "Id": "q_f77f332966134990b680134bee06714b_41",
+            "Name": "Braxton Smith",
+            "ChurchId": null,
+            "ChurchName": "Calvary Church",
+            "City": "Maumee",
+            "State": "OH",
+            "Scores": {
+              "MaxPoints": 90,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 180,
+              "Rounds": 4,
+              "PerMeetTotalPoints": null,
+              "AveragePoints": 45.0,
+              "AverageCorrect": 3.0,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 8,
+              "Correct20s": 4,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Sword Seekers",
+            "YearsQuizzing": null,
             "Id": "q_f77f332966134990b680134bee06714b_39",
             "Name": "Cassie King",
             "ChurchId": null,
@@ -448,34 +476,6 @@
             "CurrentMatchId": null
           },
           {
-            "TeamName": "Sword Seekers",
-            "YearsQuizzing": null,
-            "Id": "q_f77f332966134990b680134bee06714b_41",
-            "Name": "Extra-1",
-            "ChurchId": null,
-            "ChurchName": "Calvary Church",
-            "City": "Maumee",
-            "State": "OH",
-            "Scores": {
-              "MaxPoints": 90,
-              "Rank": 5,
-              "IsTie": false,
-              "TotalPoints": 180,
-              "Rounds": 4,
-              "PerMeetTotalPoints": null,
-              "AveragePoints": 45.0,
-              "AverageCorrect": 3.0,
-              "QuizOuts": 1,
-              "QuestionCorrectPercentage": 100,
-              "Correct10s": 8,
-              "Correct20s": 4,
-              "Correct30s": 0,
-              "FootnoteIndex": null
-            },
-            "Matches": null,
-            "CurrentMatchId": null
-          },
-          {
             "TeamName": "Mustard Seeds",
             "YearsQuizzing": null,
             "Id": "q_f77f332966134990b680134bee06714b_22",
@@ -564,14 +564,14 @@
           9,
           2,
           8,
+          6,
+          3,
           5,
-          7,
-          4,
           1,
           0,
-          3,
+          4,
           10,
-          6
+          7
         ],
         "QuizzerFootnotes": [
           {
@@ -706,8 +706,8 @@
         "HasLinkedMeets": false,
         "HasQuestionStats": false,
         "Name": "OH Meet #2 DEC 26 Contender",
-        "LastUpdated": "12/5/26 6:54 PM",
-        "DatabaseLastUpdated": "2026-12-05T18:05:48.9295877+00:00",
+        "LastUpdated": "12/13/26 9:01 PM",
+        "DatabaseLastUpdated": "2026-12-13T19:50:40.0924061+00:00",
         "CompetitionType": "TBQ",
         "IsIndividualCompetition": false,
         "Teams": [
@@ -1231,5 +1231,5 @@
       }
     }
   ],
-  "Freshness": "2026-12-05T18:54:30.4694754+00:00"
+  "Freshness": "2026-12-13T19:50:40.1987716+00:00"
 }
