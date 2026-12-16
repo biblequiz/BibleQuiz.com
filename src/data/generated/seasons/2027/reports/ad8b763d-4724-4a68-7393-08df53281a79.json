@@ -1,6 +1,5 @@
 {
-  "EventName": "2026-27 WI/NM District Glidden League Teams",
-  "Description": "November and December",
+  "EventName": "2026-27 WI/NM District Glidden League Season Combined Stats",
   "DatabaseNames": {},
   "Report": {
     "Meets": [
@@ -10,7 +9,7 @@
         "CombinedName": null,
         "HasLinkedMeets": false,
         "HasQuestionStats": false,
-        "Name": "2026-27 WI/NM District Glidden League Teams",
+        "Name": "2026-27 WI/NM District Glidden League Season Combined Stats",
         "LastUpdated": "12/5/26 10:58 PM",
         "DatabaseLastUpdated": "2026-12-03T23:50:25.8320771+00:00",
         "CompetitionType": "JBQ",
@@ -18,7 +17,11 @@
         "Teams": [
           {
             "CoachName": "Elissa McGhee",
-            "Quizzers": [],
+            "Quizzers": [
+              0,
+              8,
+              9
+            ],
             "Id": "t_d74eeadddcde42948fe45378fb37159f",
             "Name": "Glidden Banana Peels",
             "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
@@ -51,7 +54,11 @@
           },
           {
             "CoachName": "Matt Buchanan",
-            "Quizzers": [],
+            "Quizzers": [
+              1,
+              3,
+              10
+            ],
             "Id": "t_f69da357324a4de99292b0009e3f71f2",
             "Name": "Glidden Legacy Quizzers",
             "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
@@ -84,7 +91,10 @@
           },
           {
             "CoachName": "Steve Denison",
-            "Quizzers": [],
+            "Quizzers": [
+              2,
+              5
+            ],
             "Id": "t_a718fc32f2dc425d8e0346ea85d34977",
             "Name": "Glidden Venomous Snake Crushers",
             "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
@@ -117,7 +127,11 @@
           },
           {
             "CoachName": null,
-            "Quizzers": [],
+            "Quizzers": [
+              4,
+              6,
+              7
+            ],
             "Id": "t_ca883d3540974b34bc74a5d136ba0565",
             "Name": "Mellen Maple Tree Girls",
             "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
@@ -156,18 +170,372 @@
           3
         ],
         "TeamFootnotes": [],
-        "Quizzers": null,
-        "RankedQuizzers": null,
-        "QuizzerFootnotes": null,
+        "Quizzers": [
+          {
+            "TeamName": "Glidden Banana Peels",
+            "YearsQuizzing": 4,
+            "Id": "q_bbc96bf23dae4e2fc08808df3a2653cf",
+            "Name": "Ajani Zielke",
+            "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
+            "ChurchName": "Assembly of God",
+            "City": "Glidden",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 120,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 985,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                495,
+                490
+              ],
+              "AveragePoints": 75.8,
+              "AverageCorrect": 4.2,
+              "QuizOuts": 4,
+              "QuestionCorrectPercentage": 87,
+              "Correct10s": 6,
+              "Correct20s": 48,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Glidden Legacy Quizzers",
+            "YearsQuizzing": 3,
+            "Id": "q_22aa2f5a74f64641c05108df3a2653cf",
+            "Name": "Anya Buchanan",
+            "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
+            "ChurchName": "Assembly of God",
+            "City": "Glidden",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 100,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 505,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                140,
+                365
+              ],
+              "AveragePoints": 38.8,
+              "AverageCorrect": 3.5,
+              "QuizOuts": 2,
+              "QuestionCorrectPercentage": 88,
+              "Correct10s": 38,
+              "Correct20s": 6,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Glidden Venomous Snake Crushers",
+            "YearsQuizzing": 3,
+            "Id": "q_df342150072e4903bfa808df3a2653cf",
+            "Name": "Brenna Buchanan",
+            "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
+            "ChurchName": "Assembly of God",
+            "City": "Glidden",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 140,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 1375,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                700,
+                675
+              ],
+              "AveragePoints": 105.8,
+              "AverageCorrect": 5.9,
+              "QuizOuts": 12,
+              "QuestionCorrectPercentage": 94,
+              "Correct10s": 29,
+              "Correct20s": 42,
+              "Correct30s": 6,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Glidden Legacy Quizzers",
+            "YearsQuizzing": 3,
+            "Id": "q_9f8c5c0c9ad74caec03a08df3a2653cf",
+            "Name": "Eden Denison",
+            "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
+            "ChurchName": "Assembly of God",
+            "City": "Glidden",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 110,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 620,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                440,
+                180
+              ],
+              "AveragePoints": 47.7,
+              "AverageCorrect": 3.1,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 83,
+              "Correct10s": 14,
+              "Correct20s": 25,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Mellen Maple Tree Girls",
+            "YearsQuizzing": 2,
+            "Id": "q_0d28ecaaf0624241f25508df50f0d364",
+            "Name": "Ella Larson",
+            "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
+            "ChurchName": "Mellen Assembly of God",
+            "City": "Glidden",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 7,
+              "PerMeetTotalPoints": [
+                null,
+                0
+              ],
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Glidden Venomous Snake Crushers",
+            "YearsQuizzing": 1,
+            "Id": "q_630bf5c19e7a4c8ebfae08df3a2653cf",
+            "Name": "Enoch Denison",
+            "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
+            "ChurchName": "Assembly of God",
+            "City": "Glidden",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 170,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                130,
+                40
+              ],
+              "AveragePoints": 13.1,
+              "AverageCorrect": 1.6,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 72,
+              "Correct10s": 20,
+              "Correct20s": 1,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Mellen Maple Tree Girls",
+            "YearsQuizzing": 2,
+            "Id": "q_6a30142ea316418cb7cd08df3a2653cf",
+            "Name": "Gabby Zimmerman",
+            "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
+            "ChurchName": "Mellen Assembly of God",
+            "City": "Glidden",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 80,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 640,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                245,
+                395
+              ],
+              "AveragePoints": 49.2,
+              "AverageCorrect": 4.1,
+              "QuizOuts": 4,
+              "QuestionCorrectPercentage": 96,
+              "Correct10s": 45,
+              "Correct20s": 8,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Mellen Maple Tree Girls",
+            "YearsQuizzing": 5,
+            "Id": "q_37c694527b234a86f26508df50f0d364",
+            "Name": "Ivy Larson",
+            "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
+            "ChurchName": "Mellen Assembly of God",
+            "City": "Glidden",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 1,
+              "IsTie": true,
+              "TotalPoints": -10,
+              "Rounds": 7,
+              "PerMeetTotalPoints": [
+                null,
+                -10
+              ],
+              "AveragePoints": -1.4,
+              "AverageCorrect": 0.1,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 33,
+              "Correct10s": 1,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Glidden Banana Peels",
+            "YearsQuizzing": 1,
+            "Id": "q_20872b55fd424164c09408df3a2653cf",
+            "Name": "Leila McGhee",
+            "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
+            "ChurchName": "Assembly of God",
+            "City": "Glidden",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 115,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                95,
+                20
+              ],
+              "AveragePoints": 8.8,
+              "AverageCorrect": 1.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 87,
+              "Correct10s": 12,
+              "Correct20s": 1,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Glidden Banana Peels",
+            "YearsQuizzing": 2,
+            "Id": "q_29412cc91b9845f6c08e08df3a2653cf",
+            "Name": "Sadie McGhee",
+            "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
+            "ChurchName": "Assembly of God",
+            "City": "Glidden",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 50,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 250,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                80,
+                170
+              ],
+              "AveragePoints": 19.2,
+              "AverageCorrect": 2.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 93,
+              "Correct10s": 26,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Glidden Legacy Quizzers",
+            "YearsQuizzing": 1,
+            "Id": "q_b5be1b6a7fbd4a6ec05708df3a2653cf",
+            "Name": "William Buchanan",
+            "ChurchId": "fc2eb433-5fce-49f5-b03a-7cf822297acc",
+            "ChurchName": "Assembly of God",
+            "City": "Glidden",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 10,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                35,
+                -25
+              ],
+              "AveragePoints": 0.8,
+              "AverageCorrect": 0.5,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 46,
+              "Correct10s": 6,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedQuizzers": [
+          5,
+          8,
+          10,
+          6,
+          9,
+          4,
+          2,
+          3,
+          1,
+          0,
+          7
+        ],
+        "QuizzerFootnotes": [],
         "MeetNames": [
           "2026-2027 JBQ Glidden November League Meet (JBQ): November 2026",
           "2026-2027 JBQ Glidden December League Meet (JBQ): December 2026"
         ],
         "Rooms": null,
-        "TeamRankingLabel": "",
-        "TeamRankingAwardsLabel": "",
-        "QuizzerRankingLabel": null,
-        "QuizzerRankingAwardsLabel": null,
+        "TeamRankingLabel": "Ranked by win percentage. 2-way ties broken by head-to-head matches and 3+-way ties broken by points.",
+        "TeamRankingAwardsLabel": "Excellence",
+        "QuizzerRankingLabel": "Grouped by years in quiz (Ascending), then ranked by average points, then by total quiz outs.",
+        "QuizzerRankingAwardsLabel": "Years Quizzing & Excellence",
         "Matches": null,
         "HasRoomCompletionMismatch": false,
         "HasScoringCompleted": true,
@@ -175,7 +543,7 @@
         "HasRoomCompletionMismatchForCombined": false,
         "HasScoringCompletedForCombined": false,
         "ScoringProgressMessageForCombined": null,
-        "ShowYearsQuizzing": false,
+        "ShowYearsQuizzing": true,
         "IsCombinedReport": true
       }
     ]
