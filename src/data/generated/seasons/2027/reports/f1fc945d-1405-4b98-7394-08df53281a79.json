@@ -1,5 +1,5 @@
 {
-  "EventName": "2026-27 WI/NM District OakCreek League Teams",
+  "EventName": "2026-27 WI/NM District OakCreek League Season Combined Stats",
   "DatabaseNames": {},
   "Report": {
     "Meets": [
@@ -9,7 +9,7 @@
         "CombinedName": null,
         "HasLinkedMeets": false,
         "HasQuestionStats": false,
-        "Name": "2026-27 WI/NM District OakCreek League Teams",
+        "Name": "2026-27 WI/NM District OakCreek League Season Combined Stats",
         "LastUpdated": "12/8/26 1:36 AM",
         "DatabaseLastUpdated": "2026-12-04T01:20:12.8631376+00:00",
         "CompetitionType": "JBQ",
@@ -17,7 +17,15 @@
         "Teams": [
           {
             "CoachName": "Abbey Erzberger",
-            "Quizzers": [],
+            "Quizzers": [
+              2,
+              11,
+              18,
+              19,
+              21,
+              25,
+              27
+            ],
             "Id": "t_447c995ba69546e2a7ca701a485ff4fd",
             "Name": "New Berlin Word Warriors",
             "ChurchId": "e0cdf47d-a2df-4315-b1a7-fb5d74370d23",
@@ -50,7 +58,12 @@
           },
           {
             "CoachName": "Lisa Olson",
-            "Quizzers": [],
+            "Quizzers": [
+              7,
+              12,
+              23,
+              30
+            ],
             "Id": "t_8527275e4afb4213806407a4558e7b79",
             "Name": "Oak Creek Banana from Heaven",
             "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
@@ -83,7 +96,12 @@
           },
           {
             "CoachName": "David Moore",
-            "Quizzers": [],
+            "Quizzers": [
+              4,
+              6,
+              15,
+              17
+            ],
             "Id": "t_a2db5ab80295451ab872395fb28584d0",
             "Name": "Oak Creek Coffee Quizzers",
             "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
@@ -116,7 +134,12 @@
           },
           {
             "CoachName": "Joanie Brooks",
-            "Quizzers": [],
+            "Quizzers": [
+              0,
+              20,
+              22,
+              33
+            ],
             "Id": "t_14e8dc9ef2ce499198d11d76ed3df895",
             "Name": "Oak Creek Super Scripture Sharks",
             "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
@@ -149,7 +172,12 @@
           },
           {
             "CoachName": "Carrie Lutter",
-            "Quizzers": [],
+            "Quizzers": [
+              14,
+              16,
+              31,
+              34
+            ],
             "Id": "t_6f259a3d01184d759046f5630f3538d4",
             "Name": "Oak Creek The Condiments",
             "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
@@ -182,7 +210,12 @@
           },
           {
             "CoachName": "Christopher Mank",
-            "Quizzers": [],
+            "Quizzers": [
+              1,
+              5,
+              8,
+              9
+            ],
             "Id": "t_273b8444206d423daa94097db012107c",
             "Name": "Oak Creek The French Fry Warriors",
             "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
@@ -215,7 +248,11 @@
           },
           {
             "CoachName": "Terry Schoessow",
-            "Quizzers": [],
+            "Quizzers": [
+              10,
+              29,
+              32
+            ],
             "Id": "t_901a871b99bd4e19bdf90cb3236dd27c",
             "Name": "Portage Princess Peach and the Yoshis",
             "ChurchId": "10773de8-e9d5-40ae-8567-4bb74b1f7cab",
@@ -248,7 +285,13 @@
           },
           {
             "CoachName": "McKenna Walker",
-            "Quizzers": [],
+            "Quizzers": [
+              3,
+              13,
+              24,
+              26,
+              28
+            ],
             "Id": "t_bdb6dc56917d487792fe76fba1ea4e96",
             "Name": "Racine Assemby of God",
             "ChurchId": "f3128b99-f4b7-421f-b00a-fe5f5bff1f4a",
@@ -296,18 +339,1145 @@
             "Text": "Tie couldn't be broken by tie breaking rules."
           }
         ],
-        "Quizzers": null,
-        "RankedQuizzers": null,
-        "QuizzerFootnotes": null,
+        "Quizzers": [
+          {
+            "TeamName": "Oak Creek Super Scripture Sharks",
+            "YearsQuizzing": 1,
+            "Id": "q_6d888af5f8754e3ef2ff08df50f0d364",
+            "Name": "Abigail Clary",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 30,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 145,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                50,
+                95
+              ],
+              "AveragePoints": 11.2,
+              "AverageCorrect": 1.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 94,
+              "Correct10s": 15,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek The French Fry Warriors",
+            "YearsQuizzing": 1,
+            "Id": "q_5c860ec552f4478ef35208df50f0d364",
+            "Name": "Adalynn Avendano",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 16,
+              "IsTie": false,
+              "TotalPoints": 0,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                0,
+                0
+              ],
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Berlin Word Warriors",
+            "YearsQuizzing": 1,
+            "Id": "q_caec3ca528754578f27f08df50f0d364",
+            "Name": "Aiden DeBord",
+            "ChurchId": "e0cdf47d-a2df-4315-b1a7-fb5d74370d23",
+            "ChurchName": "Poplar Creek Church",
+            "City": "New Berlin",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 20,
+              "Rank": 7,
+              "IsTie": false,
+              "TotalPoints": 75,
+              "Rounds": 10,
+              "PerMeetTotalPoints": [
+                35,
+                40
+              ],
+              "AveragePoints": 7.5,
+              "AverageCorrect": 0.9,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 90,
+              "Correct10s": 9,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Racine Assemby of God",
+            "YearsQuizzing": 1,
+            "Id": "q_9f39840143384f1af37c08df50f0d364",
+            "Name": "Annaliese Demint",
+            "ChurchId": "f3128b99-f4b7-421f-b00a-fe5f5bff1f4a",
+            "ChurchName": "Racine Assembly of God",
+            "City": "Racine",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 30,
+              "Rank": 8,
+              "IsTie": false,
+              "TotalPoints": 80,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                30,
+                50
+              ],
+              "AveragePoints": 6.2,
+              "AverageCorrect": 0.5,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 5,
+              "Correct20s": 0,
+              "Correct30s": 1,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek Coffee Quizzers",
+            "YearsQuizzing": 1,
+            "Id": "q_8fb89bdcba9549c6f2ec08df50f0d364",
+            "Name": "Arius Adisi",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 25,
+              "Rank": 9,
+              "IsTie": false,
+              "TotalPoints": 40,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                35,
+                5
+              ],
+              "AveragePoints": 3.1,
+              "AverageCorrect": 0.5,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 58,
+              "Correct10s": 7,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek The French Fry Warriors",
+            "YearsQuizzing": 2,
+            "Id": "q_7f6b000e33e24f4aa4aa08de045d4f17",
+            "Name": "Asher Mank",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 160,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 1635,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                730,
+                905
+              ],
+              "AveragePoints": 125.8,
+              "AverageCorrect": 6.0,
+              "QuizOuts": 13,
+              "QuestionCorrectPercentage": 90,
+              "Correct10s": 11,
+              "Correct20s": 51,
+              "Correct30s": 16,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek Coffee Quizzers",
+            "YearsQuizzing": 2,
+            "Id": "q_7b7235ef2f544459f7eb08dd5f7ffcc6",
+            "Name": "Avea Adisi",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 5,
+              "IsTie": true,
+              "TotalPoints": 150,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                80,
+                70
+              ],
+              "AveragePoints": 11.5,
+              "AverageCorrect": 1.3,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 77,
+              "Correct10s": 15,
+              "Correct20s": 2,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek Banana from Heaven",
+            "YearsQuizzing": 2,
+            "Id": "q_f4dd4d00f52b4add3ba608de76d70ebf",
+            "Name": "Avery Olson",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 5,
+              "IsTie": false,
+              "TotalPoints": 150,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                70,
+                80
+              ],
+              "AveragePoints": 11.5,
+              "AverageCorrect": 0.6,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 89,
+              "Correct10s": 0,
+              "Correct20s": 8,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek The French Fry Warriors",
+            "YearsQuizzing": 2,
+            "Id": "q_0fa5eb5451c543dda4b008de045d4f17",
+            "Name": "Caleb Mank",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 150,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 1150,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                625,
+                525
+              ],
+              "AveragePoints": 88.5,
+              "AverageCorrect": 4.8,
+              "QuizOuts": 6,
+              "QuestionCorrectPercentage": 89,
+              "Correct10s": 22,
+              "Correct20s": 27,
+              "Correct30s": 14,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek The French Fry Warriors",
+            "YearsQuizzing": 3,
+            "Id": "q_64c64d9a48844153f82908dd5f7ffcc6",
+            "Name": "Chloe Humpa",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 745,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                300,
+                445
+              ],
+              "AveragePoints": 57.3,
+              "AverageCorrect": 5.1,
+              "QuizOuts": 9,
+              "QuestionCorrectPercentage": 99,
+              "Correct10s": 66,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Portage Princess Peach and the Yoshis",
+            "YearsQuizzing": 5,
+            "Id": "q_e247f384b7174fcf6b5f08db1c497da3",
+            "Name": "Clara Schoessow",
+            "ChurchId": "10773de8-e9d5-40ae-8567-4bb74b1f7cab",
+            "ChurchName": "CrossPoint AG",
+            "City": "Portage",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 50,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 195,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                85,
+                110
+              ],
+              "AveragePoints": 15.0,
+              "AverageCorrect": 1.1,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 82,
+              "Correct10s": 5,
+              "Correct20s": 9,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Berlin Word Warriors",
+            "YearsQuizzing": 1,
+            "Id": "q_eb24a46a8aa6417af28108df50f0d364",
+            "Name": "Cosette Kalmar",
+            "ChurchId": "e0cdf47d-a2df-4315-b1a7-fb5d74370d23",
+            "ChurchName": "Poplar Creek Church",
+            "City": "New Berlin",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 15,
+              "Rank": 14,
+              "IsTie": false,
+              "TotalPoints": 10,
+              "Rounds": 10,
+              "PerMeetTotalPoints": [
+                0,
+                10
+              ],
+              "AveragePoints": 1.0,
+              "AverageCorrect": 0.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 67,
+              "Correct10s": 2,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek Banana from Heaven",
+            "YearsQuizzing": 4,
+            "Id": "q_d1e31931529f4913c52708dc37475357",
+            "Name": "Daxter Firth Fountain",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 130,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 940,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                470,
+                470
+              ],
+              "AveragePoints": 72.3,
+              "AverageCorrect": 3.7,
+              "QuizOuts": 6,
+              "QuestionCorrectPercentage": 89,
+              "Correct10s": 5,
+              "Correct20s": 40,
+              "Correct30s": 3,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Racine Assemby of God",
+            "YearsQuizzing": 1,
+            "Id": "q_8adb86dc62e0489af38d08df50f0d364",
+            "Name": "Ezra Wolfe",
+            "ChurchId": "f3128b99-f4b7-421f-b00a-fe5f5bff1f4a",
+            "ChurchName": "Racine Assembly of God",
+            "City": "Racine",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 20,
+              "Rank": 11,
+              "IsTie": false,
+              "TotalPoints": 25,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                -5,
+                30
+              ],
+              "AveragePoints": 1.9,
+              "AverageCorrect": 0.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 67,
+              "Correct10s": 1,
+              "Correct20s": 1,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek The Condiments",
+            "YearsQuizzing": 4,
+            "Id": "q_c7232725b24743843e4608dc1ac804c7",
+            "Name": "Gabriel Lutter",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 160,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 1785,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                760,
+                1025
+              ],
+              "AveragePoints": 137.3,
+              "AverageCorrect": 5.8,
+              "QuizOuts": 12,
+              "QuestionCorrectPercentage": 90,
+              "Correct10s": 2,
+              "Correct20s": 43,
+              "Correct30s": 30,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek Coffee Quizzers",
+            "YearsQuizzing": 3,
+            "Id": "q_60dab9d840dc4499f2ee08df50f0d364",
+            "Name": "Helen Moore",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 60,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 250,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                135,
+                115
+              ],
+              "AveragePoints": 20.8,
+              "AverageCorrect": 1.8,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 66,
+              "Correct10s": 9,
+              "Correct20s": 9,
+              "Correct30s": 3,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek The Condiments",
+            "YearsQuizzing": 2,
+            "Id": "q_43ab9fb1d54e4f773bac08de76d70ebf",
+            "Name": "Isaac Lutter",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 110,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 995,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                540,
+                455
+              ],
+              "AveragePoints": 76.5,
+              "AverageCorrect": 5.2,
+              "QuizOuts": 7,
+              "QuestionCorrectPercentage": 94,
+              "Correct10s": 38,
+              "Correct20s": 29,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek Coffee Quizzers",
+            "YearsQuizzing": 3,
+            "Id": "q_fbcf5b4c0b4a49a4f7f108dd5f7ffcc6",
+            "Name": "Jemma Firth Fountain",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 120,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 475,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                230,
+                245
+              ],
+              "AveragePoints": 36.5,
+              "AverageCorrect": 2.2,
+              "QuizOuts": 1,
+              "QuestionCorrectPercentage": 90,
+              "Correct10s": 7,
+              "Correct20s": 21,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Berlin Word Warriors",
+            "YearsQuizzing": 1,
+            "Id": "q_d5210d71d1bc46a6f28408df50f0d364",
+            "Name": "Lena Baumann",
+            "ChurchId": "e0cdf47d-a2df-4315-b1a7-fb5d74370d23",
+            "ChurchName": "Poplar Creek Church",
+            "City": "New Berlin",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 20,
+              "Rank": 10,
+              "IsTie": false,
+              "TotalPoints": 20,
+              "Rounds": 10,
+              "PerMeetTotalPoints": [
+                0,
+                20
+              ],
+              "AveragePoints": 2.0,
+              "AverageCorrect": 0.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 2,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Berlin Word Warriors",
+            "YearsQuizzing": 1,
+            "Id": "q_d3a5e036ae094cddf28808df50f0d364",
+            "Name": "Logan Paustian",
+            "ChurchId": "e0cdf47d-a2df-4315-b1a7-fb5d74370d23",
+            "ChurchName": "Poplar Creek Church",
+            "City": "New Berlin",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 12,
+              "IsTie": false,
+              "TotalPoints": 15,
+              "Rounds": 10,
+              "PerMeetTotalPoints": [
+                0,
+                15
+              ],
+              "AveragePoints": 1.5,
+              "AverageCorrect": 0.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 67,
+              "Correct10s": 2,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek Super Scripture Sharks",
+            "YearsQuizzing": 1,
+            "Id": "q_342f23dcca7a48c9f31f08df50f0d364",
+            "Name": "Luke Brooks",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 1,
+              "IsTie": false,
+              "TotalPoints": 775,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                375,
+                400
+              ],
+              "AveragePoints": 59.6,
+              "AverageCorrect": 5.2,
+              "QuizOuts": 10,
+              "QuestionCorrectPercentage": 99,
+              "Correct10s": 68,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Berlin Word Warriors",
+            "YearsQuizzing": 1,
+            "Id": "q_7fe2f59d5d754d83f28d08df50f0d364",
+            "Name": "Makenzie Paustian",
+            "ChurchId": "e0cdf47d-a2df-4315-b1a7-fb5d74370d23",
+            "ChurchName": "Poplar Creek Church",
+            "City": "New Berlin",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 50,
+              "Rank": 12,
+              "IsTie": true,
+              "TotalPoints": 15,
+              "Rounds": 10,
+              "PerMeetTotalPoints": [
+                30,
+                -15
+              ],
+              "AveragePoints": 1.5,
+              "AverageCorrect": 0.4,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 50,
+              "Correct10s": 3,
+              "Correct20s": 1,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek Super Scripture Sharks",
+            "YearsQuizzing": 4,
+            "Id": "q_89456a37bdb74895c52108dc37475357",
+            "Name": "Morgan Brooks",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 160,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 1535,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                735,
+                800
+              ],
+              "AveragePoints": 118.1,
+              "AverageCorrect": 4.9,
+              "QuizOuts": 9,
+              "QuestionCorrectPercentage": 91,
+              "Correct10s": 0,
+              "Correct20s": 39,
+              "Correct30s": 25,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek Banana from Heaven",
+            "YearsQuizzing": 1,
+            "Id": "q_d3b22c8d771a45fcf2bb08df50f0d364",
+            "Name": "Nahliyah Rivera",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 195,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                110,
+                85
+              ],
+              "AveragePoints": 15.0,
+              "AverageCorrect": 1.5,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 95,
+              "Correct10s": 20,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Racine Assemby of God",
+            "YearsQuizzing": 1,
+            "Id": "q_7f541c0a9a8349baf39e08df50f0d364",
+            "Name": "Pemberly Demint",
+            "ChurchId": "f3128b99-f4b7-421f-b00a-fe5f5bff1f4a",
+            "ChurchName": "Racine Assembly of God",
+            "City": "Racine",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 16,
+              "IsTie": true,
+              "TotalPoints": 0,
+              "Rounds": 12,
+              "PerMeetTotalPoints": [
+                0,
+                0
+              ],
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Berlin Word Warriors",
+            "YearsQuizzing": 1,
+            "Id": "q_30b50762831f47cef29308df50f0d364",
+            "Name": "Phoenix Maupin",
+            "ChurchId": "e0cdf47d-a2df-4315-b1a7-fb5d74370d23",
+            "ChurchName": "Poplar Creek Church",
+            "City": "New Berlin",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 10,
+              "Rank": 15,
+              "IsTie": false,
+              "TotalPoints": 5,
+              "Rounds": 10,
+              "PerMeetTotalPoints": [
+                -5,
+                10
+              ],
+              "AveragePoints": 0.5,
+              "AverageCorrect": 0.2,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 50,
+              "Correct10s": 2,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Racine Assemby of God",
+            "YearsQuizzing": 2,
+            "Id": "q_aa5d879c59174316f3af08df50f0d364",
+            "Name": "Phoenix Wolfe",
+            "ChurchId": "f3128b99-f4b7-421f-b00a-fe5f5bff1f4a",
+            "ChurchName": "Racine Assembly of God",
+            "City": "Racine",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 8,
+              "IsTie": false,
+              "TotalPoints": 85,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                45,
+                40
+              ],
+              "AveragePoints": 6.5,
+              "AverageCorrect": 0.8,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 67,
+              "Correct10s": 7,
+              "Correct20s": 3,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "New Berlin Word Warriors",
+            "YearsQuizzing": 1,
+            "Id": "q_84b3c8a55ab94c2af29a08df50f0d364",
+            "Name": "Riley DeBord",
+            "ChurchId": "e0cdf47d-a2df-4315-b1a7-fb5d74370d23",
+            "ChurchName": "Poplar Creek Church",
+            "City": "New Berlin",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 16,
+              "IsTie": true,
+              "TotalPoints": 0,
+              "Rounds": 10,
+              "PerMeetTotalPoints": [
+                0,
+                0
+              ],
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Racine Assemby of God",
+            "YearsQuizzing": 1,
+            "Id": "q_d19c127bb38c4249f3c008df50f0d364",
+            "Name": "Serenity Fredrick",
+            "ChurchId": "f3128b99-f4b7-421f-b00a-fe5f5bff1f4a",
+            "ChurchName": "Racine Assembly of God",
+            "City": "Racine",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 0,
+              "Rank": 16,
+              "IsTie": true,
+              "TotalPoints": 0,
+              "Rounds": 6,
+              "PerMeetTotalPoints": [
+                0,
+                null
+              ],
+              "AveragePoints": 0.0,
+              "AverageCorrect": 0.0,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 0,
+              "Correct10s": 0,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": 0
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Portage Princess Peach and the Yoshis",
+            "YearsQuizzing": 2,
+            "Id": "q_1d4d9913783546d62d4b08de7d1fa56b",
+            "Name": "Tait Schoessow",
+            "ChurchId": "10773de8-e9d5-40ae-8567-4bb74b1f7cab",
+            "ChurchName": "CrossPoint AG",
+            "City": "Portage",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 40,
+              "Rank": 7,
+              "IsTie": false,
+              "TotalPoints": 110,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                70,
+                40
+              ],
+              "AveragePoints": 8.5,
+              "AverageCorrect": 0.5,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 1,
+              "Correct20s": 5,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek Banana from Heaven",
+            "YearsQuizzing": 1,
+            "Id": "q_85199f81f4ba433af2cc08df50f0d364",
+            "Name": "Titus Caravella",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 2,
+              "IsTie": false,
+              "TotalPoints": 615,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                270,
+                345
+              ],
+              "AveragePoints": 47.3,
+              "AverageCorrect": 4.5,
+              "QuizOuts": 6,
+              "QuestionCorrectPercentage": 92,
+              "Correct10s": 58,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek The Condiments",
+            "YearsQuizzing": 1,
+            "Id": "q_6abfda7b0e36463cf33008df50f0d364",
+            "Name": "Trey Bernander",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 20,
+              "Rank": 6,
+              "IsTie": false,
+              "TotalPoints": 100,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                50,
+                50
+              ],
+              "AveragePoints": 7.7,
+              "AverageCorrect": 0.8,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 10,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Portage Princess Peach and the Yoshis",
+            "YearsQuizzing": 2,
+            "Id": "q_99f09d8a29204094980308dd5f7f0249",
+            "Name": "Watson Wenzel",
+            "ChurchId": "10773de8-e9d5-40ae-8567-4bb74b1f7cab",
+            "ChurchName": "CrossPoint AG",
+            "City": "Portage",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 50,
+              "Rank": 4,
+              "IsTie": false,
+              "TotalPoints": 185,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                100,
+                85
+              ],
+              "AveragePoints": 14.2,
+              "AverageCorrect": 1.5,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 95,
+              "Correct10s": 20,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek Super Scripture Sharks",
+            "YearsQuizzing": 3,
+            "Id": "q_3b1af4bf86a544d33ba008de76d70ebf",
+            "Name": "Yobeth Munoz",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 60,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 180,
+              "Rounds": 7,
+              "PerMeetTotalPoints": [
+                null,
+                180
+              ],
+              "AveragePoints": 25.7,
+              "AverageCorrect": 1.3,
+              "QuizOuts": 0,
+              "QuestionCorrectPercentage": 100,
+              "Correct10s": 0,
+              "Correct20s": 9,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          },
+          {
+            "TeamName": "Oak Creek The Condiments",
+            "YearsQuizzing": 1,
+            "Id": "q_1b0f98f5abdf40b6f34108df50f0d364",
+            "Name": "Zeke Peppers",
+            "ChurchId": "6a1afecc-ebab-411a-ac0d-839c36500269",
+            "ChurchName": "Discover Church",
+            "City": "Oak Creek",
+            "State": "WI",
+            "Scores": {
+              "MaxPoints": 70,
+              "Rank": 3,
+              "IsTie": false,
+              "TotalPoints": 575,
+              "Rounds": 13,
+              "PerMeetTotalPoints": [
+                280,
+                295
+              ],
+              "AveragePoints": 44.2,
+              "AverageCorrect": 4.1,
+              "QuizOuts": 7,
+              "QuestionCorrectPercentage": 93,
+              "Correct10s": 53,
+              "Correct20s": 0,
+              "Correct30s": 0,
+              "FootnoteIndex": null
+            },
+            "Matches": null,
+            "CurrentMatchId": null
+          }
+        ],
+        "RankedQuizzers": [
+          20,
+          30,
+          34,
+          23,
+          0,
+          31,
+          2,
+          3,
+          4,
+          18,
+          13,
+          19,
+          21,
+          11,
+          25,
+          1,
+          24,
+          27,
+          28,
+          5,
+          8,
+          16,
+          32,
+          7,
+          6,
+          29,
+          26,
+          9,
+          17,
+          33,
+          15,
+          14,
+          22,
+          12,
+          10
+        ],
+        "QuizzerFootnotes": [
+          {
+            "Symbol": "*",
+            "Text": "Tie couldn't be broken by tie breaking rules."
+          }
+        ],
         "MeetNames": [
           "2026-2027 JBQ Oak Creek November League Meet (JBQ): November 2026",
           "2026-2027 JBQ OakCreek December League Meet (JBQ): December 2026"
         ],
         "Rooms": null,
-        "TeamRankingLabel": "",
-        "TeamRankingAwardsLabel": "",
-        "QuizzerRankingLabel": null,
-        "QuizzerRankingAwardsLabel": null,
+        "TeamRankingLabel": "Ranked by win percentage. 2-way ties broken by head-to-head matches and 3+-way ties broken by points.",
+        "TeamRankingAwardsLabel": "Excellence",
+        "QuizzerRankingLabel": "Grouped by years in quiz (Ascending), then ranked by average points, then by total quiz outs.",
+        "QuizzerRankingAwardsLabel": "Years Quizzing & Excellence",
         "Matches": null,
         "HasRoomCompletionMismatch": false,
         "HasScoringCompleted": true,
@@ -315,7 +1485,7 @@
         "HasRoomCompletionMismatchForCombined": false,
         "HasScoringCompletedForCombined": false,
         "ScoringProgressMessageForCombined": null,
-        "ShowYearsQuizzing": false,
+        "ShowYearsQuizzing": true,
         "IsCombinedReport": true
       }
     ]
